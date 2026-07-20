@@ -10,6 +10,10 @@ furuyoni_commons_re/
 compare/
 rules/*.pdf
 
-# Nym's working notes — session scratch, not for commit
-nym-hints.mdna_re_comparison.json
+# Generated / scraped files — do not commit
+na_re_comparison.json
 rules/wiki_glossary_en.md
+rules/NA_TO_RE_CHANGES.md
+
+# Nym's working notes — session scratch, not for commit
+nym-hints.md
