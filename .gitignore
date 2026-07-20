@@ -2,3 +2,6 @@
 *.zip
 furuyoni_commons_na/
 furuyoni_commons_petit/
+
+# Nym's working notes — session scratch, not for commit
+nym-hints.md
