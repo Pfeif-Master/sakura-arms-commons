@@ -11,4 +11,5 @@ compare/
 rules/*.pdf
 
 # Nym's working notes — session scratch, not for commit
-nym-hints.md
+nym-hints.mdna_re_comparison.json
+rules/wiki_glossary_en.md
