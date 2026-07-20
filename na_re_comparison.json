@@ -1,0 +1,437 @@
+{
+  "_meta": {
+    "title": "Sakura Arms — NA vs RE Edition Comparison",
+    "description": "Complete roster comparison between NA (新幕) and RE (再演) editions. Captures which goddesses exist in each edition, variant differences, card counts, and all NA→RE card changes documented on the official RE renewal page.",
+    "generated": "2026-07-20",
+    "source_primary": "Official BakaFire commons card image filenames (furuyoni_commons_na and furuyoni_commons_re)",
+    "source_changes": "https://furuyoni.sekiseiro.com/re/rules/renewal/ — official RE renewal page",
+    "note": "No wiki, no TTS scrape, no old repo data. Card counts are PNG image counts in the commons cards/ directories. Goddess variant families derived from actual file naming patterns."
+  },
+  "editions": {
+    "na": {
+      "name": "新幕 (New Act)",
+      "short": "NA",
+      "status": "discontinued — site no longer updated",
+      "total_goddesses": 26,
+      "total_card_images": 616,
+      "season_range": "S1 through S10+",
+      "commons_dir": "furuyoni_commons_na/furuyoni_na/cards/"
+    },
+    "re": {
+      "name": "再演 (Reprise)",
+      "short": "RE",
+      "status": "active — launched May 2026",
+      "total_goddesses": 14,
+      "total_card_images": 236,
+      "season_range": "reboot — no seasonal revisions",
+      "commons_dir": "furuyoni_commons_re/furuyoni_re/cards/"
+    }
+  },
+  "goddesses": {
+    "01": {
+      "name": "Yurina",
+      "name_jp": "ユリナ",
+      "weapon": "Katana",
+      "system": "Resolve — bonus effects when Life ≤ 3",
+      "na_variants": ["O", "A1", "A2"],
+      "re_variants": ["O", "A1", "A2"],
+      "na_cards": 24,
+      "re_cards": 17,
+      "variant_diff": null,
+      "re_changes": [
+        {"card": "O-N2", "name_jp": "一閃", "type": "behavior"},
+        {"card": "O-N6", "name_jp": "圧気", "type": "behavior"}
+      ]
+    },
+    "02": {
+      "name": "Saine",
+      "name_jp": "サイネ",
+      "weapon": "Naginata",
+      "system": "Idea — bonus effects when Aura ≤ 1",
+      "na_variants": ["O", "A1", "A2"],
+      "re_variants": ["O", "A1", "A2"],
+      "na_cards": 35,
+      "re_cards": 17,
+      "variant_diff": null,
+      "re_changes": [
+        {"card": "O-N5", "name_jp": "圏域", "type": "wording"}
+      ]
+    },
+    "03": {
+      "name": "Himika",
+      "name_jp": "ヒミカ",
+      "weapon": "Gun",
+      "system": "Inferno — bonus as 3rd+ card in a turn",
+      "na_variants": ["O", "A1", "A2"],
+      "re_variants": ["O", "A1"],
+      "na_cards": 19,
+      "re_cards": 14,
+      "variant_diff": "RE removes A2 variant",
+      "re_changes": [
+        {"card": "O-N3", "name_jp": "リコイルバーン", "type": "behavior"},
+        {"card": "O-N6", "name_jp": "バックドラフト", "type": "behavior"},
+        {"card": "O-N7", "name_jp": "リローディング", "type": "behavior"}
+      ]
+    },
+    "04": {
+      "name": "Tokoyo",
+      "name_jp": "トコヨ",
+      "weapon": "Fan",
+      "system": "Artistry — bonus effects when Vigor = 2",
+      "na_variants": ["O", "A1", "A2"],
+      "re_variants": ["O", "A1", "A2"],
+      "na_cards": 26,
+      "re_cards": 16,
+      "variant_diff": null,
+      "re_changes": [
+        {"card": "O-N2", "name_jp": "跳ね兎", "type": "behavior"},
+        {"card": "O-S2", "name_jp": "千歳ノ鳥", "type": "behavior"},
+        {"card": "A1-S3", "name_jp": "二重奏：吹弾陽明", "type": "behavior"},
+        {"card": "O-N3", "name_jp": "雅打ち", "type": "reclass"},
+        {"card": "A2-N3", "name_jp": "畏掠め", "type": "reclass"}
+      ]
+    },
+    "05": {
+      "name": "Oboro",
+      "name_jp": "オボロ",
+      "weapon": "Ninjutsu",
+      "system": "Trap — play from discard on reshuffle. A2: DigiTrap assembly",
+      "na_variants": ["O", "A1", "A2"],
+      "re_variants": ["O", "A1", "A2"],
+      "na_cards": 32,
+      "re_cards": 25,
+      "variant_diff": null,
+      "re_changes": [
+        {"card": "O-N1", "name_jp": "鋼糸", "type": "behavior"},
+        {"card": "O-N2", "name_jp": "影菱", "type": "behavior"},
+        {"card": "O-N3", "name_jp": "分身の術", "type": "behavior"},
+        {"card": "A2-S1", "name_jp": "ギガ介", "type": "behavior"},
+        {"card": "O-N4", "name_jp": "斬撃乱舞", "type": "reclass"},
+        {"card": "O-N5", "name_jp": "忍歩", "type": "reclass"},
+        {"card": "O-N6", "name_jp": "誘導", "type": "reclass"},
+        {"card": "A1-N4", "name_jp": "不意打ち", "type": "reclass"}
+      ]
+    },
+    "06": {
+      "name": "Yukihi",
+      "name_jp": "ユキヒ",
+      "weapon": "Umbrella+Hairpin",
+      "system": "Open/Closed umbrella — dual-form cards",
+      "na_variants": ["O", "A1"],
+      "re_variants": ["O", "A1"],
+      "na_cards": 18,
+      "re_cards": 14,
+      "variant_diff": null,
+      "re_changes": [
+        {"card": "O-S3", "name_jp": "どろりうら", "type": "behavior"}
+      ]
+    },
+    "07": {
+      "name": "Shinra",
+      "name_jp": "シンラ",
+      "weapon": "Writings",
+      "system": "Divine/Devious hidden token mind game",
+      "na_variants": ["O", "A1"],
+      "re_variants": ["O", "A1"],
+      "na_cards": 20,
+      "re_cards": 14,
+      "variant_diff": null,
+      "re_changes": [
+        {"card": "O-N7", "name_jp": "論破", "type": "behavior"},
+        {"card": "O-S2", "name_jp": "皆式理解", "type": "wording"}
+      ]
+    },
+    "08": {
+      "name": "Hagane",
+      "name_jp": "ハガネ",
+      "weapon": "Hammer",
+      "system": "Centrifuge — needs Distance +2 since turn start. A1: Anvil copying",
+      "na_variants": ["O", "A1"],
+      "re_variants": ["O", "A1"],
+      "na_cards": 22,
+      "re_cards": 15,
+      "variant_diff": null,
+      "re_changes": [
+        {"card": "O-N1", "name_jp": "遠心撃", "type": "behavior"},
+        {"card": "O-N2", "name_jp": "砂風塵", "type": "behavior"},
+        {"card": "O-N6", "name_jp": "鐘鳴らし", "type": "behavior"},
+        {"card": "O-N7", "name_jp": "引力場", "type": "behavior"},
+        {"card": "O-S2", "name_jp": "大破鐘メガロベル", "type": "behavior"},
+        {"card": "A1-S1-Ex1", "name_jp": "錬成攻撃", "type": "behavior"},
+        {"card": "A1-N7", "name_jp": "旋回起", "type": "reclass", "note": "Swap partner changed — now swaps with 引力場"}
+      ]
+    },
+    "09": {
+      "name": "Chikage",
+      "name_jp": "チカゲ",
+      "weapon": "Poison",
+      "system": "Poison Pouch — 5 poison cards infest opponent's hand/deck",
+      "na_variants": ["O", "A1"],
+      "re_variants": ["O", "A1"],
+      "na_cards": 21,
+      "re_cards": 18,
+      "variant_diff": null,
+      "re_changes": [
+        {"card": "O-S2", "name_jp": "叛旗の纏毒", "type": "behavior"},
+        {"card": "O-P1", "name_jp": "麻痺毒", "type": "behavior"},
+        {"card": "O-P2", "name_jp": "幻覚毒", "type": "wording"}
+      ]
+    },
+    "10": {
+      "name": "Kururu",
+      "name_jp": "クルル",
+      "weapon": "Mechanism",
+      "system": "Colored-dot recipes from face-up card types",
+      "na_variants": ["O", "A1", "A2"],
+      "re_variants": ["O", "A1", "A2"],
+      "na_cards": 23,
+      "re_cards": 19,
+      "variant_diff": null,
+      "re_changes": [
+        {"card": "O-N4", "name_jp": "とるねーど", "type": "behavior"},
+        {"card": "O-S1", "name_jp": "どれーんでびる", "type": "behavior"},
+        {"card": "A2-N2", "name_jp": "れーるがん", "type": "behavior"},
+        {"card": "O-N5", "name_jp": "りげいなー", "type": "wording"},
+        {"card": "O-S4", "name_jp": "神渉装置：枢式", "type": "wording"},
+        {"card": "O-S3-Ex1", "name_jp": "でゅーぷりぎあ", "type": "wording"},
+        {"card": "A2-S4", "name_jp": "こねくとだいぶ", "type": "wording"}
+      ]
+    },
+    "11": {
+      "name": "Thallya",
+      "name_jp": "サリヤ",
+      "weapon": "Powered Mount",
+      "system": "Artificial Sakura fuel, Maneuver, TransForm",
+      "na_variants": ["O", "A1"],
+      "re_variants": ["O", "A1"],
+      "na_cards": 27,
+      "re_cards": 20,
+      "variant_diff": null,
+      "re_changes": [
+        {"card": "O-N1", "name_jp": "Burning Steam", "type": "behavior"},
+        {"card": "O-N5", "name_jp": "Dual Action", "type": "behavior"},
+        {"card": "O-N6", "name_jp": "Roaring", "type": "behavior"},
+        {"card": "A1-N5", "name_jp": "Quick Change", "type": "behavior"},
+        {"card": "O-TF-2", "name_jp": "Form: NAGA", "type": "wording"},
+        {"card": "A1-TF-1", "name_jp": "Form: KINNARI", "type": "wording"}
+      ]
+    },
+    "12": {
+      "name": "Raira",
+      "name_jp": "ライラ",
+      "weapon": "Claws",
+      "system": "Wind/Thunder gauges, ground cards, Windbeasts",
+      "na_variants": ["O", "A1"],
+      "re_variants": ["O", "A1"],
+      "na_cards": 26,
+      "re_cards": 18,
+      "variant_diff": null,
+      "goddess_rule_change": "⚠️ RE: using other megami's cards now IMMEDIATELY raises gauge. In NA, gauge rose only after card resolution. This is the only goddess-level rules change in NA→RE.",
+      "re_changes": [
+        {"card": "O-N5", "name_jp": "風雷の知恵", "type": "behavior"},
+        {"card": "O-N6", "name_jp": "呼び声", "type": "behavior"},
+        {"card": "O-S4", "name_jp": "円環輪廻旋", "type": "behavior"},
+        {"card": "A1-S3", "name_jp": "陣風祭天儀", "type": "behavior"},
+        {"card": "O-N3", "name_jp": "流転爪", "type": "wording"},
+        {"card": "O-S1", "name_jp": "雷螺風神爪", "type": "wording"},
+        {"card": "O-S3", "name_jp": "風魔招来孔", "type": "wording"}
+      ]
+    },
+    "13": {
+      "name": "Utsuro",
+      "name_jp": "ウツロ",
+      "weapon": "Sickle",
+      "system": "Ashen — powers up at Shadow ≥ 12. A1: The End is Nigh deck transformation",
+      "na_variants": ["O", "A1"],
+      "re_variants": [],
+      "na_cards": 21,
+      "re_cards": 0,
+      "status": "NA-only — not in RE",
+      "variant_diff": "Entire goddess missing from RE"
+    },
+    "14": {
+      "name": "Honoka",
+      "name_jp": "ホノカ",
+      "weapon": "Flag",
+      "system": "Bloom — chain card exchanges into upgrades",
+      "na_variants": ["O", "A1"],
+      "re_variants": [],
+      "na_cards": 35,
+      "re_cards": 0,
+      "status": "NA-only — not in RE"
+    },
+    "15": {
+      "name": "Korunu",
+      "name_jp": "コルヌ",
+      "weapon": "Skates",
+      "system": "Freezing — Ice counters block opponent's Aura slots",
+      "na_variants": ["O"],
+      "re_variants": ["O", "A1"],
+      "na_cards": 14,
+      "re_cards": 14,
+      "variant_diff": "RE adds A1 variant",
+      "re_changes": [
+        {"card": "O-N1", "name_jp": "雪刃", "type": "behavior"},
+        {"card": "O-S1", "name_jp": "コンルルヤンペ", "type": "behavior"},
+        {"card": "O-S4", "name_jp": "ポルチャルトー", "type": "wording"}
+      ]
+    },
+    "16": {
+      "name": "Yatsuha",
+      "name_jp": "ヤツハ",
+      "weapon": "Mirror",
+      "system": "Reflections, Perfect upgrades, Journey/Homecoming/Memory (AA1)",
+      "na_variants": ["O", "A1", "AA1"],
+      "re_variants": [],
+      "na_cards": 30,
+      "re_cards": 0,
+      "status": "NA-only — not in RE"
+    },
+    "17": {
+      "name": "Hatsumi",
+      "name_jp": "ハツミ",
+      "weapon": "Oar",
+      "system": "Tailwind/Headwind state, Submerge ambush",
+      "na_variants": ["O", "A1"],
+      "re_variants": [],
+      "na_cards": 19,
+      "re_cards": 0,
+      "status": "NA-only — not in RE"
+    },
+    "18": {
+      "name": "Mizuki",
+      "name_jp": "ミズキ",
+      "weapon": "Helmet",
+      "system": "Conscript Units into Barracks, Unwavering keyword",
+      "na_variants": ["O"],
+      "re_variants": [],
+      "na_cards": 20,
+      "re_cards": 0,
+      "status": "NA-only — not in RE"
+    },
+    "19": {
+      "name": "Megumi",
+      "name_jp": "メグミ",
+      "weapon": "Thresher",
+      "system": "Seed Tokens sprout on Enhancement play, Growth",
+      "na_variants": ["O"],
+      "re_variants": ["O", "A1"],
+      "na_cards": 12,
+      "re_cards": 15,
+      "variant_diff": "RE adds A1 variant",
+      "re_changes": [
+        {"card": "O-S2", "name_jp": "可能性の枝", "type": "behavior"},
+        {"card": "O-N4", "name_jp": "棹穿ち", "type": "wording"},
+        {"card": "O-S3", "name_jp": "結末の果実", "type": "wording"}
+      ]
+    },
+    "20": {
+      "name": "Kanawe",
+      "weapon": "?",
+      "na_variants": ["O"],
+      "re_variants": [],
+      "na_cards": 31,
+      "re_cards": 0,
+      "status": "NA-only — S10+ goddess not in RE"
+    },
+    "21": {
+      "name": "Kamuwi",
+      "weapon": "?",
+      "na_variants": ["O"],
+      "re_variants": [],
+      "na_cards": 18,
+      "re_cards": 0,
+      "status": "NA-only — S10+ goddess not in RE"
+    },
+    "22": {
+      "name": "Renri (also Kiriko at #22)",
+      "weapon": "?",
+      "na_variants": ["O", "A1"],
+      "re_variants": [],
+      "na_cards": 22,
+      "re_cards": 0,
+      "status": "NA-only — S10+ goddess not in RE"
+    },
+    "23": {
+      "name": "Akina",
+      "weapon": "?",
+      "na_variants": ["O"],
+      "re_variants": [],
+      "na_cards": 20,
+      "re_cards": 0,
+      "status": "NA-only — S10+ goddess not in RE"
+    },
+    "24": {
+      "name": "Shisui",
+      "weapon": "?",
+      "na_variants": ["O"],
+      "re_variants": [],
+      "na_cards": 16,
+      "re_cards": 0,
+      "status": "NA-only — S10+ goddess not in RE"
+    },
+    "25": {
+      "name": "Misora",
+      "weapon": "?",
+      "na_variants": ["O"],
+      "re_variants": [],
+      "na_cards": 11,
+      "re_cards": 0,
+      "status": "NA-only — S10+ goddess not in RE"
+    },
+    "26": {
+      "name": "Innealra",
+      "weapon": "?",
+      "system": "Multiple sub-variants (O1/O2/O3) — most complex goddess",
+      "na_variants": ["O", "O1", "O2", "O3"],
+      "re_variants": [],
+      "na_cards": 54,
+      "re_cards": 0,
+      "status": "NA-only — S10+ goddess not in RE"
+    }
+  },
+  "summary": {
+    "na_goddesses": 26,
+    "re_goddesses": 14,
+    "shared": 14,
+    "na_only": 12,
+    "re_only": 0,
+    "re_is_subset": false,
+    "re_adds_new": {
+      "total_cards": 13,
+      "full_variants": [
+        "Megumi A1 — Virtual Tree system (4 cards: n2, s3, s4, s_a_1)",
+        "Korunu A1 (3 cards: n6, s1, s3)"
+      ],
+      "single_cards_in_shared_variants": [
+        "Hagane A1 n7 — likely the reclassified 旋回起",
+        "Oboro A1 n4 — likely the reclassified 不意打ち",
+        "Raira A1 s_a — Storm card component",
+        "Tokoyo A2 n3 — likely the reclassified 畏掠め",
+        "Hajimari — 2 starter 'L' cards (a_l_a, b_l_a)"
+      ],
+      "note": "Verified by anti-join: RE cards NOT in any of the 3 NA commons directories (main NA, old_series NA, Second Act)."
+    },
+    "re_only_notes": "Megumi A1 and Korunu A1 are the only FULL variant families unique to RE. The single cards in shared variants are likely the reclassified/renumbered cards from the NA→RE renewal page.",
+    "variant_differences": {
+      "re_adds_variant": ["Korunu (+A1)", "Megumi (+A1)"],
+      "re_removes_variant": ["Himika (-A2)"]
+    },
+    "goddess_rule_changes": [
+      "Raira: gauge rises immediately when using other megami's cards (was post-resolution in NA)"
+    ],
+    "card_change_counts": {
+      "behavior": 36,
+      "reclass": 7,
+      "wording": 15,
+      "total": 58,
+      "affected_goddesses": 12
+    },
+    "change_type_legend": {
+      "behavior": "Balance/gameplay change — included in 大更新セット (Major Update Set) physical product",
+      "reclass": "Card number or type reclassified — also in 大更新セット",
+      "wording": "Text cleanup/clarification only — NOT in update set, NA cards play identically"
+    },
+    "key_insight": "RE is a reboot, not a pure subset. 14 of RE's 14 goddesses exist in NA, but RE has 13 cards not in any NA directory: 2 full new variants (Megumi A1 Virtual Tree, Korunu A1) plus 6 reclassified/renumbered single cards. It removes Himika's A2. 12 NA goddesses are absent. RE has cleaner card sets with no seasonal revisions."
+  }
+}

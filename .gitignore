@@ -2,7 +2,11 @@
 *.zip
 furuyoni_commons_na/
 furuyoni_commons_petit/
+
+# RE (Reprise) deferred to future work — assets archived in ~/archive/
 furuyoni_commons_re/
+
+# Scratch/compare directories
 compare/
 rules/*.pdf
 

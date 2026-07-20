@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# setup.sh — Download and extract the official BakaFire commons packs
+# setup.sh — Download and extract the official NA (New Act / 新幕) commons
+# Targets: NA S10-2. RE (Reprise / 再演) is deferred to future work.
 # Run this locally. Images are NOT committed to the repo (see USAGE.md).
 set -euo pipefail
 
@@ -8,9 +9,8 @@ cd "$SCRIPT_DIR"
 
 NA_URL="https://main-bakafire.ssl-lolipop.jp/furuyoni/na/dl/furuyoni_commons_na.zip"
 PETIT_URL="https://main-bakafire.ssl-lolipop.jp/furuyoni/na/dl/furuyoni_commons_petit.zip"
-RE_URL="https://df32weruywl84.cloudfront.net/furuyoni_commons_re.zip"
 
-echo "=== BakaFire Commons Setup ==="
+echo "=== NA (新幕) Commons Setup — S10-2 ==="
 echo ""
 
 # --- NA (New Act) pack ---
@@ -55,33 +55,11 @@ print('Done.')
     echo "[OK] Petit pack extracted to furuyoni_commons_petit/"
 fi
 
-# --- RE (Reprise) pack ---
-RE_ZIP="furuyoni_commons_re.zip"
-if [ -d "furuyoni_commons_re" ]; then
-    echo "[SKIP] RE pack already extracted"
-else
-    if [ ! -f "$RE_ZIP" ]; then
-        echo "[DOWNLOAD] RE pack (~1.5 GB)..."
-        curl -L -o "$RE_ZIP" "$RE_URL"
-        echo "[OK] Downloaded: $RE_ZIP"
-    fi
-    echo "[EXTRACT] RE pack..."
-    python3 -c "
-import zipfile
-z = zipfile.ZipFile('$RE_ZIP')
-z.extractall('.')
-z.close()
-print('Done.')
-"
-    echo "[OK] RE pack extracted to furuyoni_commons_re/"
-fi
-
 echo ""
 echo "=== Setup complete ==="
 echo ""
 echo "Packs extracted:"
-echo "  furuyoni_commons_na/    — NA (New Act) edition cards (660 cards, seasonal revisions)"
+echo "  furuyoni_commons_na/    — NA (New Act) edition, 26 goddesses, S10-2"
 echo "  furuyoni_commons_petit/ — Smaller subset of NA assets"
-echo "  furuyoni_commons_re/    — RE (Reprise) edition cards (275 cards) + archived NA + Second Act"
 echo ""
 echo "See USAGE.md for license terms and restrictions."

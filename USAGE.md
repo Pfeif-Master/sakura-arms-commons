@@ -1,20 +1,23 @@
-# 新幕ふるよにコモンズ (Shinmaku Furuyoni Commons)
+# 新幕ふるよにコモンズ (Shinmaku Furuyoni Commons) — NA Edition
+
+**Target edition:** NA / 新幕 (New Act), S10-2 (final patch, January 2026)
+**RE (Reprise / 再演) is deferred to future work.** RE assets and the RE download
+script have been archived in `~/archive/`. This repo currently handles only NA.
 
 ## Source
 
-**Official BakaFire resource packs** for 「桜降る代に決闘を」(Sakura Arms).
+**Official BakaFire resource pack** for 「桜降る代に決闘を」(Sakura Arms) — NA edition.
 
-### NA (New Act / 新幕)
 - **Page:** https://main-bakafire.ssl-lolipop.jp/furuyoni/na/rule.html
 - **Full pack:** https://main-bakafire.ssl-lolipop.jp/furuyoni/na/dl/furuyoni_commons_na.zip
 - **Petit (smaller subset):** https://main-bakafire.ssl-lolipop.jp/furuyoni/na/dl/furuyoni_commons_petit.zip
 
-### RE (Reprise / 再演)
-- **Page:** https://furuyoni.sekiseiro.com/re/add-contents/commons/
-- **Full pack:** https://df32weruywl84.cloudfront.net/furuyoni_commons_re.zip
+### RE (Reprise / 再演) — Deferred
 
-The RE pack is the superset — it includes RE edition cards plus archived NA
-and Second Act (第二幕) content under `old_series/`.
+The RE commons (`furuyoni_commons_re.zip`, ~1.5 GB) was downloaded and analyzed
+during initial research (2026-07-20). It is the current edition but has a smaller
+launch roster (13 goddesses vs NA's 26). RE source details are preserved in
+`nym-hints.md` S3. When RE's roster grows, revisit. For now: **NA only.**
 
 ## Contents
 
