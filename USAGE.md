@@ -2,11 +2,19 @@
 
 ## Source
 
-**Official BakaFire resource pack** for 「桜降る代に決闘を」(Sakura Arms).
+**Official BakaFire resource packs** for 「桜降る代に決闘を」(Sakura Arms).
 
+### NA (New Act / 新幕)
 - **Page:** https://main-bakafire.ssl-lolipop.jp/furuyoni/na/rule.html
 - **Full pack:** https://main-bakafire.ssl-lolipop.jp/furuyoni/na/dl/furuyoni_commons_na.zip
 - **Petit (smaller subset):** https://main-bakafire.ssl-lolipop.jp/furuyoni/na/dl/furuyoni_commons_petit.zip
+
+### RE (Reprise / 再演)
+- **Page:** https://furuyoni.sekiseiro.com/re/add-contents/commons/
+- **Full pack:** https://df32weruywl84.cloudfront.net/furuyoni_commons_re.zip
+
+The RE pack is the superset — it includes RE edition cards plus archived NA
+and Second Act (第二幕) content under `old_series/`.
 
 ## Contents
 
