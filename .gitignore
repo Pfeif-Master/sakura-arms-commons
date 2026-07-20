@@ -4,6 +4,7 @@ furuyoni_commons_na/
 furuyoni_commons_petit/
 furuyoni_commons_re/
 compare/
+rules/*.pdf
 
 # Nym's working notes — session scratch, not for commit
 nym-hints.md
