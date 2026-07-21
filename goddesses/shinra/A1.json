@@ -1,0 +1,193 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "shinra",
+    "name": "Shinra"
+  },
+  "variant": "A1",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Argue",
+      "type": [
+        "ATK"
+      ],
+      "range": "2-7",
+      "damage": "2/-",
+      "cost": "",
+      "effects": "Forced: If your opponent's deck has 2 or more cards, this attack puts the top 2 cards of your opponent's deck into their discard pile instead of dealing damage.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_07_shinra_o_n_1.png"
+    },
+    {
+      "code": "N3",
+      "name": "Sophism",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "3-8",
+      "damage": "-/1",
+      "cost": "",
+      "effects": "After Attack: Enact your current Plan, then prepare your next one.\nDivine - Put the top 3 cards of your opponent's deck into their discard pile.\nDevious - You may choose and play a card in your opponent's played pile.",
+      "keywords": [
+        "After Attack",
+        "Throughout"
+      ],
+      "image_file": "na_07_shinra_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Replicate",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Look at your opponent's hand. You may choose an Attack card from it and either play it or put it into their discard pile. If you chose a Throughout card this way, end the current phase.",
+      "keywords": [
+        "Throughout"
+      ],
+      "image_file": "na_07_shinra_o_n_4.png"
+    },
+    {
+      "code": "N5",
+      "name": "Agitate",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Enact your current Plan, then prepare your next one.\nDivine -\nShadow (1)→ Distance\nDevious -\nDistance (1)→ Opponent's Aura",
+      "keywords": [
+        "Reaction"
+      ],
+      "image_file": "na_07_shinra_o_n_5.png"
+    },
+    {
+      "code": "N6",
+      "name": "Eloquence",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nDisenchant: Enact your current Plan, then prepare your next one.\nDivine - Gain 1 Vigor. Put this card on the top of your deck.\nDevious - If your opponent has 1 or fewer cards in hand, flinch them, they draw 3 cards, then they put 2 cards from their hand into their played pile.",
+      "keywords": [
+        "Charge",
+        "Disenchant"
+      ],
+      "image_file": "na_07_shinra_o_n_6_s3.png"
+    },
+    {
+      "code": "S1",
+      "name": "Shake the Mind",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Choose a card in your opponent's played pile. Seal it.",
+      "keywords": [],
+      "image_file": "na_07_shinra_o_s_1_s6.png"
+    },
+    {
+      "code": "S2",
+      "name": "Infer the Totality",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Enact your current Plan, then prepare your next one.\nDivine - Choose an Enhancement in your played pile, or one of your Devoted Special Enhancements. Play that card without paying its cost. If that card is Throughout, end the current phase.\nDevious - Choose one of your opponent's non-Special Enhancements. Move all Sakura tokens on it to Shadow.",
+      "keywords": [
+        "Devoted",
+        "Throughout"
+      ],
+      "image_file": "na_07_shinra_o_s_2_s2.png"
+    },
+    {
+      "code": "S4",
+      "name": "Prove the Nature",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "6",
+      "effects": "Charge: 6\nInitialize: Shadow (2)→ Your Life\nOngoing: Whenever one of your other Enhancements Disenchants (even if it doesn't have a Disenchant effect), deal 1 damage to your opponent's Life.\nDisenchant: You lose the game.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Initialize",
+        "Ongoing"
+      ],
+      "image_file": "na_07_shinra_o_s_4.png"
+    },
+    {
+      "code": "N2",
+      "name": "Protest",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "2-7",
+      "damage": "1/-",
+      "cost": "",
+      "effects": "After Attack: Cancel the damage of the non-Special attack you played this card as a Reaction to if that attack has Damage to Aura other than \"-\".\nAfter Attack: Your opponent draws a card.",
+      "keywords": [
+        "After Attack",
+        "Reaction"
+      ],
+      "image_file": "na_07_shinra_a1_n_2.png"
+    },
+    {
+      "code": "N7",
+      "name": "Apostle",
+      "type": [
+        "ENH",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nInitialize: You may spend 1 Vigor to prepare a new Plan.\nInitialize/Disenchant: Enact your current Plan, then prepare your next one.\nDivine - You attack with \"Range: 1, 3, 5, Damage: 2/2, Unavoidable, After Attack: Your opponent chooses 1 card in their hand and puts it at the bottom of their deck.\"\nDevious - You attack with \"Range: 0, 2, 4, Damage: 2/2, Unavoidable, After Attack: Put 1 card from the top of your opponent's deck into their played pile, then 1 more into their discard pile.\"",
+      "keywords": [
+        "After Attack",
+        "Charge",
+        "Disenchant",
+        "Initialize",
+        "Unavoidable",
+        "Throughout"
+      ],
+      "image_file": "na_07_shinra_a1_n_7_s9.png"
+    },
+    {
+      "code": "S3",
+      "name": "Interpret the Scripture",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "0-5",
+      "damage": "2/2",
+      "cost": "4",
+      "effects": "No Reactions\nAfter Attack: You may put any number of cards in your hand and discard pile into your played pile. Then, enact any number of Plans on cards in your played pile, in any order. After resolving all of them, prepare your next Plan.",
+      "keywords": [
+        "After Attack",
+        "No Reactions",
+        "Throughout"
+      ],
+      "image_file": "na_07_shinra_a1_s_3.png"
+    }
+  ]
+}

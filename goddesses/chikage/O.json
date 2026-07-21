@@ -1,0 +1,247 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "chikage",
+    "name": "Chikage"
+  },
+  "variant": "O",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Kunai Throw",
+      "type": [
+        "ATK"
+      ],
+      "range": "4-5",
+      "damage": "2/2",
+      "cost": "",
+      "effects": "",
+      "keywords": [],
+      "image_file": "na_09_chikage_o_n_1.png"
+    },
+    {
+      "code": "N2",
+      "name": "Poison Needle",
+      "type": [
+        "ATK"
+      ],
+      "range": "4",
+      "damage": "1/1",
+      "cost": "",
+      "effects": "After Attack: Choose a \"Numbing Agent\", \"Hallucinogen\", or \"Muscle Relaxant\" in your pouch. Put it on top of your opponent's deck.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_09_chikage_o_n_2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Concealment",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "1-3",
+      "damage": "1/-",
+      "cost": "",
+      "effects": "After Attack:\nYour Aura (1)→ Distance\nShadow (1)→ Distance\nAfter Attack: Your opponent cannot perform the Forward Movement basic action for the rest of the turn.",
+      "keywords": [
+        "Action",
+        "After Attack",
+        "Reaction"
+      ],
+      "image_file": "na_09_chikage_o_n_3_s5.png"
+    },
+    {
+      "code": "N4",
+      "name": "Concealed Weapon",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "1-5",
+      "damage": "1/1",
+      "cost": "",
+      "effects": "All-Out: Forced: This Attack gains +1/+2.\nAll-Out: After Attack: Your opponent looks at your Poison pouch and chooses 1 card from it, then puts it into their hand.\nAfter Attack: If your opponent has a Poison card in their hand, perform the Recover basic action once.",
+      "keywords": [
+        "Action",
+        "After Attack",
+        "All-Out",
+        "Forced",
+        "Reaction"
+      ],
+      "image_file": "na_09_chikage_o_n_4_s8_2.png"
+    },
+    {
+      "code": "N5",
+      "name": "Miasma",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Choose a \"Numbing Agent\", \"Hallucinogen\", or \"Muscle Relaxant\" in your pouch. Put it into your opponent's hand.",
+      "keywords": [],
+      "image_file": "na_09_chikage_o_n_5.png"
+    },
+    {
+      "code": "N6",
+      "name": "Silent Approach",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 4\nUnguarded\nOngoing: Decrease the current Distance by 2 (to a minimum of 0).",
+      "keywords": [
+        "Charge",
+        "Ongoing",
+        "Unguarded"
+      ],
+      "image_file": "na_09_chikage_o_n_6.png"
+    },
+    {
+      "code": "N7",
+      "name": "Quagmire",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nOngoing: Your opponent cannot perform the Backward Movement or Retreat basic actions.",
+      "keywords": [
+        "Charge",
+        "Ongoing"
+      ],
+      "image_file": "na_09_chikage_o_n_7.png"
+    },
+    {
+      "code": "S1",
+      "name": "Ruinous Soultoxin",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "3",
+      "effects": "Choose a \"Fading Light Toxin\" in your pouch. Put it on top of your opponent's deck.",
+      "keywords": [],
+      "image_file": "na_09_chikage_o_s_1.png"
+    },
+    {
+      "code": "S2",
+      "name": "Treacherous Spiritquell",
+      "type": [
+        "ENH",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Charge: 5\nOngoing: Your opponent's attacks that have \"-\" Damage to Aura or Life are automatically cancelled.",
+      "keywords": [
+        "Charge",
+        "Ongoing",
+        "Reaction"
+      ],
+      "image_file": "na_09_chikage_o_s_2.png"
+    },
+    {
+      "code": "S3",
+      "name": "Amorphous Mistbane",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-7",
+      "damage": "1/2",
+      "cost": "1",
+      "effects": "Resurgence: Your opponent has 2 or more cards in their hand.",
+      "keywords": [
+        "Resurgence"
+      ],
+      "image_file": "na_09_chikage_o_s_3.png"
+    },
+    {
+      "code": "S4",
+      "name": "Chikage's Grim Path",
+      "type": [
+        "ENH",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "5",
+      "effects": "Charge: 4\nOngoing: If you take 1 or more damage to your Life, move all Sakura tokens on this card to Shadow, then turn this card face-down. (Do not resolve its Disenchant effect.)\nDisenchant: If all your other Special cards are Devoted, you win the game.",
+      "keywords": [
+        "Charge",
+        "Devoted",
+        "Disenchant",
+        "Ongoing",
+        "Throughout"
+      ],
+      "image_file": "na_09_chikage_o_s_4.png"
+    },
+    {
+      "code": "P1",
+      "name": "Numbing Agent",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Poison\nForced: You cannot play this card if you have performed any basic actions this turn.\nReturn this card to its pouch. End the current phase.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_09_chikage_o_p_1.png"
+    },
+    {
+      "code": "P2",
+      "name": "Hallucinogen",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Poison\nReturn this card to its pouch.\nYour Flare (2)→ Shadow",
+      "keywords": [],
+      "image_file": "na_09_chikage_o_p_2.png"
+    },
+    {
+      "code": "P3",
+      "name": "Muscle Relaxant",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 3\nPoison\nOngoing: You cannot play Attack cards.\nDisenchant: Return this card to its pouch.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Ongoing"
+      ],
+      "image_file": "na_09_chikage_o_p_3.png"
+    },
+    {
+      "code": "P4",
+      "name": "Fading Light Toxin",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Poison\nYour Aura (3)→ Shadow",
+      "keywords": [],
+      "image_file": "na_09_chikage_o_p_4.png"
+    }
+  ]
+}

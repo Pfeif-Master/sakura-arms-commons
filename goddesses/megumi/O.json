@@ -1,0 +1,200 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "megumi",
+    "name": "Megumi"
+  },
+  "variant": "O",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Skygleam",
+      "type": [
+        "ATK"
+      ],
+      "range": "4-8",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "Forced: If all your Seed Tokens in your Field are sprouted, this attack gets +1/+1.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_19_megumi_o_n_1.png"
+    },
+    {
+      "code": "N2",
+      "name": "Thresh",
+      "type": [
+        "ATK"
+      ],
+      "range": "4-5",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "Forced: If you have an Enhancement in play with a Seed Token, this attack gets +1/+1.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_19_megumi_o_n_2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Flail",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-5",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "After Attack: The next Enhancement card you play from a non-Megumi Megami this turn gains Growth 2.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_19_megumi_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Pommel Thrust",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "2-4",
+      "damage": "1/1",
+      "cost": "",
+      "effects": "Forced: Damage dealt by this attack moves Sakura Tokens to Distance instead of to Shadow or to Flare.\nAfter Attack: If you have an Enhancement in play, your opponent's next basic action this turn resolves with no effect.",
+      "keywords": [
+        "Action",
+        "After Attack",
+        "Forced",
+        "Reaction"
+      ],
+      "image_file": "na_19_megumi_o_n_4.png"
+    },
+    {
+      "code": "N5",
+      "name": "Reed",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 1\nGrowth 1\nInitialize: Shadow (1)→ Distance\nOngoing: The current Distance and the size of the Mastery Zone are each increased by X, where X is the number of Seed Tokens on this card.",
+      "keywords": [
+        "Charge",
+        "Initialize",
+        "Ongoing"
+      ],
+      "image_file": "na_19_megumi_o_n_5.png"
+    },
+    {
+      "code": "N6",
+      "name": "Balsam",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 1\nGrowth 2 Unguarded\nOngoing: At the beginning of your opponent's main phase, you attack with \"Range: 3-5, Damage: 2/1\". At the beginning of your main phase, you attack with \"Range: 1-3, Damage: 2/1\".\nDisenchant: Flinch your opponent.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Ongoing",
+        "Unguarded"
+      ],
+      "image_file": "na_19_megumi_o_n_6.png"
+    },
+    {
+      "code": "N7",
+      "name": "Multiflora",
+      "type": [
+        "ENH",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 0\nGrowth 2\nInitialize/Ongoing: When this card Initializes and at the end of your turn, you may perform a basic action.\nOngoing: The first time each turn your opponent moves Sakura Tokens from Distance, Shadow (1)→ Distance.\nOngoing: Sakura Tokens cannot leave this card on your opponent's turn.",
+      "keywords": [
+        "Action",
+        "Charge",
+        "Initialize",
+        "Ongoing",
+        "Throughout"
+      ],
+      "image_file": "na_19_megumi_o_n_7.png"
+    },
+    {
+      "code": "S1",
+      "name": "Root of Causality",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-7",
+      "damage": "1/1",
+      "cost": "1",
+      "effects": "After Attack: Sprout a Seed Token in your Field.\nResurgence: There are no sprouted Seed Tokens in your Field.",
+      "keywords": [
+        "After Attack",
+        "Resurgence"
+      ],
+      "image_file": "na_19_megumi_o_s_1.png"
+    },
+    {
+      "code": "S2",
+      "name": "Branch of Possibility",
+      "type": [
+        "ENH",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "3",
+      "effects": "Charge: 2\nGrowth 1\nForced: X is the number of your Seed Tokens on Enhancement cards in play.\nInitialize: The attack this card was played as a Reaction to gets -X/+0.\nOngoing: At the beginning of your opponent's turn, you attack with \"Range: 1-5, Damage: 0/1, Forced: This attack gets +X/+0.\"",
+      "keywords": [
+        "Charge",
+        "Forced",
+        "Initialize",
+        "Ongoing",
+        "Reaction"
+      ],
+      "image_file": "na_19_megumi_o_s_2_s8.png"
+    },
+    {
+      "code": "S3",
+      "name": "Fruit of Finality",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "4",
+      "effects": "Charge: 2\nOngoing: Sakura Tokens cannot leave this card during a main phase. If a Sakura token would be moved from one of your other Enhancements in play to Shadow as part of the beginning of turn process, move it to this card instead.\nOngoing: At the end of either player's turn, if there were ever 5 Seed Tokens on this card this turn, you attack with \"Range: 5, Damage: 5/5, Unavoidable, Forced: This attack cannot be cancelled.\", then move all Sakura Tokens from this card to Shadow.",
+      "keywords": [
+        "Charge",
+        "Forced",
+        "Ongoing",
+        "Unavoidable"
+      ],
+      "image_file": "na_19_megumi_o_s_3.png"
+    },
+    {
+      "code": "S4",
+      "name": "Megumi's Spreading Palm",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "3",
+      "effects": "Charge: 0\nGrowth 5\nOngoing: The first attack you make each turn that has 3 or less Damage to Aura gets +1/+1.",
+      "keywords": [
+        "Charge",
+        "Ongoing"
+      ],
+      "image_file": "na_19_megumi_o_s_4.png"
+    }
+  ]
+}

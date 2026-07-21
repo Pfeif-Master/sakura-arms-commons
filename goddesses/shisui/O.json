@@ -1,0 +1,192 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "shisui",
+    "name": "Shisui"
+  },
+  "variant": "O",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Sawing Cut",
+      "type": [
+        "ATK"
+      ],
+      "range": "2-3",
+      "damage": "3/1",
+      "cost": "",
+      "effects": "",
+      "keywords": [],
+      "image_file": "na_24_shisui_o_n_1.png"
+    },
+    {
+      "code": "N2",
+      "name": "Mincing Blade",
+      "type": [
+        "ATK"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "2-3, {1/1}\nAfter Attack: Attack with \"Range: 2-3, Damage: {1/2}, Forced: If the number of your Laceration tokens on your opponent's Aura is equal to their Aura or higher, the opponent cannot choose to take this damage to Aura.\"",
+      "keywords": [
+        "After Attack",
+        "Forced"
+      ],
+      "image_file": "na_24_shisui_o_n_2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Rebelling Strike",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "2-4",
+      "damage": "1/1",
+      "cost": "",
+      "effects": "Forced: If you took damage this turn, this attack gains +1/+1.\nAfter Attack: If you took damage twice or more this turn, perform 1 Recover basic action.",
+      "keywords": [
+        "Action",
+        "After Attack",
+        "Forced",
+        "Reaction"
+      ],
+      "image_file": "na_24_shisui_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Exhaustive Resistance",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "2-5",
+      "damage": "2/3",
+      "cost": "",
+      "effects": "After Attack: Flinch your opponent, then add 1 Laceration to your Aura, Flare, or Life.",
+      "keywords": [
+        "After Attack",
+        "Flinch",
+        "Throughout"
+      ],
+      "image_file": "na_24_shisui_o_n_4_s10.png"
+    },
+    {
+      "code": "N5",
+      "name": "Thorny Road",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Distance (2)→ Shadow\nAdd 1 Laceration to your Aura or Flare, if the resulting Distance is 0 then instead add 1 Laceration to your Life.",
+      "keywords": [],
+      "image_file": "na_24_shisui_o_n_5.png"
+    },
+    {
+      "code": "N6",
+      "name": "Scrap Metal Pennant",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Range Restriction (0-4)\nPerform the Recover basic action twice.\n\nYou choose between your Aura or Flare. Your opponent chooses between their Aura or Flare. Add 1 Laceration to each of the chosen areas.",
+      "keywords": [
+        "Action"
+      ],
+      "image_file": "na_24_shisui_o_n_6_s9.png"
+    },
+    {
+      "code": "N7",
+      "name": "Blackened Bonds",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Choose X different options from the following. X is equal to the number of times you've taken damage this turn.\n\n- The Attack this reacted to gains +0/-1.\n\n- Flinch your opponent.\n\n- Your opponent chooses 1 area from among their Aura, Flare, or Life. Add 1 Laceration to the chosen area.",
+      "keywords": [
+        "Reaction"
+      ],
+      "image_file": "na_24_shisui_o_n_7_s8_2.png"
+    },
+    {
+      "code": "S1",
+      "name": "[Padma] Lotus Cleave",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "3",
+      "effects": "Forced: If this card is used as a reaction to an Attack, after that Attack resolves this card's effect activates.\nSelect any number of zones, then in any order every chosen zone has your Laceration tokens in it converted into damage towards that zone. Afterward, attack with \"Range: 1-4, Damage: 2/1, No Reactions (Normal), Forced: This attack gains +0/+X, where X is equal to half the number of times you've taken damage this turn (rounded up).\"",
+      "keywords": [
+        "Forced",
+        "No Reactions",
+        "Reaction"
+      ],
+      "image_file": "na_24_shisui_o_s_1_s8_2.png"
+    },
+    {
+      "code": "S2",
+      "name": "[Utpala] Waterlily Barbs",
+      "type": [
+        "ATK"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "{2}",
+      "effects": "3, {2/1}\nAfter Attack: If the opponent chose to take damage to Life, your next attack this turn with 2 Aura damage or less has its damage values changed to Laceration.\nResurgence: The total of your Aura and Flare are 6 or less combined.",
+      "keywords": [
+        "After Attack",
+        "Resurgence"
+      ],
+      "image_file": "na_24_shisui_o_s_2_s9.png"
+    },
+    {
+      "code": "S3",
+      "name": "[Arbuda] Blistering Humility",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Cancel the damage of the attack this was played as a Reaction to. When you do so, in its place you receive {X/Y} Laceration value, where X/Y is the Damage values that were canceled.\nImmediate Resurgence: You've taken damage 3 times this turn.",
+      "keywords": [
+        "Immediate Resurgence",
+        "Reaction",
+        "Resurgence"
+      ],
+      "image_file": "na_24_shisui_o_s_3.png"
+    },
+    {
+      "code": "S4",
+      "name": "Kuwahata Shisui's Hard-Sought Death",
+      "type": [
+        "ENH",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "{2}",
+      "effects": "Charge: 2\nInitialize: Place X Sakura tokens from your opponent's Flare onto this card. If the opponent's Flare is higher than yours then X is equal to that difference, otherwise X is 0.\nOngoing: You cannot lose the game.\nOngoing: While your Life is 0, your opponent cannot spend Vigor.",
+      "keywords": [
+        "Charge",
+        "Initialize",
+        "Ongoing",
+        "Throughout"
+      ],
+      "image_file": "na_24_shisui_o_s_4.png"
+    }
+  ]
+}

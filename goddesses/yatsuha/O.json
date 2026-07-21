@@ -1,0 +1,195 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "yatsuha",
+    "name": "Yatsuha"
+  },
+  "variant": "O",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Astral Claw",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-4",
+      "damage": "3/2",
+      "cost": "",
+      "effects": "No Reactions (Normal)\nAfter Attack: Your Aura (1)→ Opponent's Flare",
+      "keywords": [
+        "After Attack",
+        "No Reactions"
+      ],
+      "image_file": "na_16_yatsuha_o_n_1_s5.png"
+    },
+    {
+      "code": "N2",
+      "name": "Grim Edict",
+      "type": [
+        "ATK"
+      ],
+      "range": "4",
+      "damage": "3/1",
+      "cost": "",
+      "effects": "No Reactions (Normal)\nForced: This attack gains +0/+X, where X is the number of Reflections.\nAfter Attack: Flinch yourself.",
+      "keywords": [
+        "After Attack",
+        "Forced",
+        "No Reactions"
+      ],
+      "image_file": "na_16_yatsuha_o_n_2_s5.png"
+    },
+    {
+      "code": "N3",
+      "name": "Devil of the Mirror",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "2-3",
+      "damage": "5/3",
+      "cost": "",
+      "effects": "After Attack: Your Life (1)→ Shadow",
+      "keywords": [
+        "After Attack",
+        "Throughout"
+      ],
+      "image_file": "na_16_yatsuha_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Phantom Stride",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Gain 1 Vigor. Choose one:\n\n- For the rest of the turn, the current Distance is increased by 1, and the size of the Mastery Zone is increased by 1.\n\n- For the rest of the turn, the current Distance is decreased by 1, and the size of the Mastery Zone is decreased by 1.",
+      "keywords": [],
+      "image_file": "na_16_yatsuha_o_n_4.png"
+    },
+    {
+      "code": "N5",
+      "name": "Determination",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Choose one or both:\n\n- Your Aura (1)⇔ Your Flare\n\n- Opponent's Aura (1)⇔ Opponent's Flare",
+      "keywords": [
+        "Reaction"
+      ],
+      "image_file": "na_16_yatsuha_o_n_5.png"
+    },
+    {
+      "code": "N6",
+      "name": "Pact of Glass",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Opponent's Flare (1)→ Your Aura\nAt the end of this turn, if your Opponent's Flare is less than or equal to yours:\nYour Aura (1)→ Opponent's Flare",
+      "keywords": [
+        "Reaction"
+      ],
+      "image_file": "na_16_yatsuha_o_n_6.png"
+    },
+    {
+      "code": "N7",
+      "name": "Flower Harvest",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 3\nUnguarded\nForced: This card's Charge is reduced by 1 for each Reflection.\nDisenchant: You attack with \"Range: 1-4, Damage: 0/0, After Attack: Opponent's Aura (2)→ Your Aura\".",
+      "keywords": [
+        "After Attack",
+        "Charge",
+        "Disenchant",
+        "Forced",
+        "Unguarded"
+      ],
+      "image_file": "na_16_yatsuha_o_n_7.png"
+    },
+    {
+      "code": "S1",
+      "name": "Vengeful Spirit of the Twin Mirrors",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "4",
+      "effects": "If you have less Life than your opponent, copy the Attack you played this card as a Reaction to. Make that Attack, treating it as if it were played as a Reaction to the original Attack. (The copy has the same Range, Damage, and After Attack effects as the original after all modifying effects have been made. It has Overwhelm if the original does. Its source Megami is the same as the original's. Forced effects are not copied.)\nCancel the non-Special attack you played this card as a Reaction to.",
+      "keywords": [
+        "After Attack",
+        "Forced",
+        "Overwhelm",
+        "Reaction"
+      ],
+      "image_file": "na_16_yatsuha_o_s_1.png"
+    },
+    {
+      "code": "S2",
+      "name": "Lullaby of the Four Mirrors",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Choose a non-Special Enhancement in play. Move all Sakura tokens from that card to Shadow.\nIf that card is now in its owner's played pile, you may play it. If you did, and that card was Throughout, this card gains Terminal.",
+      "keywords": [
+        "Terminal",
+        "Throughout"
+      ],
+      "image_file": "na_16_yatsuha_o_s_2_s6_2.png"
+    },
+    {
+      "code": "S3",
+      "name": "Celestial River of the Six Mirrors",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-7",
+      "damage": "3/1",
+      "cost": "5",
+      "effects": "Overwhelm, No Reactions (Normal)\nForced: This Attack gains +X/+X, where X is the number of Reflections.",
+      "keywords": [
+        "Forced",
+        "No Reactions",
+        "Overwhelm"
+      ],
+      "image_file": "na_16_yatsuha_o_s_3.png"
+    },
+    {
+      "code": "S4",
+      "name": "The Other Side of the Eight Mirrors",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Charge: 5\nTerminal\nOngoing: Arrows (→) on your cards become double arrows (⇔).\nDisenchant: Remove this card from the game.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Ongoing",
+        "Terminal"
+      ],
+      "image_file": "na_16_yatsuha_o_s_4.png"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "yurina",
+    "name": "Yurina"
+  },
+  "variant": "A1",
+  "cards": [
+    {
+      "code": "N2",
+      "name": "Brandish",
+      "type": [
+        "ATK"
+      ],
+      "range": "3",
+      "damage": "2/2",
+      "cost": "",
+      "effects": "Forced: Resolve - This attack gains +1/+0 if your Life is 3 or less.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_01_yurina_o_n_2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Hilt Strike",
+      "type": [
+        "ATK"
+      ],
+      "range": "1-2",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "After Attack: Resolve - The next attack you make this turn gains +1/+0 if your Life is 3 or less.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_01_yurina_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Art of Drawing",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "2-4",
+      "damage": "4/3",
+      "cost": "",
+      "effects": "Forced: If the current Distance is 2 or less, this attack gets -1/-1.",
+      "keywords": [
+        "Forced",
+        "Throughout"
+      ],
+      "image_file": "na_01_yurina_o_n_4_s2.png"
+    },
+    {
+      "code": "N5",
+      "name": "Reposition",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Increase the Range of your next attack this turn by 1 in the far direction.\nIf your Life is less than your opponent's Life, perform up to 2 Basic Actions.",
+      "keywords": [],
+      "image_file": "na_01_yurina_o_n_5_s9_5.png"
+    },
+    {
+      "code": "N7",
+      "name": "Spirit of Fire",
+      "type": [
+        "ENH",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 4\nOngoing: Resolve - Your attacks from non-Yurina Megami gain +1/+1 and Overwhelm if your Life is 3 or less.",
+      "keywords": [
+        "Charge",
+        "Ongoing",
+        "Overwhelm",
+        "Throughout"
+      ],
+      "image_file": "na_01_yurina_o_n_7.png"
+    },
+    {
+      "code": "S1",
+      "name": "Tsukikage Crush",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-4",
+      "damage": "4/4",
+      "cost": "7",
+      "effects": "",
+      "keywords": [],
+      "image_file": "na_01_yurina_o_s_1.png"
+    },
+    {
+      "code": "S3",
+      "name": "Ukifune Serene",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Shadow (5)→ Your Aura\nImmediate Resurgence: Resolve - Your Life becomes 3 or less (from 4 or more).",
+      "keywords": [
+        "Immediate Resurgence",
+        "Resurgence"
+      ],
+      "image_file": "na_01_yurina_o_s_3_s2.png"
+    },
+    {
+      "code": "S4",
+      "name": "Yurina's Final Blow",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "1-4",
+      "damage": "5/5",
+      "cost": "5",
+      "effects": "Forced: Resolve - You can't play this card unless your Life is 3 or less.",
+      "keywords": [
+        "Forced",
+        "Throughout"
+      ],
+      "image_file": "na_01_yurina_o_s_4.png"
+    },
+    {
+      "code": "N1",
+      "name": "Wild Swing",
+      "type": [
+        "ATK"
+      ],
+      "range": "2",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "Forced: Resolve - If your Life is 3 or less, this attack gains +0/+2 and No Reactions.",
+      "keywords": [
+        "Forced",
+        "No Reactions"
+      ],
+      "image_file": "na_01_yurina_a1_n_1.png"
+    },
+    {
+      "code": "N6",
+      "name": "Outrage",
+      "type": [
+        "ENH",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 1\nDisenchant: You attack with \"Range: 0-4, Damage: 1/-, No Reactions, After Attack: Flinch your opponent.\"",
+      "keywords": [
+        "After Attack",
+        "Charge",
+        "Disenchant",
+        "No Reactions",
+        "Reaction"
+      ],
+      "image_file": "na_01_yurina_a1_n_6.png"
+    },
+    {
+      "code": "S2",
+      "name": "Unrefined Uranami Storm",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "0-10",
+      "damage": "3/-",
+      "cost": "5",
+      "effects": "Terminal\nAfter Attack: The attack this card was played as a Reaction to gets -3/+0.",
+      "keywords": [
+        "After Attack",
+        "Reaction",
+        "Terminal"
+      ],
+      "image_file": "na_01_yurina_a1_s_2_s5.png"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "renri",
+    "name": "Renri"
+  },
+  "variant": "A1",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Charm",
+      "type": [
+        "ATK"
+      ],
+      "range": "1-2",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "Falsehood\nForced: If this Falsehood was not refuted, you may reveal this card. If it was a fake, your opponent cannot choose to take damage to Aura.\n(Put it into your played pile if it was revealed.)",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_22_renri_o_n_1.png"
+    },
+    {
+      "code": "N3",
+      "name": "Redact",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "1-5",
+      "damage": "1/2",
+      "cost": "",
+      "effects": "Falsehood (You cannot play cards face-down as a Reaction to an attack.)\nAfter Attack: If any Sakura tokens were moved from Shadow this turn:\nIf the attack you played this card as a Reaction to has 3 or more Damage to Aura, it gets -1/+0. Otherwise, it gets +0/-1.",
+      "keywords": [
+        "After Attack",
+        "Reaction"
+      ],
+      "image_file": "na_22_renri_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Leverage",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Flinch your opponent.\nIf your opponent unsuccessfully refuted a Falsehood this turn, you may return a card with Falsehood from your played pile to your hand.",
+      "keywords": [],
+      "image_file": "na_22_renri_o_n_4.png"
+    },
+    {
+      "code": "N5",
+      "name": "Beguile",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Falsehood\nIf there are 3 or more Normal cards among your played pile and Enhancements in play, your opponent discards a card. If they tried to do so but could not, flinch them.\nForced: If this Falsehood is unsuccessfully refuted, your opponent takes Burnout damage twice instead of once.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_22_renri_o_n_5.png"
+    },
+    {
+      "code": "N7",
+      "name": "Enclose",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 3\nInitialize/Disenchant: If the current Distance is 2 or more, Distance (1)→ Shadow.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Initialize"
+      ],
+      "image_file": "na_22_renri_o_n_7.png"
+    },
+    {
+      "code": "S2",
+      "name": "Splay",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "4",
+      "effects": "Forced: This card cannot be played except as a Reaction to an attack.\nLook at your opponent's hand. You may choose a non-Throughout card from a non-Renri Megami from it. If you do, either put it into their discard pile, or play it, treating it as if it were played as a Reaction to the original attack.",
+      "keywords": [
+        "Forced",
+        "Reaction",
+        "Throughout"
+      ],
+      "image_file": "na_22_renri_o_s_2.png"
+    },
+    {
+      "code": "S3",
+      "name": "Dumbfound",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Choose a Normal card with Falsehood that you did not include in your deck during deck construction, reveal it, and play it. Then, remove it from the game. If this card was played as a Reaction to an attack, treat that card as if it were played as a Reaction to that attack.\ne\nResurgence: There are 3 or more Normal cards among your played pile and Enhancements in play.",
+      "keywords": [
+        "Reaction",
+        "Resurgence"
+      ],
+      "image_file": "na_22_renri_o_s_3.png"
+    },
+    {
+      "code": "S4",
+      "name": "Renri's Last Gasp",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "1",
+      "effects": "Charge: 3\nTerminal\nInitialize: Add your set aside \"Sigiled Robe\" to your Special cards, face-down.\nOngoing: Sakura tokens cannot leave this card except as part of the beginning of turn process on your turn.",
+      "keywords": [
+        "Charge",
+        "Initialize",
+        "Ongoing",
+        "Terminal"
+      ],
+      "image_file": "na_22_renri_o_s_4.png"
+    },
+    {
+      "code": "S4Ex1",
+      "name": "Sigiled Robe",
+      "type": [
+        "?",
+        "?"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "X",
+      "effects": "Forced: Based on the number of Sakura tokens on your \"Renri's Last Gasp\", this card is a copy of the following card:\n3 or more: \"Immortal Flower\"\n2: \"Shake the Mind\"\n1: \"желание (Desire)\"\n0: \"Kiriko's Sacred Dance\"",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_22_renri_o_s_4_ex1.png"
+    },
+    {
+      "code": "S4@kiriko-s-sacred-dance",
+      "name": "Kiriko's Sacred Dance",
+      "type": [
+        "ATK"
+      ],
+      "range": "2-3",
+      "damage": "3/2",
+      "cost": "3",
+      "effects": "Devoted: If you would perform a Recover basic action with Sword Dance, you may instead perform a Focus basic action.\nDevoted: When you Sword Dance for the third time in a turn, you may play this card (paying its cost).\n(Sword Dance does not exist in the game at present)",
+      "keywords": [
+        "Action",
+        "Devoted"
+      ],
+      "image_file": "na_22_kiriko_o_s_4.png"
+    },
+    {
+      "code": "N2",
+      "name": "Fog of Deception",
+      "type": [
+        "? ?"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Forced: You may declare this card as if it were any non-Renri non-Enhancement Normal card that your opponent could have chosen during deck construction, being played within the regular timing rules of that card. When you do, your opponent may reveal the copied card from their hand, discard, or played pile. If they reveal it, place this card into your played pile without it being played.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_22_renri_a1_n_2.png"
+    },
+    {
+      "code": "N6",
+      "name": "Motive",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Falsehood\nDistance (1)→ Your Flare",
+      "keywords": [],
+      "image_file": "na_22_renri_a1_n_6_s9_5.png"
+    },
+    {
+      "code": "N6Ex1",
+      "name": "Weapon of Fabrication",
+      "type": [
+        "ATK"
+      ],
+      "range": "2-4",
+      "damage": "1/1",
+      "cost": "",
+      "effects": "FalseTrap Falsehood Return\n\nAfter Attack: False Inferno - If the third card you play this turn is an attack card, that attack gains +0/+1.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_22_renri_a1_n_6_ex1.png"
+    },
+    {
+      "code": "N6Ex2",
+      "name": "Essence of Blade",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-4",
+      "damage": "3/1",
+      "cost": "",
+      "effects": "Falsehood Return\n\nForced: When this card is Returning, your opponent's Vigor becomes 0.\nForced: Oblation - If there are Sakura tokens on \"Resolution\", this attack gains +0/+1.\n(Treat this card as a Zanka card.)",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_22_renri_a1_n_6_ex2.png"
+    },
+    {
+      "code": "N6Ex3",
+      "name": "Sakura Bell of Origin",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Falsehood Return\nPerform a basic action. If this card was not refuted, perform one more.\nLuminosity - If there are 5 or less Sakura tokens on Shadow, choose a card in your discard pile and put it on bottom of your deck.\nForced: When this card is Returning (before its play effect occurs), Shadow (1)→Your Life.\n(Treat this card as a Ouka card.)",
+      "keywords": [
+        "Action",
+        "Forced"
+      ],
+      "image_file": "na_22_renri_a1_n_6_ex3.png"
+    },
+    {
+      "code": "S1",
+      "name": "Lolule lo Lalulo (\"Resolution\")",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "0",
+      "effects": "Charge: 0\nDevoted: At the end of your turn, you may play this card as if its Charge were 3, with 1 of this Charge coming from Your Life.\nOngoing: At the beginning of your main phase, you may draw a card.\nOngoing: The Burnout damage that your opponent takes becomes 2/1.\nOngoing: Whenever your Falsehood is not refuted, you may reveal that card. If it was a fake, you gain 1 Vigor.",
+      "keywords": [
+        "Charge",
+        "Devoted",
+        "Ongoing"
+      ],
+      "image_file": "na_22_renri_a1_s_1.png"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "yurina",
+    "name": "Yurina"
+  },
+  "variant": "A2",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Slash",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-4",
+      "damage": "3/1",
+      "cost": "",
+      "effects": "",
+      "keywords": [],
+      "image_file": "na_01_yurina_o_n_1.png"
+    },
+    {
+      "code": "N2",
+      "name": "Brandish",
+      "type": [
+        "ATK"
+      ],
+      "range": "3",
+      "damage": "2/2",
+      "cost": "",
+      "effects": "Forced: Resolve - This attack gains +1/+0 if your Life is 3 or less.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_01_yurina_o_n_2.png"
+    },
+    {
+      "code": "N4",
+      "name": "Art of Drawing",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "2-4",
+      "damage": "4/3",
+      "cost": "",
+      "effects": "Forced: If the current Distance is 2 or less, this attack gets -1/-1.",
+      "keywords": [
+        "Forced",
+        "Throughout"
+      ],
+      "image_file": "na_01_yurina_o_n_4_s2.png"
+    },
+    {
+      "code": "N5",
+      "name": "Reposition",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Increase the Range of your next attack this turn by 1 in the far direction.\nIf your Life is less than your opponent's Life, perform up to 2 Basic Actions.",
+      "keywords": [],
+      "image_file": "na_01_yurina_o_n_5_s9_5.png"
+    },
+    {
+      "code": "N6",
+      "name": "Overawe",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nUnguarded\nDisenchant: You attack with \"Range: 1-4, Damage: 3/-\".",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Unguarded"
+      ],
+      "image_file": "na_01_yurina_o_n_6.png"
+    },
+    {
+      "code": "S2",
+      "name": "Uranami Storm",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "0-10",
+      "damage": "2/-",
+      "cost": "3",
+      "effects": "Terminal\nAfter Attack: The attack this card was played as a Reaction to gets -2/+0.",
+      "keywords": [
+        "After Attack",
+        "Reaction",
+        "Terminal"
+      ],
+      "image_file": "na_01_yurina_o_s_2_s5.png"
+    },
+    {
+      "code": "S3",
+      "name": "Ukifune Serene",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Shadow (5)→ Your Aura\nImmediate Resurgence: Resolve - Your Life becomes 3 or less (from 4 or more).",
+      "keywords": [
+        "Immediate Resurgence",
+        "Resurgence"
+      ],
+      "image_file": "na_01_yurina_o_s_3_s2.png"
+    },
+    {
+      "code": "S4",
+      "name": "Yurina's Final Blow",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "1-4",
+      "damage": "5/5",
+      "cost": "5",
+      "effects": "Forced: Resolve - You can't play this card unless your Life is 3 or less.",
+      "keywords": [
+        "Forced",
+        "Throughout"
+      ],
+      "image_file": "na_01_yurina_o_s_4.png"
+    },
+    {
+      "code": "N3",
+      "name": "Appeal",
+      "type": [
+        "ATK"
+      ],
+      "range": "2-5",
+      "damage": "3/0",
+      "cost": "",
+      "effects": "After Attack: If your opponent chose to take damage to Life, put the top 3 cards of their deck into their discard pile, and you perform a basic action. Your opponent must also perform that basic action, if able.",
+      "keywords": [
+        "Action",
+        "After Attack"
+      ],
+      "image_file": "na_01_yurina_a2_n_3.png"
+    },
+    {
+      "code": "N7",
+      "name": "Harmony",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 3\nOngoing: The first time each turn your opponent's Aura changes due to a basic action or damage from an attack, after that basic action of attack resolves, you may choose one:\n\n- Perform a Recover basic action. Then, you may perform a Focus basic action.\n\n- You attack with \"Range: 3-5, Damage: 2/1\".",
+      "keywords": [
+        "Action",
+        "Charge",
+        "Ongoing"
+      ],
+      "image_file": "na_01_yurina_a2_n_7.png"
+    },
+    {
+      "code": "S1",
+      "name": "Kamukaura Legacy",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "0-5",
+      "damage": "X/2",
+      "cost": "X",
+      "effects": "No Reactions\nForced: X is equal to the number of Sakura tokens on your Flare as you pay this card's cost.\nAfter Attack: Perform up to X total Recover or Focus basic actions. Choose up to X of your Devoted Special cards and turn them face-down. Your maximum hand size is increased by X this turn.",
+      "keywords": [
+        "After Attack",
+        "Devoted",
+        "Forced",
+        "No Reactions",
+        "Throughout"
+      ],
+      "image_file": "na_01_yurina_a2_s_1.png"
+    }
+  ]
+}

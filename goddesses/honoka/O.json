@@ -1,0 +1,298 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "honoka",
+    "name": "Honoka"
+  },
+  "variant": "O",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Spirit Rite",
+      "type": [
+        "ATK"
+      ],
+      "range": "2-8",
+      "damage": "1/1",
+      "cost": "",
+      "effects": "No Reactions\nAfter Attack: Bloom - You may exchange this card with your set aside \"Guardian Spirit Rite\". If you do, you may put that card on the bottom of your deck.",
+      "keywords": [
+        "After Attack",
+        "No Reactions"
+      ],
+      "image_file": "na_14_honoka_o_n_1_s7_2.png"
+    },
+    {
+      "code": "N1Ex1",
+      "name": "Guardian Spirit Rite",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "2-3",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "After Attack: Shadow (1)→ Your Aura\nAfter Attack: Bloom - You may exchange this card with your set aside \"Destructive Spirit Rite\". If you do, you may put that card on the bottom of your deck.",
+      "keywords": [
+        "After Attack",
+        "Reaction"
+      ],
+      "image_file": "na_14_honoka_o_n_1_ex1.png"
+    },
+    {
+      "code": "N1Ex2",
+      "name": "Destructive Spirit Rite",
+      "type": [
+        "ATK"
+      ],
+      "range": "5",
+      "damage": "3/2",
+      "cost": "",
+      "effects": "No Reactions (Normal)\nAfter Attack: Bloom - You may exchange this card with your set aside \"Divine Spirit: Ouka\". If you do, you may put that card on the bottom of your deck. When this card is exchanged, Shadow (1)→ Your Life",
+      "keywords": [
+        "After Attack",
+        "No Reactions"
+      ],
+      "image_file": "na_14_honoka_o_n_1_ex2_s9_5.png"
+    },
+    {
+      "code": "N1Ex3",
+      "name": "Divine Spirit: Ouka",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "1-4",
+      "damage": "4/3",
+      "cost": "",
+      "effects": "No Reactions\nAfter Attack: Shadow (2)→ Your Aura",
+      "keywords": [
+        "After Attack",
+        "No Reactions",
+        "Throughout"
+      ],
+      "image_file": "na_14_honoka_o_n_1_ex3.png"
+    },
+    {
+      "code": "N2",
+      "name": "Petal Storm",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-5",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "After Attack: Your opponent chooses one:\n\n- Distance (1)→ Your Aura\n\n- Opponent's Aura (1)→ Distance",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_14_honoka_o_n_2_s5.png"
+    },
+    {
+      "code": "N3",
+      "name": "Resonant Flag of Virtue",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "2-9",
+      "damage": "2/2",
+      "cost": "",
+      "effects": "After Attack: You may draw a card.\nAfter Attack: You may choose a card in your hand and put it on the bottom of your deck.\nAfter Attack: You may put this card on the bottom of your deck.",
+      "keywords": [
+        "After Attack",
+        "Throughout"
+      ],
+      "image_file": "na_14_honoka_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Sakura Wings",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Distance (2)⇔ Shadow\nExchange this card with your set aside \"Rebirth\".",
+      "keywords": [],
+      "image_file": "na_14_honoka_o_n_4.png"
+    },
+    {
+      "code": "N4Ex1",
+      "name": "Rebirth",
+      "type": [
+        "ACT",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Shadow (1)→ Your Aura\nShadow (1)→ Your Flare\nExchange this card with your set aside \"Sakura Wings\".",
+      "keywords": [
+        "Throughout"
+      ],
+      "image_file": "na_14_honoka_o_n_4_ex1.png"
+    },
+    {
+      "code": "N5",
+      "name": "Charm of Blossoms",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "You may discard a card. If you do, cancel the non-Special attack you played this card as a Reaction to.\nBloom - You may exchange this card with your set aside \"Faint Spark\". If you do, you may put that card on the bottom of your deck.",
+      "keywords": [
+        "Reaction"
+      ],
+      "image_file": "na_14_honoka_o_n_5.png"
+    },
+    {
+      "code": "N5Ex1",
+      "name": "Faint Spark",
+      "type": [
+        "ATK"
+      ],
+      "range": "1-3",
+      "damage": "1/2",
+      "cost": "",
+      "effects": "",
+      "keywords": [],
+      "image_file": "na_14_honoka_o_n_5_ex1.png"
+    },
+    {
+      "code": "N6",
+      "name": "Dictate",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 3\nOngoing: At the end of your turn, you attack with \"Range: 1-5, Damage: 1/1, No Reactions\".",
+      "keywords": [
+        "Charge",
+        "No Reactions",
+        "Ongoing"
+      ],
+      "image_file": "na_14_honoka_o_n_6_s4.png"
+    },
+    {
+      "code": "N7",
+      "name": "Favorable Winds",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 3\nOngoing: Increase the Range of your attacks by 1 in the distant direction.",
+      "keywords": [
+        "Charge",
+        "Ongoing"
+      ],
+      "image_file": "na_14_honoka_o_n_7.png"
+    },
+    {
+      "code": "S1",
+      "name": "Feelings in Your Heart",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "5",
+      "effects": "Bloom - Exchange this with your set aside \"Flowers in Your Hands\" and turn that card face-down.",
+      "keywords": [],
+      "image_file": "na_14_honoka_o_s_1.png"
+    },
+    {
+      "code": "S1Ex1",
+      "name": "Flowers in Your Hands",
+      "type": [
+        "ACT",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "0",
+      "effects": "Perform a Recover basic action.\nDevoted: At the end of your turn, perform a Recover basic action.\nDevoted: Bloom - Whenever you would perform a Recover basic action, you may instead move a Sakura token from Shadow or your Aura to this card. Then if there are exactly 5 Sakura tokens on this card, move them all to your Flare, exchange this card with your set aside \"And So Begins the Rising of a New Curtain\", and turn that card face-down.",
+      "keywords": [
+        "Action",
+        "Devoted",
+        "Throughout"
+      ],
+      "image_file": "na_14_honoka_o_s_1_ex1_s5.png"
+    },
+    {
+      "code": "S1Ex2",
+      "name": "And So Begins the Rising of a New Curtain",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "5",
+      "effects": "Devoted: At the end of your turn, you attack with \"Range: 0-10, Damage: X/X, No Reactions, Forced: X is the number of zones with exactly 5 Sakura tokens.\"",
+      "keywords": [
+        "Devoted",
+        "Forced",
+        "No Reactions"
+      ],
+      "image_file": "na_14_honoka_o_s_1_ex2.png"
+    },
+    {
+      "code": "S2",
+      "name": "In the Name of This Flag",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-7",
+      "damage": "3/2",
+      "cost": "4",
+      "effects": "Forced: As you play this card, you may choose one of your Enhancements in play. Damage dealt by this attack moves Sakura tokens to that card instead of to Shadow or to Flare.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_14_honoka_o_s_2.png"
+    },
+    {
+      "code": "S3",
+      "name": "The Seasons Turn Again",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "1",
+      "effects": "You may choose a card in your discard pile and put it on the bottom of your deck.\nYou may draw a card.\nDiscard a card. If you do, perform a Recover basic action.\nDevoted: Whenever you move one of your set aside cards to another zone, you may set this card aside, then return it to your Special cards, face-down.",
+      "keywords": [
+        "Action",
+        "Devoted",
+        "Reaction"
+      ],
+      "image_file": "na_14_honoka_o_s_3_s4.png"
+    },
+    {
+      "code": "S4",
+      "name": "Heavenly Flowerway",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Charge: 5\nOngoing: If a Sakura token would be moved from this card to Shadow, instead move it to your Aura. If there are already 5 or more Sakura tokens on your Aura, instead move it to your Flare.",
+      "keywords": [
+        "Charge",
+        "Ongoing"
+      ],
+      "image_file": "na_14_honoka_o_s_4.png"
+    }
+  ]
+}

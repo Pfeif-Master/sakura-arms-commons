@@ -1,0 +1,253 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "kanawe",
+    "name": "Kanawe"
+  },
+  "variant": "O",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Conception",
+      "type": [
+        "ATK"
+      ],
+      "range": "0-10",
+      "damage": "X/1",
+      "cost": "",
+      "effects": "Forced: X is equal to half the value of the current Act, rounded up.\nAfter Attack: If the value of the current Act is even,\nDistance (1)⇔ Shadow",
+      "keywords": [
+        "After Attack",
+        "Forced"
+      ],
+      "image_file": "na_20_kanawe_o_n_1.png"
+    },
+    {
+      "code": "N2",
+      "name": "Composition",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-5",
+      "damage": "1/1",
+      "cost": "",
+      "effects": "After Attack: You may prepare one of your set-aside Plot cards.\nForced: At the end of your turn, you may move this card from your played pile to the bottom of your deck. If you do, your opponent gains 1 Vigor.",
+      "keywords": [
+        "After Attack",
+        "Forced"
+      ],
+      "image_file": "na_20_kanawe_o_n_2_s10_2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Staging",
+      "type": [
+        "ATK"
+      ],
+      "range": "2-3",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "Forced: If the current Act is Purple, this attack gets +0/+1.\nAfter Attack: Your Plots cannot progress this turn.",
+      "keywords": [
+        "After Attack",
+        "Forced"
+      ],
+      "image_file": "na_20_kanawe_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Performance",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "You may perform a Recover basic action. Then, you may perform a non-Recover basic action.\nAll-Out: You may prepare one of your set-aside or Achieved Plot cards. Flinch your opponent.",
+      "keywords": [
+        "Action",
+        "All-Out"
+      ],
+      "image_file": "na_20_kanawe_o_n_4.png"
+    },
+    {
+      "code": "N5",
+      "name": "Afterglow",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "If the current Act is Purple or Green, look at your opponent's hand and choose a card from it, then put that card at the bottom of their deck.\nYour opponent gains 1 Vigor.",
+      "keywords": [],
+      "image_file": "na_20_kanawe_o_n_5_s6_2.png"
+    },
+    {
+      "code": "N6",
+      "name": "Improvise",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "You may choose a non-Kanawe, non-Throughout Attack card in your hand and play it. If this card was played as a Reaction to an attack, treat that card as if it were played as a Reaction to that attack. Then, if the current Act is Green and that card is in your played pile, return that card to your hand.",
+      "keywords": [
+        "Reaction",
+        "Throughout"
+      ],
+      "image_file": "na_20_kanawe_o_n_6.png"
+    },
+    {
+      "code": "N7",
+      "name": "Censor",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 3\nInitialize: Name a card.\nOngoing: During your opponent's turn, they cannot play Special cards with the declared name. If the current Act is Red, they also cannot play Normal cards with the declared name.\nDisenchant: Gain 1 Vigor.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Initialize",
+        "Ongoing"
+      ],
+      "image_file": "na_20_kanawe_o_n_7_s7.png"
+    },
+    {
+      "code": "S1",
+      "name": "Action to the Word",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "1",
+      "effects": "Prepare one of your set-aside or Achieved Plot cards. If it was an Achieved Plot card, remove this card from the game.\nDevoted: At the beginning of your opponent's turn, if you did not progress a Plot on your previous turn, turn this card face-down. If you do, your opponent gains 1 Vigor.",
+      "keywords": [
+        "Devoted"
+      ],
+      "image_file": "na_20_kanawe_o_s_1_s8_2.png"
+    },
+    {
+      "code": "S2",
+      "name": "Master of Fates",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "X",
+      "effects": "Forced: X is the value of the current Act.\nIf the current Act is Green, Red, or Purple, resolve that color's effect.\nImmediate Resurgence: You advance to the next Act.",
+      "keywords": [
+        "Forced",
+        "Immediate Resurgence",
+        "Resurgence"
+      ],
+      "image_file": "na_20_kanawe_o_s_2_s7.png"
+    },
+    {
+      "code": "S3",
+      "name": "Better Part of Valor",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "0-4",
+      "damage": "2/1",
+      "cost": "4",
+      "effects": "After Attack: Cancel the non-Special attack this card was played as a Reaction to. If that attack was a Normal card, put that card on the top of its owner's deck.",
+      "keywords": [
+        "After Attack",
+        "Reaction"
+      ],
+      "image_file": "na_20_kanawe_o_s_3_s7.png"
+    },
+    {
+      "code": "S4",
+      "name": "The World's a Stage",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "You may reveal a Normal card in your hand and remove it from the game. If you do, choose a Normal card you did not include in your deck during deck construction, reveal it, and add it to your hand.\nRemove this card from the game. Select a Special card you did not choose to bring during deck construction and add it to your Special cards, face-down.",
+      "keywords": [],
+      "image_file": "na_20_kanawe_o_s_4.png"
+    },
+    {
+      "code": "P1",
+      "name": "Stage Combat",
+      "type": [],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Number to complete: 2\n2 or more total attacks and Reactions to attacks were made this turn.",
+      "keywords": [],
+      "image_file": "na_20_kanawe_o_p_1.png"
+    },
+    {
+      "code": "P2",
+      "name": "Shower of Petals",
+      "type": [],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Number to complete: 1\n3 or more Sakura tokens were moved simultaneously this turn to zones other than an Enhancement in play.",
+      "keywords": [],
+      "image_file": "na_20_kanawe_o_p_2.png"
+    },
+    {
+      "code": "P3",
+      "name": "Beat",
+      "type": [],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Number to complete: 2\nA player's Life changed this turn.",
+      "keywords": [],
+      "image_file": "na_20_kanawe_o_p_3.png"
+    },
+    {
+      "code": "P4",
+      "name": "A Vista",
+      "type": [],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Number to complete: 2\nAn arrow effect was resolved this turn.",
+      "keywords": [],
+      "image_file": "na_20_kanawe_o_p_4.png"
+    },
+    {
+      "code": "P5",
+      "name": "Line Read",
+      "type": [],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Number to complete: 1\nThis Plot was not prepared this turn, and a Throughout card was played this turn.",
+      "keywords": [
+        "Throughout"
+      ],
+      "image_file": "na_20_kanawe_o_p_5.png"
+    },
+    {
+      "code": "P6",
+      "name": "Mise-en-scène",
+      "type": [],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Number to complete: 2\nThe current Distance is 8 or less, and the difference between the current Distance and the Distance at the beginning of this turn is 2 or more.",
+      "keywords": [],
+      "image_file": "na_20_kanawe_o_p_6.png"
+    }
+  ]
+}

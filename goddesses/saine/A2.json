@@ -1,0 +1,192 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "saine",
+    "name": "Saine"
+  },
+  "variant": "A2",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Swing Rush",
+      "type": [
+        "ATK"
+      ],
+      "range": "4-5",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "After Attack: Idea - You attack with \"Range: 4-5, Damage: 2/1\" if you have 1 or fewer Sakura tokens on your Aura.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_02_saine_o_n_1_s6_2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Hilt Slam",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "2-3",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "After Attack: Idea - If you have 1 or fewer Sakura tokens on your Aura:\nShadow (1)→ Distance",
+      "keywords": [
+        "After Attack",
+        "Reaction"
+      ],
+      "image_file": "na_02_saine_o_n_3_s6_2.png"
+    },
+    {
+      "code": "N4",
+      "name": "Outclass",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Forced: Idea - You may play this card as if it were a Reaction if you have 1 or fewer Sakura tokens on your Aura.\nDistance (1)⇔ Shadow",
+      "keywords": [
+        "Forced",
+        "Reaction"
+      ],
+      "image_file": "na_02_saine_o_n_4_s6_2.png"
+    },
+    {
+      "code": "N5",
+      "name": "Space for Master",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nOngoing: If a Sakura token would be moved from this card to Shadow, instead move it to Distance.\nOngoing: Increase the size of the Mastery Zone by 1.",
+      "keywords": [
+        "Charge",
+        "Ongoing"
+      ],
+      "image_file": "na_02_saine_o_n_5_s5.png"
+    },
+    {
+      "code": "N6",
+      "name": "Wavering Crystal",
+      "type": [
+        "ENH",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 1\nInitialize: The attack you played this card as a Reaction to gets -1/+0.\nDisenchant: You attack with \"Range: 0-10, Damage: 1/-, No Reactions\". Then:\nShadow (1)→ Distance.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Initialize",
+        "No Reactions",
+        "Reaction"
+      ],
+      "image_file": "na_02_saine_o_n_6_s3.png"
+    },
+    {
+      "code": "S1",
+      "name": "Rhythmic Arc",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "6",
+      "effects": "You attack with\n\"Range: 3-4, Damage: 1/1\",\n\"Range: 4-5, Damage: 1/1\", and\n\"Range: 3-5, Damage: 2/2\"\nin this order.",
+      "keywords": [],
+      "image_file": "na_02_saine_o_s_1_s2.png"
+    },
+    {
+      "code": "S2",
+      "name": "Resonant Beat",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "8",
+      "effects": "Forced: This card costs 1 less for each Sakura token on your opponent's Aura.\nOpponent's Aura (2)→ Distance",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_02_saine_o_s_2_s2.png"
+    },
+    {
+      "code": "S4",
+      "name": "Saine's Final Stage",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "1-5",
+      "damage": "5/5",
+      "cost": "5",
+      "effects": "Forced: This can only be played as a Reaction to a Special card.",
+      "keywords": [
+        "Forced",
+        "Reaction"
+      ],
+      "image_file": "na_02_saine_o_s_4_s2.png"
+    },
+    {
+      "code": "N2",
+      "name": "Treachery",
+      "type": [
+        "ATK"
+      ],
+      "range": "4-5",
+      "damage": "3/1",
+      "cost": "",
+      "effects": "No Reactions (Special)\nForced: When this Attack is launched, if your opponent's Aura is 1 or less, swap this Attack's Aura damage and Life damage values.",
+      "keywords": [
+        "Forced",
+        "No Reactions"
+      ],
+      "image_file": "na_02_saine_a2_n_2_s8_2.png"
+    },
+    {
+      "code": "N7",
+      "name": "Reverberant Wall",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nOngoing: Treat Sakura tokens on this card as if they were on your Aura whenever you are dealt damage.\nDisenchant: Idea - If it's currently your turn and you have 1 or fewer Sakura tokens on your Aura, you attack with \"Range 0-5, Damage 0/0. After Attack: Deal 2 damage to your opponent's Aura, and the next attack you make this turn gets +0/+1.",
+      "keywords": [
+        "After Attack",
+        "Charge",
+        "Disenchant",
+        "Ongoing"
+      ],
+      "image_file": "na_02_saine_a2_n_7_s7_2.png"
+    },
+    {
+      "code": "S3",
+      "name": "Withering Fragment",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "0-10",
+      "damage": "2/-",
+      "cost": "1",
+      "effects": "Terminal\nAfter Attack: After the attack you played this card as Reaction to resolves, if damage to Aura was chosen for that attack, and you now have no Sakura tokens on your Aura, end the current phase.",
+      "keywords": [
+        "After Attack",
+        "Reaction",
+        "Terminal"
+      ],
+      "image_file": "na_02_saine_a2_s_3_s6_2.png"
+    }
+  ]
+}

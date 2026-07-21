@@ -1,0 +1,202 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "kururu",
+    "name": "Kururu"
+  },
+  "variant": "A1",
+  "cards": [
+    {
+      "code": "N2",
+      "name": "Acceler",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "●●●\n\nYou may choose 1 Throughout card in your hand and play it.",
+      "keywords": [
+        "Throughout"
+      ],
+      "image_file": "na_10_kururu_o_n_2.png"
+    },
+    {
+      "code": "N4",
+      "name": "Tornaydo",
+      "type": [
+        "ACT",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "●●\n\nDeal 5 damage to your opponent's Aura.\n\n●●\n\nDeal 1 damage to your opponent's Life.",
+      "keywords": [
+        "Throughout"
+      ],
+      "image_file": "na_10_kururu_o_n_4.png"
+    },
+    {
+      "code": "N5",
+      "name": "Regainah",
+      "type": [
+        "ACT",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "●●\n\nYou may choose 1 non-Throughout, non-Kururu card from among your discard pile, played pile and Devoted Special cards. Play it, ignoring costs. If you play a card this way, you may chose one of the following and increase or decrease it by 1:\n\n- Each of its Range values\n\n- Either of its Damage values\n\n- Its Charge\n\nForced: You may play this card from discard pile as if it were in your hand if you are doing so by standard timing rules.",
+      "keywords": [
+        "Charge",
+        "Devoted",
+        "Forced",
+        "Throughout"
+      ],
+      "image_file": "na_10_kururu_o_n_5_s7_2.png"
+    },
+    {
+      "code": "N6",
+      "name": "Mozule",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 3\nOngoing: Whenever you play an Action card, you may perform a basic action after it resolves.",
+      "keywords": [
+        "Action",
+        "Charge",
+        "Ongoing"
+      ],
+      "image_file": "na_10_kururu_o_n_6.png"
+    },
+    {
+      "code": "N7",
+      "name": "Reflecta",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 0\n\n●●\n\nInitialize: Move 4 Sakura tokens from Shadow to this card.\n\nOngoing: Your opponent's second attack each turn is automatically cancelled.",
+      "keywords": [
+        "Charge",
+        "Initialize",
+        "Ongoing"
+      ],
+      "image_file": "na_10_kururu_o_n_7.png"
+    },
+    {
+      "code": "S1",
+      "name": "Drain Devil",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Opponent's Aura (1)→ Your Aura\nDevoted: Whenever one of your Devoted Special cards is turned face-down, you may play this card without paying its cost.",
+      "keywords": [
+        "Devoted",
+        "Reaction"
+      ],
+      "image_file": "na_10_kururu_o_s_1.png"
+    },
+    {
+      "code": "S2",
+      "name": "Big Golem",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "4",
+      "effects": "●●●\n\nDevoted: At the end of your turn, you may deal 1 damage to your opponent's Life. If you do, reshuffle your deck.\n\nDevoted: Whenever you play a Throughout card, you may perform a basic action after it resolves.",
+      "keywords": [
+        "Action",
+        "Devoted",
+        "Throughout"
+      ],
+      "image_file": "na_10_kururu_o_s_2_s2.png"
+    },
+    {
+      "code": "S4",
+      "name": "Godly Intervention Simulator: Kururu-Type",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "3",
+      "effects": "●●●●●●●\n\nLook at your opponent's Special cards. You may choose 1 of them. That card becomes Devoted.\n\nYou may choose 1 of your oppponent's Devoted Special cards. Play that card without paying its cost. Remove this card from the game.",
+      "keywords": [
+        "Devoted"
+      ],
+      "image_file": "na_10_kururu_o_s_4.png"
+    },
+    {
+      "code": "N1",
+      "name": "Analyze",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "●●●\n\nChoose 1 card in your discard pile, or 1 random card in your opponent's discard pile. Put that card into its owner's played pile. If the chosen card is an Attack card, deal 1 damage to your opponent's Life. Otherwise, your opponent puts 1 card from their hand into their discard pile.",
+      "keywords": [],
+      "image_file": "na_10_kururu_a1_n_1.png"
+    },
+    {
+      "code": "N3",
+      "name": "Dowsing",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Put the top card of your opponent's deck into their played pile, then choose a card in their played pile.\n\nX ● Y\n\nPlay the chosen card. X is that card's type. Y is that card's subtype.",
+      "keywords": [],
+      "image_file": "na_10_kururu_a1_n_3.png"
+    },
+    {
+      "code": "S3",
+      "name": "Last Research",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "●\n\nIf your opponent's discard pile has 0 cards in it, put 1 card from the top of your opponent's deck into their discard. Your opponent chooses a card in their discard pile, then you declare a card name. Put your opponent's chosen card into their played pile. If the name matched, move 1 Sakura token from Out-of-Game to this card. If there are 2 Sakura tokens on this card, you make the Discovery of the Century.\n\nDevoted: When you reshuffle your deck or play a Throughout card, at the end of this turn you may play this card ignoring any costs. (This effect can stack for multiple uses)",
+      "keywords": [
+        "Devoted",
+        "Throughout"
+      ],
+      "image_file": "na_10_kururu_a1_s_3_s8_2.png"
+    },
+    {
+      "code": "S3Ex1",
+      "name": "Grand Gulliver",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "X",
+      "effects": "Forced: X is the number of Sakura tokens on your Flare.\nDevoted: The Flare Costs of your Special cards become 0.",
+      "keywords": [
+        "Devoted",
+        "Forced"
+      ],
+      "image_file": "na_10_kururu_a1_s_3_ex1.png"
+    }
+  ]
+}

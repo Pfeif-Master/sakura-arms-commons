@@ -1,0 +1,186 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "yukihi",
+    "name": "Yukihi"
+  },
+  "variant": "A1",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Hidden Needles / Kept Needles",
+      "type": [
+        "ATK"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Closed: 4-6 , 3/1\nOpen: 0-2, 1/2",
+      "keywords": [],
+      "image_file": "na_06_yukihi_o_n_1.png"
+    },
+    {
+      "code": "N3",
+      "name": "Hidden Power / Chain Reel",
+      "type": [
+        "ATK"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Closed: 2-5, 1/1\nAfter Attack: Distance (1)⇔ Shadow\nOpen 0-2, 1/1\nAfter Attack:\nDistance (2)→ Shadow",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_06_yukihi_o_n_3.png"
+    },
+    {
+      "code": "N5",
+      "name": "Umbrella Spin",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Open your umbrella, if it was already open close it instead. Then,\nShadow (1)→ Your Aura\nForced: Whenever you open or close your umbrella, you may reveal this card from your hand and:\nShadow (1)→ Your Aura",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_06_yukihi_o_n_5_s9_5.png"
+    },
+    {
+      "code": "N6",
+      "name": "Pull Back / Advance",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Closed: Shadow (1)→ Distance\nOpen: Distance (1)→ Shadow",
+      "keywords": [
+        "Reaction"
+      ],
+      "image_file": "na_06_yukihi_o_n_6.png"
+    },
+    {
+      "code": "N7",
+      "name": "Bind",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nInitialize:\nDistance (1)→ Shadow\nDisenchant:\nShadow (1)→ Distance\nForced: If your umbrella is open, the arrows on this card are reversed.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Forced",
+        "Initialize"
+      ],
+      "image_file": "na_06_yukihi_o_n_7.png"
+    },
+    {
+      "code": "S1",
+      "name": "Gentle Snow",
+      "type": [
+        "ATK"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Closed: 4-5, 3/1\nAfter Attack: You gain 1 Vigor.\nOpen: 0-2, 0/0\nImmediate Resurgence: You open or close your umbrella.",
+      "keywords": [
+        "After Attack",
+        "Immediate Resurgence",
+        "Resurgence"
+      ],
+      "image_file": "na_06_yukihi_o_s_1_s9.png"
+    },
+    {
+      "code": "S3",
+      "name": "Soft Heart",
+      "type": [
+        "ENH",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "3",
+      "effects": "Charge: 7\nOngoing: The Range of your attacks from Yukihi's cards are their Open and Closed Ranges combined.",
+      "keywords": [
+        "Charge",
+        "Ongoing",
+        "Throughout"
+      ],
+      "image_file": "na_06_yukihi_o_s_3.png"
+    },
+    {
+      "code": "S4",
+      "name": "Abrupt Transformation",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "1",
+      "effects": "Open or close your umbrella.\nShadow (1)→ Your Aura",
+      "keywords": [
+        "Reaction"
+      ],
+      "image_file": "na_06_yukihi_o_s_4.png"
+    },
+    {
+      "code": "N2",
+      "name": "Cooperate / Coerce",
+      "type": [
+        "ATK"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Closed: 3-5 2/1\nForced: If there are 4 or more Sakura tokens on your Enhancements in play, this attack gains +0/+1.\nOpen: 1-2, 1/2\nForced: If there are 4 or more Sakura tokens on your Enhancements in play, this attack gains +1/+0.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_06_yukihi_a1_n_2.png"
+    },
+    {
+      "code": "N4",
+      "name": "Weft / Warp",
+      "type": [
+        "ATK"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Closed: 2-8, 1/1\nAfter Attack: Increase the Range of the next attack from a non-Yukihi Megami that you make this turn by 1 in both the close and distant directions. Put this card on the bottom of your deck.\n\nOpen: 0-4, 0/0\nAfter Attack: If this is the first card you've played this turn, choose a non-Throughout card from a non-Yukihi Megami in your played pile and play it.",
+      "keywords": [
+        "After Attack",
+        "Throughout"
+      ],
+      "image_file": "na_06_yukihi_a1_n_4.png"
+    },
+    {
+      "code": "S2",
+      "name": "Graceful Weave",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "4",
+      "effects": "Charge: 1\n\nClosed:\nOngoing: The first time you play a Normal card from a non-Yukihi Megami on each of your turns, after it resolves, you may gain 1 Vigor and move 3 Sakura tokens from Shadow to this card.\n\nOpen:\nOngoing: At the beginning of your turn, you attack with \"Range: 0-5, Damage: 2/2\".",
+      "keywords": [
+        "Charge",
+        "Ongoing"
+      ],
+      "image_file": "na_06_yukihi_a1_s_2.png"
+    }
+  ]
+}

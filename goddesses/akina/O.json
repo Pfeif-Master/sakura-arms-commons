@@ -1,0 +1,191 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "akina",
+    "name": "Akina"
+  },
+  "variant": "O",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Abacus Beads",
+      "type": [
+        "ATK"
+      ],
+      "range": "1-6",
+      "damage": "1/0",
+      "cost": "",
+      "effects": "After Attack: Choose one:\n\n- Gain 1 Vigor.\n\n- Divest.\n\n- Your Flare (1)↔ Your Flow",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_23_akina_o_n_1.png"
+    },
+    {
+      "code": "N2",
+      "name": "Browbeat",
+      "type": [
+        "ATK"
+      ],
+      "range": "4",
+      "damage": "-/0",
+      "cost": "",
+      "effects": "Investment\nForced: If your Funds are higher than your opponent's, this attack gains +0/+1.\nAfter Attack: If your Funds are equal to or less than your opponent's, put this card into your discard.",
+      "keywords": [
+        "After Attack",
+        "Forced"
+      ],
+      "image_file": "na_23_akina_o_n_2_s10_2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Barter",
+      "type": [
+        "ATK"
+      ],
+      "range": "1-5",
+      "damage": "2/0",
+      "cost": "",
+      "effects": "Terminal\nAfter Attack: If your Funds are at least 3 higher than your opponent's, choose a card from non-Akina Megami in your played pile and put it in your hand.\nAfter Attack: If you have more Funds than your opponent, you may perform a basic action.",
+      "keywords": [
+        "Action",
+        "After Attack",
+        "Terminal"
+      ],
+      "image_file": "na_23_akina_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Speculate",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Choose one:\n\n- Your Aura (2)→ Your Flow\n\n- Shadow (2)→ Your Aura",
+      "keywords": [],
+      "image_file": "na_23_akina_o_n_4.png"
+    },
+    {
+      "code": "N5",
+      "name": "Calculate",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "For the rest of the turn, all Range values of attacks are reduced by 1.\n\n(For example, a Range of 3-4 becomes 2-3.)",
+      "keywords": [
+        "Reaction"
+      ],
+      "image_file": "na_23_akina_o_n_5_s10.png"
+    },
+    {
+      "code": "N6",
+      "name": "Contingency",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nRange Restriction (0-3)\nInitialize: Opponent's Flare (2)→ Distance\nOngoing: When Sakura tokens on this card would be transferred to Shadow, instead moved them to your opponent's Flare.",
+      "keywords": [
+        "Charge",
+        "Initialize",
+        "Ongoing"
+      ],
+      "image_file": "na_23_akina_o_n_6_s10.png"
+    },
+    {
+      "code": "N7",
+      "name": "Direct Financing",
+      "type": [
+        "ENH",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nUnguarded, Investment\nInitialize: Opponent's Aura (1)→ Your Aura.\n\nYou may spend 1 Vigor. If you do, perform this arrow effect once more.\nDisenchant: You may attack with \"Range: 2-5, Damage: 1/0\".",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Initialize",
+        "Unguarded",
+        "Throughout"
+      ],
+      "image_file": "na_23_akina_o_n_7_s9.png"
+    },
+    {
+      "code": "S1",
+      "name": "Open Fortune Buyout",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "MR",
+      "effects": "You attack with \"Range: 0-10, Damage: -/1; Forced: If a Reaction is made to this Attack, cancel this Attack; Forced: This Attack's Damage cannot be modified.\"\nThen, if you have more Funds than your opponent, play this card (again, paying its cost).",
+      "keywords": [
+        "Forced",
+        "Reaction"
+      ],
+      "image_file": "na_23_akina_o_s_1.png"
+    },
+    {
+      "code": "S2",
+      "name": "Overflowing Deal Table",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "0-10",
+      "damage": "2/0",
+      "cost": "0",
+      "effects": "After Attack:\n\nYour Flare (1)→ Your Aura\n\nYour Flow (1)→ Your Aura\n\nYour Life (1)→ Your Aura",
+      "keywords": [
+        "After Attack",
+        "Reaction"
+      ],
+      "image_file": "na_23_akina_o_s_2.png"
+    },
+    {
+      "code": "S3",
+      "name": "Turnaround Hedging",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "1",
+      "effects": "Charge: 1\nInitialize: Move 4 Sakura tokens from your Life to your Flare.\nOngoing: Sakura tokens cannot leave this card except by this card's effects.\nOngoing: If you would lose the game when your Life is 0, instead move 4 Sakura tokens from your Flare to your Life, move all Sakura tokens from this card to Shadow, and remove this card from the game.",
+      "keywords": [
+        "Charge",
+        "Initialize",
+        "Ongoing"
+      ],
+      "image_file": "na_23_akina_o_s_3.png"
+    },
+    {
+      "code": "S4",
+      "name": "Akina's Illuminating Audit",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "MR",
+      "effects": "Range Restriction (0-7), Investment\nYou may Divest. If you do, perform up to 2 Recover basic actions and remove this card from the game.\nDevoted: At the beginning of your main phase, you may perform 1 Focus basic action instead of Divesting.",
+      "keywords": [
+        "Action",
+        "Devoted"
+      ],
+      "image_file": "na_23_akina_o_s_4_s9.png"
+    }
+  ]
+}

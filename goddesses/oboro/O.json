@@ -1,0 +1,189 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "oboro",
+    "name": "Oboro"
+  },
+  "variant": "O",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Steel Strings",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-4",
+      "damage": "2/2",
+      "cost": "",
+      "effects": "Trap",
+      "keywords": [],
+      "image_file": "na_05_oboro_o_n_1.png"
+    },
+    {
+      "code": "N2",
+      "name": "Caltrops",
+      "type": [
+        "ATK"
+      ],
+      "range": "2",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "Trap No Reactions\nAfter Attack: If this card was played from your discard pile, look at your opponent's hand. Choose one of those cards and put it into their discard pile.",
+      "keywords": [
+        "After Attack",
+        "No Reactions"
+      ],
+      "image_file": "na_05_oboro_o_n_2_s2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Rush of Blades",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "2-4",
+      "damage": "3/2",
+      "cost": "",
+      "effects": "Forced: This attack gains +1/+1 if your opponent has taken damage to their Aura this turn.",
+      "keywords": [
+        "Forced",
+        "Throughout"
+      ],
+      "image_file": "na_05_oboro_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Ninpo-Walk",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Trap\nShadow (1)→ Distance\nIf this card was played from your discard pile, you may play a card with Trap from your discard pile.",
+      "keywords": [],
+      "image_file": "na_05_oboro_o_n_4_s3.png"
+    },
+    {
+      "code": "N5",
+      "name": "Induce",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Trap\nChoose one:\n・Distance (1)→ Opponent's Aura\n・Opponent's Aura (1)→ Opponent's Flare",
+      "keywords": [
+        "Reaction"
+      ],
+      "image_file": "na_05_oboro_o_n_5.png"
+    },
+    {
+      "code": "N6",
+      "name": "Shadow Cloning",
+      "type": [
+        "ACT",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Reveal a non-Throughout card in your discard pile and play it. Then play it again if it is in your played pile. If the played card is an Attack card, it gains No Reactions (both times).",
+      "keywords": [
+        "No Reactions",
+        "Throughout"
+      ],
+      "image_file": "na_05_oboro_o_n_6.png"
+    },
+    {
+      "code": "N7",
+      "name": "Revitalize",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 4\nUnguarded Trap\nDisenchant: Choose one of your Devoted Special cards and turn it face-down.",
+      "keywords": [
+        "Charge",
+        "Devoted",
+        "Disenchant",
+        "Unguarded"
+      ],
+      "image_file": "na_05_oboro_o_n_7.png"
+    },
+    {
+      "code": "S1",
+      "name": "Kuma-Suke",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "3-4",
+      "damage": "2/2",
+      "cost": "4",
+      "effects": "After Attack: You attack with \"Range: 3-4, Damage: 2/2\" X times, where X is the number of cards in your discard pile.",
+      "keywords": [
+        "After Attack",
+        "Throughout"
+      ],
+      "image_file": "na_05_oboro_o_s_1.png"
+    },
+    {
+      "code": "S2",
+      "name": "Tobi-Kage",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "4",
+      "effects": "Reveal a non-Throughout card in your discard pile and play it. If this card was played as a Reaction to an attack, treat that card as if it were played as a Reaction to that attack.",
+      "keywords": [
+        "Reaction",
+        "Throughout"
+      ],
+      "image_file": "na_05_oboro_o_s_2_s3.png"
+    },
+    {
+      "code": "S3",
+      "name": "Uro-Uo",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Charge: 3\nInitialize: You may move any number of cards from your played pile to your discard pile.\nOngoing: Arrows on your cards you play from your discard pile become double arrows (⇔).\nOngoing/Devoted: You may play 1 extra non-Attack card with Trap from your discard pile just before you reshuffle your deck.",
+      "keywords": [
+        "Charge",
+        "Devoted",
+        "Initialize",
+        "Ongoing"
+      ],
+      "image_file": "na_05_oboro_o_s_3_s8_2.png"
+    },
+    {
+      "code": "S4",
+      "name": "Mi-Kazura",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-7",
+      "damage": "1/1",
+      "cost": "0",
+      "effects": "After Attack: Shadow (1)→ Your Flare\nResurgence: There are no Sakura tokens on your Flare.",
+      "keywords": [
+        "After Attack",
+        "Resurgence"
+      ],
+      "image_file": "na_05_oboro_o_s_4_s3.png"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "hagane",
+    "name": "Hagane"
+  },
+  "variant": "O",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Centrifugal Swing",
+      "type": [
+        "ATK"
+      ],
+      "range": "2-6",
+      "damage": "5/3",
+      "cost": "",
+      "effects": "Centrifuge\nAfter Attack: If it is currently your turn, discard both players' hands, your Vigor becomes 0, and end the current phase.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_08_hagane_o_n_1_s2.png"
+    },
+    {
+      "code": "N2",
+      "name": "Scatter to the Winds",
+      "type": [
+        "ATK"
+      ],
+      "range": "0-6",
+      "damage": "1/-",
+      "cost": "",
+      "effects": "After Attack: If the difference between the current Distance and the Distance at the beginning of this turn is 2 or more, your opponent puts a random card from their hand into their played pile.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_08_hagane_o_n_2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Earthshatter",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "0-3",
+      "damage": "2/-",
+      "cost": "",
+      "effects": "No Reactions\nAfter Attack: Your opponent's Vigor becomes 0. Flinch your opponent.",
+      "keywords": [
+        "After Attack",
+        "No Reactions",
+        "Throughout"
+      ],
+      "image_file": "na_08_hagane_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Recoil",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Based on the current Distance, perform the following:\n5 or more: Distance (1)→ Your Flare\n4 or less: Opponent's Flare (1)→ Distance",
+      "keywords": [],
+      "image_file": "na_08_hagane_o_n_4_s6_2.png"
+    },
+    {
+      "code": "N5",
+      "name": "Waltz of Steel",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Centrifuge\nIf your opponent has 3 or more Sakura tokens on their Flare:\nOpponent's Flare (2)→ Your Aura",
+      "keywords": [],
+      "image_file": "na_08_hagane_o_n_5.png"
+    },
+    {
+      "code": "N6",
+      "name": "Sound the Bell",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Centrifuge\nChoose one, the next attack you make this turn gains those effects:\n・+2/+1\n・ No Reactions and Increased Range (Far 1)",
+      "keywords": [
+        "No Reactions"
+      ],
+      "image_file": "na_08_hagane_o_n_6_s8.png"
+    },
+    {
+      "code": "N7",
+      "name": "Gravity Well",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nAll-Out - Forced: This card's arrow effect moves one additional Sakura token.\nInitialize: Distance (1)→ Your Aura\nOngoing: Decrease the size of the Mastery Zone by 1.",
+      "keywords": [
+        "All-Out",
+        "Charge",
+        "Forced",
+        "Initialize",
+        "Ongoing"
+      ],
+      "image_file": "na_08_hagane_o_n_7_s7_2.png"
+    },
+    {
+      "code": "S1",
+      "name": "Grand Firmament Crash",
+      "type": [
+        "ATK"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "4",
+      "effects": "0-10, X/Y\nOverwhelm\nForced: X is the difference between the current Distance and the Distance at the beginning of this turn. Y is half of X, rounded up.",
+      "keywords": [
+        "Forced",
+        "Overwhelm"
+      ],
+      "image_file": "na_08_hagane_o_s_1_s5.png"
+    },
+    {
+      "code": "S2",
+      "name": "Grand Bourdon Peal",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "If all your other Special cards are Devoted:\nShadow (2)→ Your Life",
+      "keywords": [
+        "Devoted"
+      ],
+      "image_file": "na_08_hagane_o_s_2.png"
+    },
+    {
+      "code": "S3",
+      "name": "Grand Gravity Attract",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "5",
+      "effects": "Distance (3)→ Your Flare\nResurgence: You played a card with Centrifuge this turn, and this card was not played this turn.",
+      "keywords": [
+        "Resurgence"
+      ],
+      "image_file": "na_08_hagane_o_s_3.png"
+    },
+    {
+      "code": "S4",
+      "name": "Grand Sierra Respect",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "3",
+      "effects": "Centrifuge\nChoose two of the following. You may choose the same option more than once:\n\n- Move all the cards in your deck into your played pile.\n\n- Choose a non-Throughout card in your played pile, and play it. When a non-Enhancement card played this way would go to your played pile, move it to discard instead.",
+      "keywords": [
+        "Throughout"
+      ],
+      "image_file": "na_08_hagane_o_s_4_s10.png"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "korunu",
+    "name": "Korunu"
+  },
+  "variant": "O",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Ice Shards",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-4",
+      "damage": "1/1",
+      "cost": "",
+      "effects": "After Attack: Freeze your opponent.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_15_korunu_o_n_1.png"
+    },
+    {
+      "code": "N2",
+      "name": "Cyclone Blade",
+      "type": [
+        "ATK"
+      ],
+      "range": "2-3",
+      "damage": "2/2",
+      "cost": "",
+      "effects": "Forced: If a Reaction is made to this attack, after it resolves:\nDistance (2)⇔ Shadow",
+      "keywords": [
+        "Forced",
+        "Reaction"
+      ],
+      "image_file": "na_15_korunu_o_n_2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Blade Dance",
+      "type": [
+        "ATK"
+      ],
+      "range": "4-5",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "Forced: If your opponent's Aura is full, this attack gets +1/+1.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_15_korunu_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Snow Crossing",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Distance (1)⇔ Shadow\nIf your opponent's Aura is full, you may then:\nShadow (1)→ Distance",
+      "keywords": [],
+      "image_file": "na_15_korunu_o_n_4.png"
+    },
+    {
+      "code": "N5",
+      "name": "Absolute Zero",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "All-Out - You attack with \"Range: 2-5, Damage: 1/2\". Then, Freeze your opponent until their Aura is full.\nPerform a Recover basic action. If your opponent has 3 or more Ice Counters, repeat this effect an additional time.",
+      "keywords": [
+        "Action",
+        "All-Out",
+        "Reaction"
+      ],
+      "image_file": "na_15_korunu_o_n_5_s7_2.png"
+    },
+    {
+      "code": "N6",
+      "name": "Frostbite",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nInitialize: Freeze your opponent.\nOngoing: Your opponent cannot perform the Focus basic action.",
+      "keywords": [
+        "Action",
+        "Charge",
+        "Initialize",
+        "Ongoing"
+      ],
+      "image_file": "na_15_korunu_o_n_6.png"
+    },
+    {
+      "code": "N7",
+      "name": "Rimethorn",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nOngoing: The first non-Special attack you make on each of your turns gets +1/+1.\nOngoing: If your opponent has any Ice Counters, you may choose not to move Sakura tokens from this card as part of the beginning of turn process on your turn.",
+      "keywords": [
+        "Charge",
+        "Ongoing"
+      ],
+      "image_file": "na_15_korunu_o_n_7_s6.png"
+    },
+    {
+      "code": "S1",
+      "name": "Konru Ruyanpe",
+      "type": [
+        "ATK"
+      ],
+      "range": "2-3",
+      "damage": "2/3",
+      "cost": "4",
+      "effects": "After Attack: If your opponent chose to take damage to Aura, Freeze them until their Aura is full.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_15_korunu_o_s_1.png"
+    },
+    {
+      "code": "S2",
+      "name": "Retar Rera",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Cancel the attack you played this card as a Reaction to if your opponent's Aura is full. Otherwise,\nDistance (1)→ Opponent's Aura",
+      "keywords": [
+        "Reaction"
+      ],
+      "image_file": "na_15_korunu_o_s_2.png"
+    },
+    {
+      "code": "S3",
+      "name": "Upastum",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-6",
+      "damage": "0/-",
+      "cost": "0",
+      "effects": "After Attack: Freeze your opponent. (This can't cause this card to Resurge as it has not finished resolving.)\nImmediate Resurgence: Your opponent's Aura becomes full.",
+      "keywords": [
+        "After Attack",
+        "Immediate Resurgence",
+        "Resurgence"
+      ],
+      "image_file": "na_15_korunu_o_s_3.png"
+    },
+    {
+      "code": "S4",
+      "name": "Poru-char To",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Charge: 1\nForced: You may play this card as if it were a Reaction by paying 4 Flare instead of its normal cost.\nInitialize: Distance (1)⇔ Shadow\nFreeze your opponent.\nDisenchant: You may play this card as if its Charge were 4 (paying its cost).",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Forced",
+        "Initialize",
+        "Reaction"
+      ],
+      "image_file": "na_15_korunu_o_s_4_s6.png"
+    }
+  ]
+}

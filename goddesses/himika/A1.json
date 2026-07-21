@@ -1,0 +1,173 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "himika",
+    "name": "Himika"
+  },
+  "variant": "A1",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Shoot",
+      "type": [
+        "ATK"
+      ],
+      "range": "4-10",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "",
+      "keywords": [],
+      "image_file": "na_03_himika_o_n_1.png"
+    },
+    {
+      "code": "N3",
+      "name": "Magnum",
+      "type": [
+        "ATK"
+      ],
+      "range": "5-8",
+      "damage": "3/2",
+      "cost": "",
+      "effects": "After Attack:\nYour Life (1)→ Shadow",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_03_himika_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Barrage",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "5-9",
+      "damage": "3/1",
+      "cost": "",
+      "effects": "Forced: This attack deals Damage to both Aura and Life.",
+      "keywords": [
+        "Forced",
+        "Throughout"
+      ],
+      "image_file": "na_03_himika_o_n_4.png"
+    },
+    {
+      "code": "N6",
+      "name": "Backdraft",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Flinch your opponent.\nInferno - If this is the third or later card you've played this turn, your next other-Megami Attack this turn that has 3 or less Damage to Aura gains +1/+1.",
+      "keywords": [],
+      "image_file": "na_03_himika_o_n_6_s10_2.png"
+    },
+    {
+      "code": "N7",
+      "name": "Smoke",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 3\nOngoing: Cards cannot move Sakura tokens from Distance using arrows (→).",
+      "keywords": [
+        "Charge",
+        "Ongoing"
+      ],
+      "image_file": "na_03_himika_o_n_7.png"
+    },
+    {
+      "code": "S1",
+      "name": "Red Bullet",
+      "type": [
+        "ATK"
+      ],
+      "range": "5-10",
+      "damage": "3/1",
+      "cost": "0",
+      "effects": "",
+      "keywords": [],
+      "image_file": "na_03_himika_o_s_1.png"
+    },
+    {
+      "code": "S3",
+      "name": "Scarlet Visions",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "3",
+      "effects": "Draw two cards, then discard a card.",
+      "keywords": [],
+      "image_file": "na_03_himika_o_s_3.png"
+    },
+    {
+      "code": "S4",
+      "name": "Vermillion Field",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Inferno - If this is the third or later card you've played this turn:\nShadow (2)→ Distance\nResurgence: You have no cards in your hand.",
+      "keywords": [
+        "Resurgence"
+      ],
+      "image_file": "na_03_himika_o_s_4.png"
+    },
+    {
+      "code": "N2",
+      "name": "Path of Flame",
+      "type": [
+        "ATK"
+      ],
+      "range": "1-3",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "Forced: Inferno - This attack gains +0/+1 if this is the third or later card you've played this turn.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_03_himika_a1_n_2.png"
+    },
+    {
+      "code": "N5",
+      "name": "Killing Intent",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "If you have no cards in your hand:\nOpponent's Aura (2)→ Shadow",
+      "keywords": [],
+      "image_file": "na_03_himika_a1_n_5.png"
+    },
+    {
+      "code": "S2",
+      "name": "Blazing Sun - Crimson Himika",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "0-7",
+      "damage": "X/X",
+      "cost": "5",
+      "effects": "No Reactions\nForced: X is equal to 8 minus the current Distance.\nAfter Attack: You lose the game.",
+      "keywords": [
+        "After Attack",
+        "Forced",
+        "No Reactions",
+        "Throughout"
+      ],
+      "image_file": "na_03_himika_a1_s_2_s6_2.png"
+    }
+  ]
+}

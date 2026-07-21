@@ -1,0 +1,244 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "yatsuha",
+    "name": "Yatsuha"
+  },
+  "variant": "AA1",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Astral Claw",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-4",
+      "damage": "3/2",
+      "cost": "",
+      "effects": "No Reactions (Normal)\nAfter Attack: Your Aura (1)→ Opponent's Flare",
+      "keywords": [
+        "After Attack",
+        "No Reactions"
+      ],
+      "image_file": "na_16_yatsuha_o_n_1_s5.png"
+    },
+    {
+      "code": "N2",
+      "name": "Grim Edict",
+      "type": [
+        "ATK"
+      ],
+      "range": "4",
+      "damage": "3/1",
+      "cost": "",
+      "effects": "No Reactions (Normal)\nForced: This attack gains +0/+X, where X is the number of Reflections.\nAfter Attack: Flinch yourself.",
+      "keywords": [
+        "After Attack",
+        "Forced",
+        "No Reactions"
+      ],
+      "image_file": "na_16_yatsuha_o_n_2_s5.png"
+    },
+    {
+      "code": "N3",
+      "name": "Devil of the Mirror",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "2-3",
+      "damage": "5/3",
+      "cost": "",
+      "effects": "After Attack: Your Life (1)→ Shadow",
+      "keywords": [
+        "After Attack",
+        "Throughout"
+      ],
+      "image_file": "na_16_yatsuha_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Phantom Stride",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Gain 1 Vigor. Choose one:\n\n- For the rest of the turn, the current Distance is increased by 1, and the size of the Mastery Zone is increased by 1.\n\n- For the rest of the turn, the current Distance is decreased by 1, and the size of the Mastery Zone is decreased by 1.",
+      "keywords": [],
+      "image_file": "na_16_yatsuha_o_n_4.png"
+    },
+    {
+      "code": "N5",
+      "name": "Determination",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Choose one or both:\n\n- Your Aura (1)⇔ Your Flare\n\n- Opponent's Aura (1)⇔ Opponent's Flare",
+      "keywords": [
+        "Reaction"
+      ],
+      "image_file": "na_16_yatsuha_o_n_5.png"
+    },
+    {
+      "code": "N6",
+      "name": "Pact of Glass",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Opponent's Flare (1)→ Your Aura\nAt the end of this turn, if your Opponent's Flare is less than or equal to yours:\nYour Aura (1)→ Opponent's Flare",
+      "keywords": [
+        "Reaction"
+      ],
+      "image_file": "na_16_yatsuha_o_n_6.png"
+    },
+    {
+      "code": "S1",
+      "name": "Vengeful Spirit of the Twin Mirrors",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "4",
+      "effects": "If you have less Life than your opponent, copy the Attack you played this card as a Reaction to. Make that Attack, treating it as if it were played as a Reaction to the original Attack. (The copy has the same Range, Damage, and After Attack effects as the original after all modifying effects have been made. It has Overwhelm if the original does. Its source Megami is the same as the original's. Forced effects are not copied.)\nCancel the non-Special attack you played this card as a Reaction to.",
+      "keywords": [
+        "After Attack",
+        "Forced",
+        "Overwhelm",
+        "Reaction"
+      ],
+      "image_file": "na_16_yatsuha_o_s_1.png"
+    },
+    {
+      "code": "S2",
+      "name": "Lullaby of the Four Mirrors",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Choose a non-Special Enhancement in play. Move all Sakura tokens from that card to Shadow.\nIf that card is now in its owner's played pile, you may play it. If you did, and that card was Throughout, this card gains Terminal.",
+      "keywords": [
+        "Terminal",
+        "Throughout"
+      ],
+      "image_file": "na_16_yatsuha_o_s_2_s6_2.png"
+    },
+    {
+      "code": "S3",
+      "name": "Celestial River of the Six Mirrors",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-7",
+      "damage": "3/1",
+      "cost": "5",
+      "effects": "Overwhelm, No Reactions (Normal)\nForced: This Attack gains +X/+X, where X is the number of Reflections.",
+      "keywords": [
+        "Forced",
+        "No Reactions",
+        "Overwhelm"
+      ],
+      "image_file": "na_16_yatsuha_o_s_3.png"
+    },
+    {
+      "code": "N7",
+      "name": "A World Unknown",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 1\nForced: If this is the first card you play this game, you may use Sakura tokens from outside the game for its Charge.\nDisenchant: Perform two Forward Movement basic actions. Remove this card from the game, and add your set aside \"A World of Hope\" to your Special cards, face-down.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Forced"
+      ],
+      "image_file": "na_16_yatsuha_aa1_n_7.png"
+    },
+    {
+      "code": "N7Ex1",
+      "name": "A World of Hope",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Begin your Journey at the starting location of your choice.\nDevoted: At the beginning of each turn, resolve the effect of your current location, then move your Sakura token one location clockwise. If you would resolve your starting location's effect for the second time, instead resolve Homecoming.",
+      "keywords": [
+        "Devoted"
+      ],
+      "image_file": "na_16_yatsuha_aa1_n_7_ex1.png"
+    },
+    {
+      "code": "N7Ex2",
+      "name": "Her Ideology",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "0",
+      "effects": "Choose a card in your Memory and return it to your hand.\nDevoted: If you would draw a card, you may instead return a card from your Memory to your hand.\nDevoted: If you would take damage from reshuffling your deck, you may instead choose a card in your Memory, reveal it, and remove it from the game.\n(You may Perfect a card returning from your Memory by revealing it.)",
+      "keywords": [
+        "Devoted"
+      ],
+      "image_file": "na_16_yatsuha_aa1_n_7_ex2.png"
+    },
+    {
+      "code": "S4",
+      "name": "Her Determined Self",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "4",
+      "effects": "You may reveal and Perfect 1 Yatsuha card from your played pile, discard pile, or hand. Afterward, you may place it on top of your deck.\nDevoted: Instead of performing Reaction to an Attack you may remove this card from the game, then put a non-Yatsuha Megami card from your hand into your played pile. If you do, Cancel that attack. (You can do this against an Attack with No Reactions.)",
+      "keywords": [
+        "Devoted",
+        "No Reactions",
+        "Reaction"
+      ],
+      "image_file": "na_16_yatsuha_aa1_s_4.png"
+    },
+    {
+      "code": "T1",
+      "name": "Journey",
+      "type": [],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "In clockwise order:\n\n- Gain 1 Vigor.\n\n- Choose an Enhancement in play. Either move a Sakura token from that card to Shadow, or a Sakura token from Shadow to that card.\n\n- Choose a card in your discard or played pile and put it on the bottom of your deck.\n\n- Draw a card.",
+      "keywords": [],
+      "image_file": "na_16_yatsuha_aa1_t_1.png"
+    },
+    {
+      "code": "T2",
+      "name": "Journey in the Land of Falling Sakura & Homecoming",
+      "type": [],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Journey in the Land of Falling Sakura\nFlip your Journey card to the petal side, and rotate it such that a side of your choice is on the bottom from your perspective. That is your starting location. Then, move a Sakura token from Shadow to that location.\nHomecoming\nChoose up to one card in your hand. Put all of your other Normal cards from all in-game zones into your Memory. Move the Sakura token on this card to Shadow. Add your set aside \"Her Ideology\" to your Special cards, face-down.",
+      "keywords": [],
+      "image_file": "na_16_yatsuha_aa1_t_2.png"
+    }
+  ]
+}

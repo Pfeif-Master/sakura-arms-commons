@@ -1,0 +1,195 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "misora",
+    "name": "Misora"
+  },
+  "variant": "O",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Fluent Shoot",
+      "type": [
+        "ATK"
+      ],
+      "range": "4-7",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "Forced: If your Aim is correct, this attack's damage to Aura becomes \"-\".\nAfter Attack: If the current Distance equals your aim: Shadow (1) → Your Aura.",
+      "keywords": [
+        "After Attack",
+        "Forced"
+      ],
+      "image_file": "na_25_misora_o_n_1.png"
+    },
+    {
+      "code": "N2",
+      "name": "Sharpstrike",
+      "type": [
+        "ATK"
+      ],
+      "range": "2-4",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "After Attack: You may increase or decrease your Aim by 1.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_25_misora_o_n_2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Ventilate",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "2-5",
+      "damage": "1/1",
+      "cost": "",
+      "effects": "After Attack: Perform the option below based on the difference between the current Distance and your Aim.\n\n- If Distance > Your Aim: Distance (1) → Shadow\n\n- If Distance = Your Aim: Shadow (1) → Your Aura\n\n- If Distance < Your Aim: Shadow (1) → Distance",
+      "keywords": [
+        "After Attack",
+        "Reaction"
+      ],
+      "image_file": "na_25_misora_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Twin Arrows",
+      "type": [
+        "ATK",
+        "THR"
+      ],
+      "range": "5-15",
+      "damage": "5/1",
+      "cost": "",
+      "effects": "Tracking\nAfter Attack: Your opponent must put an attack card from their hand into their played pile. If they cannot, they must reveal their hand, then put the top 3 cards of their deck into their discard pile.",
+      "keywords": [
+        "After Attack",
+        "Throughout"
+      ],
+      "image_file": "na_25_misora_o_n_4.png"
+    },
+    {
+      "code": "N5",
+      "name": "Honing",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Gain 1 vigor.\nYour next attack this turn from a non-Misora Megami's normal attack card that doesn't have \"-\" damage to Aura gains \"+1/+1\" if your Aim is correct.",
+      "keywords": [],
+      "image_file": "na_25_misora_o_n_5.png"
+    },
+    {
+      "code": "N6",
+      "name": "Tracking Strike",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Choose a non-Throughout Normal Attack card from your discard pile or from the non-Misora Megami cards that you did not include in your deck during deck construction. Give it Tracking and then play it. When a card played from out of the game in this way changes zones, instead remove it from the game face-down.\n\n(Return it to \"didn't include in deck during construction\" status)",
+      "keywords": [
+        "Throughout"
+      ],
+      "image_file": "na_25_misora_o_n_6.png"
+    },
+    {
+      "code": "N7",
+      "name": "Wings of Sky",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nTerminal, Range Restriction (0-3)\nInitialize: Opponent's Aura (2) → Distance\nDisenchant: For the rest of this turn, the current Distance is increased by 1 and the size of the Mastery Zone is increased by 1.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Initialize",
+        "Terminal"
+      ],
+      "image_file": "na_25_misora_o_n_7.png"
+    },
+    {
+      "code": "S1",
+      "name": "Beyond the Sight",
+      "type": [
+        "ATK"
+      ],
+      "range": "X",
+      "damage": "-/1",
+      "cost": "2",
+      "effects": "Tracking, No Reactions\nForced: X is 3 plus 2 times the number of Sakura tokens on this card.\nAfter Attack: If X is 7 or more, put your opponent's deck into their discard pile.\nDevoted: At the end of your turn, move a Sakura token from Shadow to this card, then turn this card face-down.",
+      "keywords": [
+        "After Attack",
+        "Devoted",
+        "Forced",
+        "No Reactions"
+      ],
+      "image_file": "na_25_misora_o_s_1.png"
+    },
+    {
+      "code": "S2",
+      "name": "Crowded Clouds",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "1",
+      "effects": "Charge: 1\nOngoing: The current Distance becomes equal to your Aim if your Aim has a value.\nOngoing: You cannot perform the Forward Movement or Retreat basic actions.",
+      "keywords": [
+        "Charge",
+        "Ongoing"
+      ],
+      "image_file": "na_25_misora_o_s_2.png"
+    },
+    {
+      "code": "S3",
+      "name": "Illusionalize",
+      "type": [
+        "ENH",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Charge: 3\nInitialize: Cancel the Normal attack card you played this card as a reaction to if your Aim is inside the attack's range values, then Seal it.\nDisenchant: Put the sealed card in your opponent's played pile.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Initialize",
+        "Reaction"
+      ],
+      "image_file": "na_25_misora_o_s_3.png"
+    },
+    {
+      "code": "S4",
+      "name": "Misora's Sky",
+      "type": [
+        "ENH",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "5",
+      "effects": "Charge: 2\nOngoing: The current Distance is increased by 5.\nDisenchant: Opponent's Life (1) → Distance,\n\nOpponent's Aura (1) → Distance,\n\nOpponent's Flare (1) → Distance.\nDevoted: This card cannot be played.",
+      "keywords": [
+        "Charge",
+        "Devoted",
+        "Disenchant",
+        "Ongoing",
+        "Throughout"
+      ],
+      "image_file": "na_25_misora_o_s_4.png"
+    }
+  ]
+}

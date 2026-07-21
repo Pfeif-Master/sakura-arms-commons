@@ -1,0 +1,222 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "hatsumi",
+    "name": "Hatsumi"
+  },
+  "variant": "A1",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Torpedo",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-5",
+      "damage": "0/0",
+      "cost": "",
+      "effects": "Forced: If there is a tailwind, this attack gains +2/+2.\nAfter Attack: If there is a headwind, Distance (2)⇔ Shadow.",
+      "keywords": [
+        "After Attack",
+        "Forced"
+      ],
+      "image_file": "na_17_hatsumi_o_n_1.png"
+    },
+    {
+      "code": "N2",
+      "name": "Torrent",
+      "type": [
+        "ATK"
+      ],
+      "range": "4-5",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "Forced: If there is a tailwind, this attack gains +1/+1.\nAll-Out - Forced: This attack gains \"No Reactions (Normal)\". Damage dealt by this attack moves Sakura tokens to Distance instead of to Shadow or to Flare.",
+      "keywords": [
+        "All-Out",
+        "Forced",
+        "No Reactions"
+      ],
+      "image_file": "na_17_hatsumi_o_n_2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Acid Spray",
+      "type": [
+        "ATK"
+      ],
+      "range": "5-6",
+      "damage": "3/1",
+      "cost": "",
+      "effects": "Forced: If there is a headwind, damage dealt by this attack to Life moves Sakura tokens to Shadow instead of to Flare.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_17_hatsumi_o_n_3.png"
+    },
+    {
+      "code": "N5",
+      "name": "Batten Down",
+      "type": [
+        "ACT",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Shadow (3)→ Your Aura\nYou may draw a card. If there is a headwind, your maximum hand size is increased by 1 this turn.",
+      "keywords": [
+        "Throughout"
+      ],
+      "image_file": "na_17_hatsumi_o_n_5_s7_2.png"
+    },
+    {
+      "code": "N6",
+      "name": "Compass",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 3\nOngoing: Your attacks gain Range: 5 (in addition to their normal Range). Your opponent's attacks lose Range: 5. If there are multiple copies of this effect in play, they cancel each other out.\n(This additional Range is added or removed before other effects that increase or decrease Range are applied.)\nDisenchant: Shadow (1)→ Your Aura",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Ongoing"
+      ],
+      "image_file": "na_17_hatsumi_o_n_6.png"
+    },
+    {
+      "code": "N7",
+      "name": "Wavecall",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 1\nOngoing: Sakura tokens cannot leave this card unless it's your turn and there is a tailwind.\nOngoing/Disenchant: At the beginning of your turn and when this Disenchants, you may put a card from your discard pile on top of your deck.\nDisenchant: Perform up to 1 basic action, then you attack with \"Range: 2-7, Damage: 1/-.\"",
+      "keywords": [
+        "Action",
+        "Charge",
+        "Disenchant",
+        "Ongoing"
+      ],
+      "image_file": "na_17_hatsumi_o_n_7_s8.png"
+    },
+    {
+      "code": "S2",
+      "name": "Aquiform Salvo",
+      "type": [
+        "ATK"
+      ],
+      "range": "5-6",
+      "damage": "2/2",
+      "cost": "2",
+      "effects": "Forced: When this card would be turned face-down, you may perform a basic action immediately before doing so.\nImmediate Resurgence: On your opponent's turn, the current Distance becomes at least 2 lesser than it was at the beginning of the turn.",
+      "keywords": [
+        "Action",
+        "Forced",
+        "Immediate Resurgence",
+        "Resurgence"
+      ],
+      "image_file": "na_17_hatsumi_o_s_2.png"
+    },
+    {
+      "code": "S3",
+      "name": "Phaneritic Lighthouse",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "1",
+      "effects": "Flinch yourself unless there is a headwind.\nDevoted: Increase the size of the Mastery Zone by 1.\nDevoted: On your opponent's turn, when your opponent plays a non-Attack card from their hand, instead of resolving that card's effects, place it in its owner's played pile and turn this card face-down.",
+      "keywords": [
+        "Devoted"
+      ],
+      "image_file": "na_17_hatsumi_o_s_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Divebomb",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nUnguarded\nInitialize: Submerge.\nDisenchant: You attack with \"Range: 1-7, Damage: -/1, No Reactions\".",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Initialize",
+        "No Reactions",
+        "Unguarded"
+      ],
+      "image_file": "na_17_hatsumi_a1_n_4.png"
+    },
+    {
+      "code": "S1",
+      "name": "Cetacean Ocean",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-5",
+      "damage": "2/1",
+      "cost": "3",
+      "effects": "Forced: If there is a tailwind, this attack gains +1/+2.\nAfter Attack: If there is a headwind, Shadow (2)→ Distance, then turn this card face-down.",
+      "keywords": [
+        "After Attack",
+        "Forced"
+      ],
+      "image_file": "na_17_hatsumi_a1_s_1.png"
+    },
+    {
+      "code": "S4",
+      "name": "Benthic Strait",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Charge: 2\nInitialize: Submerge. Flinch your opponent.\nDisenchant: If there is a tailwind, deal 1 damage to your opponent's Aura and Life.\nResurgence: There is a headwind.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Initialize",
+        "Resurgence"
+      ],
+      "image_file": "na_17_hatsumi_a1_s_4.png"
+    },
+    {
+      "code": "Di1",
+      "name": "Forward Submersion",
+      "type": [],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "For the rest of the turn, the current Distance is decreased by 1, and the size of the Mastery Zone is decreased by 1.\nThen, if an attack caused this card to be revealed, immediately check its Range. If the current Distance isn't in Range, that attack fails to initiate, and there is a tailwind next turn.\n(A failed Normal Attack card is put into its owner's played pile. A failed Special Attack card becomes Devoted. A failed attack cannot be Reacted to.)",
+      "keywords": [
+        "Devoted"
+      ],
+      "image_file": "na_17_hatsumi_a1_di1.png"
+    },
+    {
+      "code": "Di2",
+      "name": "Backward Submersion",
+      "type": [],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "For the rest of the turn, the current Distance is increased by 1, and the size of the Mastery Zone is increased by 1.\nThen, if an attack caused this card to be revealed, immediately check its Range. If the current Distance isn't in Range, that attack fails to initiate, and there is a tailwind next turn.\n(A failed Normal Attack card is put into its owner's played pile. A failed Special Attack card becomes Devoted. A failed attack cannot be Reacted to.)",
+      "keywords": [
+        "Devoted"
+      ],
+      "image_file": "na_17_hatsumi_a1_di2.png"
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "innealra",
+    "name": "Innealra"
+  },
+  "variant": "O2",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Spear Twist",
+      "type": [
+        "ATK"
+      ],
+      "range": "1-5",
+      "damage": "1/1",
+      "cost": "",
+      "effects": "After Attack: Resonate.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_26_innealra_o_n_1_s10_2.png"
+    },
+    {
+      "code": "N5",
+      "name": "Struggles of Life",
+      "type": [
+        "ACT",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Perform up to 1 basic action.\nResolve the effects of your Fates on Past, Present, and Future in that order.\n\n(This is not Resonance, so Fate does not move.)",
+      "keywords": [
+        "Action",
+        "Throughout"
+      ],
+      "image_file": "na_26_innealra_o_n_5.png"
+    },
+    {
+      "code": "N7",
+      "name": "Deviation",
+      "type": [
+        "ENH",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 1\nInitialize: Shadow (1)→ Your Aura\nDisenchant: You may move your Past Fate towards Unseen Fate.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Initialize",
+        "Reaction"
+      ],
+      "image_file": "na_26_innealra_o_n_7.png"
+    },
+    {
+      "code": "S4",
+      "name": "Inneal Nornir Entwined",
+      "type": [
+        "ENH",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "5",
+      "effects": "Charge: 5\nInitialize: You may discard any number of cards from your hand. Perform up to that many basic actions.\nOngoing: Lead your Fate into Entwined Fate.\nDevoted: This card cannot be used.",
+      "keywords": [
+        "Charge",
+        "Devoted",
+        "Initialize",
+        "Ongoing",
+        "Throughout"
+      ],
+      "image_file": "na_26_innealra_o_s_4.png"
+    },
+    {
+      "code": "N2",
+      "name": "Blade Fracturing",
+      "type": [
+        "ATK"
+      ],
+      "range": "4-5",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "Forced: If you've Resonated this turn, this attack gains +0/+1.\nForced: If you've played an other-Megami card this turn, this attack gains +0/+1.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_26_innealra_o2_n_2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Resounding Spear",
+      "type": [
+        "ATK"
+      ],
+      "range": "4-6",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "After Attack: Choose one of the following. If this attack was Reacted to, your opponent chooses for you:\n\n- Resonate.\n\n- Move your Past Fate towards Unseen Fate.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_26_innealra_o2_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Bewilderment",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Perform up to 1 Recover or Retreat basic action.\nResonate.",
+      "keywords": [
+        "Action"
+      ],
+      "image_file": "na_26_innealra_o2_n_4.png"
+    },
+    {
+      "code": "N6",
+      "name": "Ephemeral Will",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nInitialize / Disenchant: You may move your Past Fate towards Unseen Fate.\nForced: Sakura tokens moved off of this card move to Lost instead of Shadow.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Forced",
+        "Initialize"
+      ],
+      "image_file": "na_26_innealra_o2_n_6.png"
+    },
+    {
+      "code": "S1",
+      "name": "Spéir Ureer (Jittering Horizon)",
+      "type": [
+        "ATK"
+      ],
+      "range": "5-10",
+      "damage": "4/4",
+      "cost": "7",
+      "effects": "",
+      "keywords": [],
+      "image_file": "na_26_innealra_o2_s_1.png"
+    },
+    {
+      "code": "S2",
+      "name": "Snáthaid Douzred (Needle Concurrence)",
+      "type": [
+        "ENH",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "5",
+      "effects": "Charge: 1\nOngoing: Your opponent's attacks get -1/+0.\nOngoing: After an opponent attack resolves, deal 1 damage to your opponent's Aura.",
+      "keywords": [
+        "Charge",
+        "Ongoing",
+        "Reaction"
+      ],
+      "image_file": "na_26_innealra_o2_s_2.png"
+    },
+    {
+      "code": "S3",
+      "name": "Cruinne Annya (Universe Unidentified)",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "0",
+      "effects": "You may move your Past Fate towards Unseen Fate.\nYour Aura (1)⇔ Lost\nDevoted: At the beginning of either player's turn, attack with \"Range: 0-10, 1/1, Forced: Damage dealt by this attack moves Sakura tokens to Lost instead of to Shadow or Flare\". Then, remove this card from the game.",
+      "keywords": [
+        "Devoted",
+        "Forced",
+        "Reaction"
+      ],
+      "image_file": "na_26_innealra_o2_s_3_s10_2.png"
+    },
+    {
+      "code": "F1",
+      "name": "Aspiration",
+      "type": [
+        "Fate"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "(Starts: Past)\nLost (3)→ Shadow\n\nAttack with \"Range: 0-3, X/1\". X is equal to the number of Sakura tokens that moved from this effect's arrow.\n\n[Entwined]\n\nYou attack with \"Range: 0-X, 3/5, No Reactions, Forced: X is equal to Lost\".\n\nLost (ꝏ)→ Shadow",
+      "keywords": [
+        "Forced",
+        "No Reactions"
+      ],
+      "image_file": "na_26_innealra_o2_f_1.png"
+    },
+    {
+      "code": "F2",
+      "name": "Fluctuating",
+      "type": [
+        "Fate"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "(Starts: Present)\nPerform one based on current Distance.\n\n5 or more: Distance (2)→ Shadow\n\n3 or less: Shadow (2)→ Distance\n\n[Entwined]\n\nDistance (3)⇔ Shadow\n\nYou may choose to move a smaller number of Sakura tokens through this effect.",
+      "keywords": [],
+      "image_file": "na_26_innealra_o2_f_2.png"
+    },
+    {
+      "code": "F3",
+      "name": "Interspersing",
+      "type": [
+        "Fate"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "(Starts: Future)\nFlinch yourself.\n\nYou attack with \"Range 3-5, 2/2\".\n\n[Entwined]\n\nYou attack with \"Range 2-5, 3/2\".",
+      "keywords": [],
+      "image_file": "na_26_innealra_o2_f_3.png"
+    },
+    {
+      "code": "F4",
+      "name": "Atoning",
+      "type": [
+        "Fate"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "(Starts: Unseen)\nShadow (2)→ Your Aura\n\nShadow (1)→ Opponent Aura\n\n[Entwined]\n\nShadow (3)→ Your Aura",
+      "keywords": [],
+      "image_file": "na_26_innealra_o2_f_4.png"
+    }
+  ]
+}

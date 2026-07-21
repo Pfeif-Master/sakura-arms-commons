@@ -1,0 +1,253 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "innealra",
+    "name": "Innealra"
+  },
+  "variant": "O1",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Spear Twist",
+      "type": [
+        "ATK"
+      ],
+      "range": "1-5",
+      "damage": "1/1",
+      "cost": "",
+      "effects": "After Attack: Resonate.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_26_innealra_o_n_1_s10_2.png"
+    },
+    {
+      "code": "N5",
+      "name": "Struggles of Life",
+      "type": [
+        "ACT",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Perform up to 1 basic action.\nResolve the effects of your Fates on Past, Present, and Future in that order.\n\n(This is not Resonance, so Fate does not move.)",
+      "keywords": [
+        "Action",
+        "Throughout"
+      ],
+      "image_file": "na_26_innealra_o_n_5.png"
+    },
+    {
+      "code": "N7",
+      "name": "Deviation",
+      "type": [
+        "ENH",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 1\nInitialize: Shadow (1)→ Your Aura\nDisenchant: You may move your Past Fate towards Unseen Fate.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Initialize",
+        "Reaction"
+      ],
+      "image_file": "na_26_innealra_o_n_7.png"
+    },
+    {
+      "code": "S4",
+      "name": "Inneal Nornir Entwined",
+      "type": [
+        "ENH",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "5",
+      "effects": "Charge: 5\nInitialize: You may discard any number of cards from your hand. Perform up to that many basic actions.\nOngoing: Lead your Fate into Entwined Fate.\nDevoted: This card cannot be used.",
+      "keywords": [
+        "Charge",
+        "Devoted",
+        "Initialize",
+        "Ongoing",
+        "Throughout"
+      ],
+      "image_file": "na_26_innealra_o_s_4.png"
+    },
+    {
+      "code": "N2",
+      "name": "Execrate",
+      "type": [
+        "ATK"
+      ],
+      "range": "3",
+      "damage": "-/0",
+      "cost": "",
+      "effects": "Forced: If you have Resonated this turn, this attack gains +0/+1.\nForced: If you've played an other-Megami card this turn, this attack gains Range Extend (Far 2).",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_26_innealra_o1_n_2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Ancestral Spear",
+      "type": [
+        "ATK"
+      ],
+      "range": "5-8",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "After Attack: Choose one of the following. If this attack was Reacted to, your opponent chooses for you:\n\n- Resonate.\n\n- Move your Past Fate towards Unseen Fate.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_26_innealra_o1_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Regret",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Flinch your opponent.\n\nResonate.",
+      "keywords": [],
+      "image_file": "na_26_innealra_o1_n_4.png"
+    },
+    {
+      "code": "N6",
+      "name": "Ephemeral Will",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\nInitialize / Disenchant: You may move your Past Fate towards Unseen Fate.\nForced: Sakura tokens moved off of this card move to Lost instead of Shadow.",
+      "keywords": [
+        "Charge",
+        "Disenchant",
+        "Forced",
+        "Initialize"
+      ],
+      "image_file": "na_26_innealra_o1_n_6.png"
+    },
+    {
+      "code": "S1",
+      "name": "Spéir Sarabaer (Exposing Horizon)",
+      "type": [
+        "ATK"
+      ],
+      "range": "4",
+      "damage": "-/1",
+      "cost": "2",
+      "effects": "Forced: This attack gains Range Extend (Close X) and Range Extend (Far Y). X is equal to the number of Devoted Specials your opponent has. Y is equal to the number of cards in your opponent's played pile.\nResurgence: You've Resonated 2 or more times this turn.",
+      "keywords": [
+        "Devoted",
+        "Forced",
+        "Resurgence"
+      ],
+      "image_file": "na_26_innealra_o1_s_1.png"
+    },
+    {
+      "code": "S2",
+      "name": "Adhlacadh Siramakas (Burying Whiteout)",
+      "type": [
+        "ENH",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "1",
+      "effects": "Charge: 1\nOngoing: Your opponent's attacks cannot have their damage increased above their printed value.\n\n(Setting and swapping still function normally.)",
+      "keywords": [
+        "Charge",
+        "Ongoing",
+        "Reaction"
+      ],
+      "image_file": "na_26_innealra_o1_s_2.png"
+    },
+    {
+      "code": "S3",
+      "name": "Cruinne Annya (Universe Unidentified)",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "0",
+      "effects": "You may move your Past Fate towards Unseen Fate.\nYour Aura (1)⇔ Lost\nDevoted: At the beginning of either player's turn, attack with \"Range: 0-10, 1/1, Forced: Damage dealt by this attack moves Sakura tokens to Lost instead of to Shadow or Flare\". Then, remove this card from the game.",
+      "keywords": [
+        "Devoted",
+        "Forced",
+        "Reaction"
+      ],
+      "image_file": "na_26_innealra_o1_s_3.png"
+    },
+    {
+      "code": "F1",
+      "name": "Aspiration",
+      "type": [
+        "Fate"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "(Starts: Past)\nLost (3)→ Shadow\n\nAttack with \"Range: 0-3, X/1\". X is equal to the number of Sakura tokens that moved from this effect's arrow.\n\n[Entwined]\n\nYou attack with \"Range: 0-X, 3/5, No Reactions, Forced: X is equal to Lost\".\n\nLost (ꝏ)→ Shadow",
+      "keywords": [
+        "Forced",
+        "No Reactions"
+      ],
+      "image_file": "na_26_innealra_o1_f_1.png"
+    },
+    {
+      "code": "F2",
+      "name": "Condolence",
+      "type": [
+        "Fate"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "(Starts: Present)\nDuring this turn, you cannot perform Advance or Retreat basic actions.\n\nOpponent Flare (1)→ Opponent Aura\n\n[Entwined]\n\nDuring this turn, you cannot perform basic actions.\n\nDeal 1 damage to your opponent's Life.",
+      "keywords": [],
+      "image_file": "na_26_innealra_o1_f_2.png"
+    },
+    {
+      "code": "F3",
+      "name": "Indignance",
+      "type": [
+        "Fate"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "(Starts: Future)\nIf this Fate is in your Past, deal 1 damage to your opponent's Life. If you do, put 1 Reaction card from your hand into your played pile. If you cannot, reveal your hand.\n\n[Entwined]\n\nIf you haven't played Normal cards during this turn, deal 1 damage to your opponent's Life.",
+      "keywords": [
+        "Reaction"
+      ],
+      "image_file": "na_26_innealra_o1_f_3.png"
+    },
+    {
+      "code": "F4",
+      "name": "Somnolence",
+      "type": [
+        "Fate"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "(Starts: Unseen)\nDiscard 1 card from the top of both your deck and your Opponent's deck.\n\nIf this Fate is in your Past, perform this once more.\n\n[Entwined]\n\nIf you haven't performed basic actions during this turn, deal 1 damage to your opponent's Life.",
+      "keywords": [],
+      "image_file": "na_26_innealra_o1_f_4.png"
+    }
+  ]
+}

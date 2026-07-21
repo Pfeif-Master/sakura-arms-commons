@@ -1,0 +1,209 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "kamuwi",
+    "name": "Kamuwi"
+  },
+  "variant": "O",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Crimson Edge",
+      "type": [
+        "ATK"
+      ],
+      "range": "3",
+      "damage": "3/1",
+      "cost": "",
+      "effects": "(+1): Forced: This attack gains +1/+1.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_21_kamuwi_o_n_1.png"
+    },
+    {
+      "code": "N2",
+      "name": "Scattering Strike",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-4",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "(+1): Forced: This Attack gains +1/+0.\n\n(+1): After Attack: If your opponent's Aura is 4 or less, Opponent's Aura (1)→ Your Aura",
+      "keywords": [
+        "After Attack",
+        "Forced"
+      ],
+      "image_file": "na_21_kamuwi_o_n_2_s8_2.png"
+    },
+    {
+      "code": "N3",
+      "name": "Flurry of Blades",
+      "type": [
+        "ATK"
+      ],
+      "range": "2-4",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "(+1): All-Out: After Attack: You attack with \"Range: 2-4, Damage: 1/1\" three times.",
+      "keywords": [
+        "After Attack",
+        "All-Out"
+      ],
+      "image_file": "na_21_kamuwi_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Sever",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "1-4",
+      "damage": "1/1",
+      "cost": "",
+      "effects": "Forced: This card cannot be played except as a Reaction to an attack.\n\n(+2): After Attack: Cancel the damage of the attack you played this card as a Reaction to. If that attack is Special or Throughout, increase your Taboo gauge by 2.",
+      "keywords": [
+        "After Attack",
+        "Forced",
+        "Reaction",
+        "Throughout"
+      ],
+      "image_file": "na_21_kamuwi_o_n_4_s7_2.png"
+    },
+    {
+      "code": "N5",
+      "name": "Jagged Weave",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Based on the current Distance, perform the following:\n5 or more: Distance (2)→ Shadow\n2 to 4: Your next non-Special attack from a non-Kamuwi Megami this turn gains +1/+0 and No Reactions (Normal).\n1 or less: Shadow (2)→ Distance",
+      "keywords": [
+        "No Reactions"
+      ],
+      "image_file": "na_21_kamuwi_o_n_5.png"
+    },
+    {
+      "code": "N6",
+      "name": "Flowing Blood",
+      "type": [
+        "ACT",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Choose two, then resolve them starting with the topmost:\n\n- You attack with \"Range: 5-9, Damage: 4/1\".\n\n- If the current Distance is 5 or more, Distance (2)→ Shadow\n\n- You attack with \"Range: 2-4, Damage: 2/2\".\n\n- Shadow (2)→ Your Aura",
+      "keywords": [
+        "Throughout"
+      ],
+      "image_file": "na_21_kamuwi_o_n_6.png"
+    },
+    {
+      "code": "N7",
+      "name": "Sanguine Spray",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 2\n\n(+1): Initialize: You attack with \"Range: 3, Damage: 2/2, Unavoidable\".\n\nUnguarded\nOngoing: If Sakura tokens would be moved to your opponent's Aura, instead move them to Shadow. If you do, move 1 Sakura token from this card to Shadow.",
+      "keywords": [
+        "Charge",
+        "Initialize",
+        "Ongoing",
+        "Unavoidable",
+        "Unguarded"
+      ],
+      "image_file": "na_21_kamuwi_o_n_7.png"
+    },
+    {
+      "code": "S1",
+      "name": "Kindle",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "5",
+      "effects": "(+4): Move all Sakura tokens in your Flare to Shadow. Add your set-aside \"Daybreak\" to your Special cards, face-down.",
+      "keywords": [],
+      "image_file": "na_21_kamuwi_o_s_1_s10_2.png"
+    },
+    {
+      "code": "S1Ex1",
+      "name": "Daybreak",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-7",
+      "damage": "6/4",
+      "cost": "6",
+      "effects": "Overwhelm\nForced: If a Normal Reaction is made to this attack, instead of resolving that Reaction, put it into its owner's played pile and this attack gets -1/+0. If a Special Reaction is made to this attack, instead of resolving that Reaction, it becomes Devoted and this attack gets -1/-1.\nAfter Attack: Remove this card from the game.",
+      "keywords": [
+        "After Attack",
+        "Devoted",
+        "Forced",
+        "Overwhelm",
+        "Reaction"
+      ],
+      "image_file": "na_21_kamuwi_o_s_1_ex1.png"
+    },
+    {
+      "code": "S2",
+      "name": "Gravewalk",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "3",
+      "effects": "Charge: 4\n\n(+2): Initialize: You attack with \"Range: 3-4, Damage: 3/3, No Reactions (Normal)\". Deal 1 damage to your Life.\n\nForced: As long as there are Sakura tokens on this card, you cannot win the game.",
+      "keywords": [
+        "Charge",
+        "Forced",
+        "Initialize",
+        "No Reactions"
+      ],
+      "image_file": "na_21_kamuwi_o_s_2_s7_2.png"
+    },
+    {
+      "code": "S3",
+      "name": "Carcass",
+      "type": [
+        "ATK",
+        "REA"
+      ],
+      "range": "0-6",
+      "damage": "0/0",
+      "cost": "1",
+      "effects": "After Attack: The next time this turn your opponent plays a card from the same Megami as the card you played this card as a Reaction to, as an additional cost they must put a card from the same Megami from their hand into their played pile.\nImmediate Resurgence: Your Taboo gauge becomes a multiple of 6.",
+      "keywords": [
+        "After Attack",
+        "Immediate Resurgence",
+        "Reaction",
+        "Resurgence"
+      ],
+      "image_file": "na_21_kamuwi_o_s_3.png"
+    },
+    {
+      "code": "S4",
+      "name": "Balance",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "3",
+      "effects": "Choose up to 3. You may choose the same option more than once:\n\n- Distance (1)→ Shadow\n\n- If your Life is 8 or less, increase your Taboo gauge by 1. If you do, Your Aura (1)→ Your Life",
+      "keywords": [],
+      "image_file": "na_21_kamuwi_o_s_4_s8_2.png"
+    }
+  ]
+}

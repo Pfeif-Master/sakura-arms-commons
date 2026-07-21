@@ -1,0 +1,238 @@
+{
+  "edition": "NA",
+  "season": "S10-2",
+  "goddess": {
+    "id": "thallya",
+    "name": "Thallya"
+  },
+  "variant": "A1",
+  "cards": [
+    {
+      "code": "N1",
+      "name": "Burning Steam",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-5",
+      "damage": "2/1",
+      "cost": "",
+      "effects": "After Attack: Maneuver.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_11_thallya_o_n_1.png"
+    },
+    {
+      "code": "N2",
+      "name": "Waving Edge",
+      "type": [
+        "ATK"
+      ],
+      "range": "1-3",
+      "damage": "3/1",
+      "cost": "",
+      "effects": "Combust\nAfter Attack: Maneuver.",
+      "keywords": [
+        "After Attack"
+      ],
+      "image_file": "na_11_thallya_o_n_2_s9_5.png"
+    },
+    {
+      "code": "N3",
+      "name": "Shield Charge",
+      "type": [
+        "ATK"
+      ],
+      "range": "1",
+      "damage": "3/2",
+      "cost": "",
+      "effects": "Combust\nForced: Damage dealt by this attack moves Sakura tokens to Distance instead of to Shadow or to Flare.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_11_thallya_o_n_3.png"
+    },
+    {
+      "code": "N4",
+      "name": "Steam Cannon",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-7",
+      "damage": "1/1",
+      "cost": "",
+      "effects": "Combust\nAll-Out: Forced: This Attack gets 1 increased Range in both the near and distant directions, and gains +2/+2.\nAfter Attack: If this card was not played as All-Out, recover 2 burned Artificial Sakura tokens.",
+      "keywords": [
+        "After Attack",
+        "All-Out",
+        "Forced"
+      ],
+      "image_file": "na_11_thallya_o_n_4_s8_2.png"
+    },
+    {
+      "code": "N6",
+      "name": "Roaring",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "You may burn 2 Artificial Sakura tokens on your machine. If you do, gain 1 Vigor, your opponent loses 1 Vigor, and flinch your opponent.\nYou may spend 2 Vigor. If you do, recover 3 burned Artificial Sakura tokens.",
+      "keywords": [],
+      "image_file": "na_11_thallya_o_n_6.png"
+    },
+    {
+      "code": "N7",
+      "name": "Turbo Switch",
+      "type": [
+        "ACT",
+        "REA"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Combust\nManeuver.",
+      "keywords": [
+        "Reaction"
+      ],
+      "image_file": "na_11_thallya_o_n_7.png"
+    },
+    {
+      "code": "S3",
+      "name": "Thallya's Masterpiece",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Charge: 3\nOngoing: When you burn Artificial Sakura tokens, rather than moving tokens from your machine to burned, move tokens from burned to your machine instead.\n(If Artificial Sakura in your burned area are insufficient, you cannot burn or Combust.)",
+      "keywords": [
+        "Charge",
+        "Ongoing"
+      ],
+      "image_file": "na_11_thallya_o_s_3_s9_5.png"
+    },
+    {
+      "code": "S4",
+      "name": "Julia's BlackBox",
+      "type": [
+        "ACT",
+        "THR"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "If there are no Artificial Sakura tokens on your machine, TransForm it and recover 2 burned Artificial Sakura tokens. Otherwise, turn this card face-down.",
+      "keywords": [
+        "Throughout"
+      ],
+      "image_file": "na_11_thallya_o_s_4_s3.png"
+    },
+    {
+      "code": "TF2",
+      "name": "Form: NAGA",
+      "type": [],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "TransForm: If your opponent has 3 or more Sakura tokens on their Flare, move all but 2 of them to Shadow.\nAdditional basic action (\"Gamma-Ray\"): Put the top card of your opponent's deck into their played pile.",
+      "keywords": [
+        "Action"
+      ],
+      "image_file": "na_11_thallya_o_tf_2.png"
+    },
+    {
+      "code": "N5",
+      "name": "Quick Change",
+      "type": [
+        "ENH"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "Charge: 3\nInitialize: Recover 1 burned Artificial Sakura token. Then, choose one of your set aside TransForm cards and seal it under this card. (Do not resolve its TransForm effect.)\nOngoing: The Forced and Additional basic action effects of the sealed card are active.\nDisenchant: Return the sealed card to your set aside cards.",
+      "keywords": [
+        "Action",
+        "Charge",
+        "Disenchant",
+        "Forced",
+        "Initialize",
+        "Ongoing"
+      ],
+      "image_file": "na_11_thallya_a1_n_5.png"
+    },
+    {
+      "code": "S1",
+      "name": "BlackBox NEO",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "1",
+      "effects": "Terminal\nRecover 1 burned Artificial Sakura token. Then, if you have no burned Artificial Sakura tokens, move 1 Sakura token from Shadow to this card. If there are 2 Sakura tokens on this card, move them all to Shadow and TransForm your machine.\nResurgence: There are 3 or fewer Artificial Sakura tokens on your machine, or your machine TransFormed this turn.",
+      "keywords": [
+        "Resurgence",
+        "Terminal"
+      ],
+      "image_file": "na_11_thallya_a1_s_1.png"
+    },
+    {
+      "code": "S2",
+      "name": "OMNIS-Blaster",
+      "type": [
+        "ATK"
+      ],
+      "range": "3-10",
+      "damage": "X/X",
+      "cost": "X",
+      "effects": "Forced: X is equal the number of times your machine has TransFormed this game.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_11_thallya_a1_s_2.png"
+    },
+    {
+      "code": "TF1",
+      "name": "Form: KINNARI",
+      "type": [],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "TransForm: Discard your opponent's deck.\nForced (\"Zeta-Voice\"): After your opponent reshuffles their deck, you may attack with \"Range: 2, 4, 6, Damage: 2/2\".",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_11_thallya_a1_tf_1.png"
+    },
+    {
+      "code": "TF3",
+      "name": "Form: ASURA",
+      "type": [],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "TransForm: Your opponent puts a card from their discard pile into their played pile. Repeat this process a total of one more time.\nAdditional basic action (\"Sigma-Drive\"): You attack with \"Range: 3, 5, Damage: 3/2, After Attack: Flinch yourself.\" This action can only be performed once a turn.",
+      "keywords": [
+        "Action",
+        "After Attack"
+      ],
+      "image_file": "na_11_thallya_a1_tf_3_s6.png"
+    },
+    {
+      "code": "TF4",
+      "name": "Form: DEVA",
+      "type": [],
+      "range": "",
+      "damage": "",
+      "cost": "",
+      "effects": "TransForm: Recover 2 burned Artificial Sakura tokens. Perform 2 Recover basic actions.\nForced (\"Phi-Cycle\"): Whenever the number of cards in your opponent's played pile becomes an even number other than 0, gain 1 Vigor.",
+      "keywords": [
+        "Forced"
+      ],
+      "image_file": "na_11_thallya_a1_tf_4.png"
+    }
+  ]
+}
