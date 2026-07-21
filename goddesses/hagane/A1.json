@@ -186,7 +186,23 @@
       "keywords": [
         "Forced"
       ],
-      "image_file": "na_08_hagane_a1_s_1_ex1.png"
+      "image_file": "na_08_hagane_a1_s_1_ex1.png",
+      "mechanism": {
+        "anvil_sakura": [
+          {
+            "count": 0,
+            "effect": "This attack gains +1/+0 and increased Range (far, 1)."
+          },
+          {
+            "count": 1,
+            "effect": "This attack gains +1/+1 and increased Range (far, 1)."
+          },
+          {
+            "count": 2,
+            "effect": "This attack gains +1/+1, increased Range (far, 1), and cannot be cancelled."
+          }
+        ]
+      }
     }
   ]
 }

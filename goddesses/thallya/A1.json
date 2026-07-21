@@ -28,10 +28,10 @@
       "type": [
         "ATK"
       ],
-      "range": "1-3",
+      "range": "1-4",
       "damage": "3/1",
       "cost": "",
-      "effects": "Combust\nAfter Attack: Maneuver.",
+      "effects": "Combust\nAfter Attack: Perform up to 1 Basic Action. Then, Maneuver.",
       "keywords": [
         "After Attack"
       ],

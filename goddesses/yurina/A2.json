@@ -158,7 +158,7 @@
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "Charge: 3\nOngoing: The first time each turn your opponent's Aura changes due to a basic action or damage from an attack, after that basic action of attack resolves, you may choose one:\n\n- Perform a Recover basic action. Then, you may perform a Focus basic action.\n\n- You attack with \"Range: 3-5, Damage: 2/1\".",
+      "effects": "Charge: 3\nOngoing: The first time each turn your opponent's Aura changes due to a basic action or damage from an attack, after that basic action or attack resolves, you may choose one:\n\n- Perform a Recover basic action. Then, you may perform a Focus basic action.\n\n- You attack with \"Range: 3-5, Damage: 2/1\".",
       "keywords": [
         "Action",
         "Charge",

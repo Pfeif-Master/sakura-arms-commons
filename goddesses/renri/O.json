@@ -156,7 +156,7 @@
       "range": "",
       "damage": "",
       "cost": "2",
-      "effects": "Choose a Normal card with Falsehood that you did not include in your deck during deck construction, reveal it, and play it. Then, remove it from the game. If this card was played as a Reaction to an attack, treat that card as if it were played as a Reaction to that attack.\ne\nResurgence: There are 3 or more Normal cards among your played pile and Enhancements in play.",
+      "effects": "Choose a Normal card with Falsehood that you did not include in your deck during deck construction, reveal it, and play it. Then, remove it from the game. If this card was played as a Reaction to an attack, treat that card as if it were played as a Reaction to that attack.\nResurgence: There are 3 or more Normal cards among your played pile and Enhancements in play.",
       "keywords": [
         "Reaction",
         "Resurgence"

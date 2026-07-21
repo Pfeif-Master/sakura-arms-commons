@@ -117,10 +117,10 @@
       "type": [
         "ATK"
       ],
-      "range": "",
-      "damage": "",
+      "range": "1,3,5,7",
+      "damage": "1/1",
       "cost": "1",
-      "effects": "1,3,5,7, 1/1\nImmediate Resurgence: Your Maneuver changes the Distance.",
+      "effects": "Immediate Resurgence: Your Maneuver changes the Distance.",
       "keywords": [
         "Immediate Resurgence",
         "Resurgence"

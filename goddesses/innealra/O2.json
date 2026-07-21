@@ -125,19 +125,17 @@
     },
     {
       "code": "N6",
-      "name": "Ephemeral Will",
+      "name": "Brittle Will",
       "type": [
         "ENH"
       ],
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "Charge: 2\nInitialize / Disenchant: You may move your Past Fate towards Unseen Fate.\nForced: Sakura tokens moved off of this card move to Lost instead of Shadow.",
+      "effects": "Charge: 4\nOngoing: If Sakura tokens are moved to opponent's Aura from anything other than a Recover basic action, they are moved to this card instead.\nOngoing: When your opponent performs a Recover basic action, after that resolves transfer a Sakura token from this card to Shadow.",
       "keywords": [
         "Charge",
-        "Disenchant",
-        "Forced",
-        "Initialize"
+        "Ongoing"
       ],
       "image_file": "na_26_innealra_o2_n_6.png"
     },
@@ -174,36 +172,31 @@
     },
     {
       "code": "S3",
-      "name": "Cruinne Annya (Universe Unidentified)",
+      "name": "Scrios Horis (Destroying Desire)",
       "type": [
-        "ACT",
-        "REA"
+        "ATK"
       ],
-      "range": "",
-      "damage": "",
-      "cost": "0",
-      "effects": "You may move your Past Fate towards Unseen Fate.\nYour Aura (1)⇔ Lost\nDevoted: At the beginning of either player's turn, attack with \"Range: 0-10, 1/1, Forced: Damage dealt by this attack moves Sakura tokens to Lost instead of to Shadow or Flare\". Then, remove this card from the game.",
+      "range": "1-3",
+      "damage": "1/1",
+      "cost": "1",
+      "effects": "Forced: Aura Damage dealt by this attack moves Sakura tokens to Distance instead of to Shadow.\nResurgence: You've Resonated 2 or more times this turn.",
       "keywords": [
-        "Devoted",
         "Forced",
-        "Reaction"
+        "Resurgence"
       ],
       "image_file": "na_26_innealra_o2_s_3_s10_2.png"
     },
     {
       "code": "F1",
-      "name": "Aspiration",
+      "name": "Disorienting",
       "type": [
         "Fate"
       ],
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "(Starts: Past)\nLost (3)→ Shadow\n\nAttack with \"Range: 0-3, X/1\". X is equal to the number of Sakura tokens that moved from this effect's arrow.\n\n[Entwined]\n\nYou attack with \"Range: 0-X, 3/5, No Reactions, Forced: X is equal to Lost\".\n\nLost (ꝏ)→ Shadow",
-      "keywords": [
-        "Forced",
-        "No Reactions"
-      ],
+      "effects": "(Starts: Past)\nOpponent Aura (1)→ Opponent Flare\nIf Opponent's Aura is 5 or higher, this arrow moves 1 more Sakura token.\n\n[Entwined]\n\nOpponent Aura (2)→ Your Flare",
+      "keywords": [],
       "image_file": "na_26_innealra_o2_f_1.png"
     },
     {

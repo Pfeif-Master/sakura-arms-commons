@@ -123,18 +123,17 @@
     },
     {
       "code": "N6",
-      "name": "Ephemeral Will",
+      "name": "Wretched Will",
       "type": [
         "ENH"
       ],
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "Charge: 2\nInitialize / Disenchant: You may move your Past Fate towards Unseen Fate.\nForced: Sakura tokens moved off of this card move to Lost instead of Shadow.",
+      "effects": "Charge: 2\nInitialize / Disenchant: Your opponent moves 1 card from their discard pile or hand to their played pile.",
       "keywords": [
         "Charge",
         "Disenchant",
-        "Forced",
         "Initialize"
       ],
       "image_file": "na_26_innealra_o1_n_6.png"
@@ -176,36 +175,30 @@
     },
     {
       "code": "S3",
-      "name": "Cruinne Annya (Universe Unidentified)",
+      "name": "Im Kurenazm (Within Lingering Dusk)",
       "type": [
-        "ACT",
-        "REA"
+        "ACT"
       ],
       "range": "",
       "damage": "",
-      "cost": "0",
-      "effects": "You may move your Past Fate towards Unseen Fate.\nYour Aura (1)⇔ Lost\nDevoted: At the beginning of either player's turn, attack with \"Range: 0-10, 1/1, Forced: Damage dealt by this attack moves Sakura tokens to Lost instead of to Shadow or Flare\". Then, remove this card from the game.",
+      "cost": "3",
+      "effects": "Devoted: Cards in your opponent's played pile do not move when they reshuffle their deck.\nDevoted: After your opponent shuffles their deck, remove this card from the game.",
       "keywords": [
-        "Devoted",
-        "Forced",
-        "Reaction"
+        "Devoted"
       ],
       "image_file": "na_26_innealra_o1_s_3.png"
     },
     {
       "code": "F1",
-      "name": "Aspiration",
+      "name": "Remembrance",
       "type": [
         "Fate"
       ],
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "(Starts: Past)\nLost (3)→ Shadow\n\nAttack with \"Range: 0-3, X/1\". X is equal to the number of Sakura tokens that moved from this effect's arrow.\n\n[Entwined]\n\nYou attack with \"Range: 0-X, 3/5, No Reactions, Forced: X is equal to Lost\".\n\nLost (ꝏ)→ Shadow",
-      "keywords": [
-        "Forced",
-        "No Reactions"
-      ],
+      "effects": "(Starts: Past)\nDuring this turn, you cannot launch attacks.\nIf Distance is 5 or less:\nOpponent Aura (1)→ Distance\nIf this Fate is in your Past, perform this once more.\n\n[Entwined]\n\nDuring this turn, you cannot play Normal cards.\nDeal 1 damage to your opponent's Life.",
+      "keywords": [],
       "image_file": "na_26_innealra_o1_f_1.png"
     },
     {

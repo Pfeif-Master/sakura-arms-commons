@@ -17,6 +17,14 @@
       "damage": "3/1",
       "cost": "",
       "effects": "(+1): Forced: This attack gains +1/+1.",
+      "oath": {
+        "frames": [
+          {
+            "taboo_increase": 1,
+            "effect": "Forced: This attack gains +1/+1."
+          }
+        ]
+      },
       "keywords": [
         "Forced"
       ],
@@ -32,6 +40,18 @@
       "damage": "2/1",
       "cost": "",
       "effects": "(+1): Forced: This Attack gains +1/+0.\n\n(+1): After Attack: If your opponent's Aura is 4 or less, Opponent's Aura (1)→ Your Aura",
+      "oath": {
+        "frames": [
+          {
+            "taboo_increase": 1,
+            "effect": "Forced: This Attack gains +1/+0."
+          },
+          {
+            "taboo_increase": 1,
+            "effect": "After Attack: If your opponent's Aura is 4 or less, Opponent's Aura (1)→ Your Aura"
+          }
+        ]
+      },
       "keywords": [
         "After Attack",
         "Forced"
@@ -48,6 +68,14 @@
       "damage": "2/1",
       "cost": "",
       "effects": "(+1): All-Out: After Attack: You attack with \"Range: 2-4, Damage: 1/1\" three times.",
+      "oath": {
+        "frames": [
+          {
+            "taboo_increase": 1,
+            "effect": "All-Out: After Attack: You attack with \"Range: 2-4, Damage: 1/1\" three times."
+          }
+        ]
+      },
       "keywords": [
         "After Attack",
         "All-Out"
@@ -65,6 +93,14 @@
       "damage": "1/1",
       "cost": "",
       "effects": "Forced: This card cannot be played except as a Reaction to an attack.\n\n(+2): After Attack: Cancel the damage of the attack you played this card as a Reaction to. If that attack is Special or Throughout, increase your Taboo gauge by 2.",
+      "oath": {
+        "frames": [
+          {
+            "taboo_increase": 2,
+            "effect": "After Attack: Cancel the damage of the attack you played this card as a Reaction to. If that attack is Special or Throughout, increase your Taboo gauge by 2."
+          }
+        ]
+      },
       "keywords": [
         "After Attack",
         "Forced",
@@ -114,6 +150,14 @@
       "damage": "",
       "cost": "",
       "effects": "Charge: 2\n\n(+1): Initialize: You attack with \"Range: 3, Damage: 2/2, Unavoidable\".\n\nUnguarded\nOngoing: If Sakura tokens would be moved to your opponent's Aura, instead move them to Shadow. If you do, move 1 Sakura token from this card to Shadow.",
+      "oath": {
+        "frames": [
+          {
+            "taboo_increase": 1,
+            "effect": "Initialize: You attack with \"Range: 3, Damage: 2/2, Unavoidable\"."
+          }
+        ]
+      },
       "keywords": [
         "Charge",
         "Initialize",
@@ -133,6 +177,14 @@
       "damage": "",
       "cost": "5",
       "effects": "(+4): Move all Sakura tokens in your Flare to Shadow. Add your set-aside \"Daybreak\" to your Special cards, face-down.",
+      "oath": {
+        "frames": [
+          {
+            "taboo_increase": 4,
+            "effect": "Move all Sakura tokens in your Flare to Shadow. Add your set-aside \"Daybreak\" to your Special cards, face-down."
+          }
+        ]
+      },
       "keywords": [],
       "image_file": "na_21_kamuwi_o_s_1_s10_2.png"
     },
@@ -165,6 +217,14 @@
       "damage": "",
       "cost": "3",
       "effects": "Charge: 4\n\n(+2): Initialize: You attack with \"Range: 3-4, Damage: 3/3, No Reactions (Normal)\". Deal 1 damage to your Life.\n\nForced: As long as there are Sakura tokens on this card, you cannot win the game.",
+      "oath": {
+        "frames": [
+          {
+            "taboo_increase": 2,
+            "effect": "Initialize: You attack with \"Range: 3-4, Damage: 3/3, No Reactions (Normal)\". Deal 1 damage to your Life."
+          }
+        ]
+      },
       "keywords": [
         "Charge",
         "Forced",

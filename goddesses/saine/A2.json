@@ -161,7 +161,7 @@
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "Charge: 2\nOngoing: Treat Sakura tokens on this card as if they were on your Aura whenever you are dealt damage.\nDisenchant: Idea - If it's currently your turn and you have 1 or fewer Sakura tokens on your Aura, you attack with \"Range 0-5, Damage 0/0. After Attack: Deal 2 damage to your opponent's Aura, and the next attack you make this turn gets +0/+1.",
+      "effects": "Charge: 2\nOngoing: Treat Sakura tokens on this card as if they were on your Aura whenever you are dealt damage.\nDisenchant: Idea - If it's currently your turn and you have 1 or fewer Sakura tokens on your Aura, you attack with \"Range: 0-5, Damage: 0/0. After Attack: Deal 2 damage to your opponent's Aura, and the next attack you make this turn gets +0/+1.\"",
       "keywords": [
         "After Attack",
         "Charge",

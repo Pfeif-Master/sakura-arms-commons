@@ -26,10 +26,10 @@
       "type": [
         "ATK"
       ],
-      "range": "",
-      "damage": "",
+      "range": "2-3",
+      "damage": "{1/1}",
       "cost": "",
-      "effects": "2-3, {1/1}\nAfter Attack: Attack with \"Range: 2-3, Damage: {1/2}, Forced: If the number of your Laceration tokens on your opponent's Aura is equal to their Aura or higher, the opponent cannot choose to take this damage to Aura.\"",
+      "effects": "After Attack: Attack with \"Range: 2-3, Damage: {1/2}, Forced: If the number of your Laceration tokens on your opponent's Aura is equal to their Aura or higher, the opponent cannot choose to take this damage to Aura.\"",
       "keywords": [
         "After Attack",
         "Forced"
@@ -63,7 +63,7 @@
         "THR"
       ],
       "range": "2-5",
-      "damage": "2/3",
+      "damage": "{2/3}",
       "cost": "",
       "effects": "After Attack: Flinch your opponent, then add 1 Laceration to your Aura, Flare, or Life.",
       "keywords": [
@@ -141,10 +141,10 @@
       "type": [
         "ATK"
       ],
-      "range": "",
-      "damage": "",
+      "range": "3",
+      "damage": "{2/1}",
       "cost": "{2}",
-      "effects": "3, {2/1}\nAfter Attack: If the opponent chose to take damage to Life, your next attack this turn with 2 Aura damage or less has its damage values changed to Laceration.\nResurgence: The total of your Aura and Flare are 6 or less combined.",
+      "effects": "After Attack: If the opponent chose to take damage to Life, your next attack this turn with 2 Aura damage or less has its damage values changed to Laceration.\nResurgence: The total of your Aura and Flare are 6 or less combined.",
       "keywords": [
         "After Attack",
         "Resurgence"
