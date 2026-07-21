@@ -188,15 +188,15 @@
     },
     {
       "code": "N6",
-      "name": "Roar",
+      "name": "Great Storm",
       "type": [
-        "ACT",
+        "ENH",
         "THR"
       ],
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "Choose one:\n\n- Flinch your opponent, then increase your Wind and Thunder God gauges by 1 each.\n\n- Double your Thunder God gauge.\nThen, if either your Wind God gauge or Thunder God gauge is 7 or more, deal 1 damage to your opponent's Aura and perform up to 2 basic actions.",
+      "effects": "Charge: 0\nInitialize: Choose one 3 times. You may choose the same option more than once:\n\n- Increase your Wind God or Thunder God gauge by 1.\n\n- Move 1 Sakura token from Shadow to this card.\n\nOngoing: At the end of your and your opponent's turns, you attack with \"Range: 0-4, Damage: 1/1, No Reactions\".\nOngoing: Each turn, your opponent's first Attack gets +0/-1.",
       "keywords": [
         "Throughout"
       ],
