@@ -16,7 +16,7 @@
       "range": "4-5",
       "damage": "2/1",
       "cost": "",
-      "effects": "After Attack: Idea - You attack with \"Range: 4-5, Damage: 2/1\" if you have 1 or fewer Sakura tokens on your Aura.",
+      "effects": "After Attack: Idea - You attack with \"Range: 4-5, Damage: 2/1\".",
       "keywords": [
         "After Attack"
       ],
@@ -32,7 +32,7 @@
       "range": "2-3",
       "damage": "2/1",
       "cost": "",
-      "effects": "After Attack: Idea - If you have 1 or fewer Sakura tokens on your Aura:\nShadow (1)→ Distance",
+      "effects": "After Attack: Idea - Shadow (1)→ Distance",
       "keywords": [
         "After Attack",
         "Reaction"
@@ -48,7 +48,7 @@
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "Forced: Idea - You may play this card as if it were a Reaction if you have 1 or fewer Sakura tokens on your Aura.\nDistance (1)⇔ Shadow",
+      "effects": "Forced: Idea - You may play this card as if it were a Reaction.\nDistance (1)⇔ Shadow",
       "keywords": [
         "Forced",
         "Reaction"
@@ -161,7 +161,7 @@
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "Charge: 2\nOngoing: Treat Sakura tokens on this card as if they were on your Aura whenever you are dealt damage.\nDisenchant: Idea - If it's currently your turn and you have 1 or fewer Sakura tokens on your Aura, you attack with \"Range: 0-5, Damage: 0/0. After Attack: Deal 2 damage to your opponent's Aura, and the next attack you make this turn gets +0/+1.\"",
+      "effects": "Charge: 2\nOngoing: Treat Sakura tokens on this card as if they were on your Aura whenever you are dealt damage.\nDisenchant: Idea - If it's currently your turn, you attack with \"Range: 0-5, Damage: 0/0. After Attack: Deal 2 damage to your opponent's Aura, and the next attack you make this turn gets +0/+1.\"",
       "keywords": [
         "After Attack",
         "Charge",

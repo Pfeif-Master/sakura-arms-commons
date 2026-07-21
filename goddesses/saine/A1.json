@@ -33,7 +33,7 @@
       "range": "2-3",
       "damage": "2/1",
       "cost": "",
-      "effects": "After Attack: Idea - If you have 1 or fewer Sakura tokens on your Aura:\nShadow (1)→ Distance",
+      "effects": "After Attack: Idea - Shadow (1)→ Distance",
       "keywords": [
         "After Attack",
         "Reaction"
@@ -49,7 +49,7 @@
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "Forced: Idea - You may play this card as if it were a Reaction if you have 1 or fewer Sakura tokens on your Aura.\nDistance (1)⇔ Shadow",
+      "effects": "Forced: Idea - You may play this card as if it were a Reaction.\nDistance (1)⇔ Shadow",
       "keywords": [
         "Forced",
         "Reaction"
@@ -113,7 +113,7 @@
       "range": "0-10",
       "damage": "1/1",
       "cost": "2",
-      "effects": "After Attack: The attack you played this card as a Reaction to gets -1/-1.\nResurgence: Idea - You have 1 or fewer Sakura tokens on your Aura.",
+      "effects": "After Attack: The attack you played this card as a Reaction to gets -1/-1.\nResurgence: Idea",
       "keywords": [
         "After Attack",
         "Reaction",
@@ -154,7 +154,7 @@
         "Devoted",
         "Reaction"
       ],
-      "image_file": "na_02_saine_o_n_1_s6_2.png"
+      "image_file": "na_02_saine_a1_n_1_rework.png"
     },
     {
       "code": "N6",
@@ -174,7 +174,7 @@
         "No Reactions",
         "Ongoing"
       ],
-      "image_file": "na_02_saine_a1_n_6.png"
+      "image_file": "na_02_saine_a1_n_6_rework.png"
     },
     {
       "code": "S2",
@@ -185,14 +185,14 @@
       "range": "",
       "damage": "",
       "cost": "2",
-      "effects": "Forced: Idea - If you have 1 or fewer Sakura tokens on your Aura, this card costs 1 less to play.\nFor the rest of this turn, you cannot launch any Attacks.\nDevoted: Your attacks from non-Saine Megami gain +0/+1.\nImmediate Resurgence: You take 1 or more damage to your Life from an attack.",
+      "effects": "Forced: Idea - This card costs 1 less to play.\nFor the rest of this turn, you cannot launch any Attacks.\nDevoted: Your attacks from non-Saine Megami gain +0/+1.\nImmediate Resurgence: You take 1 or more damage to your Life from an attack.",
       "keywords": [
         "Devoted",
         "Forced",
         "Immediate Resurgence",
         "Resurgence"
       ],
-      "image_file": "na_02_saine_a1_s_2_s6_2.png"
+      "image_file": "na_02_saine_a1_s_2_rework.png"
     }
   ]
 }
