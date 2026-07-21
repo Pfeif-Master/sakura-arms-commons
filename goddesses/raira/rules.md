@@ -19,3 +19,13 @@ Immediately before you reshuffle your deck.
 ## Harness the Storm
 
 You have a Storm card. When you Harness the Storm, choose an ability from the Storm card. Decrease its corresponding Gauge by the appropriate amount to get its effect.
+
+## Alternate Variants
+
+### A1
+**Replaces:**
+- N:2: `na_12_raira_a1_n_2_s6.png`
+- N:6: `na_12_raira_a1_n_6.png`
+- S:3: `na_12_raira_a1_s_3.png`
+
+Raira-A1 shifts from Windbeast invocation to Storm-based gauge manipulation.

@@ -19,3 +19,29 @@ Whenever you have assembled DigiTrap Parts and would reshuffle your deck, you ca
 When you do, choose 1 Main Parts card and any number of Custom Parts cards from your assembled Parts, and reveal them. You perform an attack matching the chosen Main Parts card, and each Custom Parts card adds an effect based on the number of chosen Custom Parts. All of your Parts become disassembled, including those that weren't chosen.
 
 (Since reshuffling is entirely replaced, there is no Life payment, and there is no window to play Traps.)
+
+## Alternate Variants
+
+### A1
+**Replaces:**
+- N:2: `na_05_oboro_a1_n_2.png`
+- N:3: `na_05_oboro_a1_n_3_s5.png`
+- S:4: `na_05_oboro_a1_s_4.png`
+**Adds (set-aside):**
+- S_EX1:4: `na_05_oboro_a1_s_4_ex1_s5.png` — The Final Petal
+
+### A2
+**Replaces:**
+- N:1: `na_05_oboro_a2_n_1.png`
+- S:1: `na_05_oboro_a2_s_1.png`
+- S:3: `na_05_oboro_a2_s_3.png`
+**Adds (set-aside — Electronic Warfare zone):**
+- MP:1: `na_05_oboro_a2_mp_1.png`
+- MP:2: `na_05_oboro_a2_mp_2.png`
+- MP:3: `na_05_oboro_a2_mp_3.png`
+- CP:1: `na_05_oboro_a2_cp_1.png`
+- CP:2: `na_05_oboro_a2_cp_2.png`
+- CP:3: `na_05_oboro_a2_cp_3.png`
+- CP:4: `na_05_oboro_a2_cp_4.png`
+
+Oboro-A2 introduces the DigiTrap / Electronic Warfare system. Main Parts (MP) and Custom Parts (CP) start unassembled; at most 5 may be assembled at once.

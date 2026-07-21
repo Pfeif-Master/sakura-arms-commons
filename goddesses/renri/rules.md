@@ -25,3 +25,17 @@ When you harbor Renri-A1, you start the game with "Weapon of Fabrication", "Esse
 ## Return
 
 When a card with this keyword is revealed to be real by an unsuccessful refute attempt, you may declare that it is Returning. When you do, activate any effects for Returning, move "Divine Gift" from your Relic zone to your played pile, and continue resolving normally. Once the Returning card is finished or otherwise moved, it moves to your Relic zone face-down instead of wherever it would go otherwise.
+
+## Alternate Variants
+
+### A1
+**Replaces:**
+- N:2: `na_22_renri_a1_n_2.png`
+- N:6: `na_22_renri_a1_n_6_s9_5.png`
+- S:1: `na_22_renri_a1_s_1.png`
+**Adds (set-aside — Relics):**
+- N_EX1:6: `na_22_renri_a1_n_6_ex1.png` — Weapon of Fabrication
+- N_EX2:6: `na_22_renri_a1_n_6_ex2.png` — Essence of Blade
+- N_EX3:6: `na_22_renri_a1_n_6_ex3.png` — Sakura Bell of Origin
+
+Renri-A1 starts with three Relics set aside face-down and uses Falsehood to bluff card identities.

@@ -32,3 +32,20 @@ Expansion 6 (Season 7) introduced the concept of checking which cards "completed
 When you make the discovery of the century, look at your opponent's Special cards, then choose either yourself or your opponent. Add to your Special cards 5 of that player's Special cards that were not chosen during deck construction, face-down. Remove your "Last Research" from the game, and add your set aside "Grand Gulliver" to your Special cards, face-down.
 1: If a player who is not playing Yukihi gains "Gentle Snow" or "Swaying Flame", they may not play it as they don't have an umbrella card to reference.
 2: If a card effect references a component that the player does not have available, that part of the effect fails. For example, unless they are playing the appropriate Megami, a player cannot enact Plans, their Wind and Thunder God Gauges are treated as 0, cannot use Artificial Sakura tokens, and will simply have a deck of 0 cards if they cause the end to be nigh.
+
+## Alternate Variants
+
+### A1
+**Replaces:**
+- N:1: `na_10_kururu_a1_n_1.png`
+- N:3: `na_10_kururu_a1_n_3.png`
+- S:3: `na_10_kururu_a1_s_3_s8_2.png`
+- S_EX1:3: `na_10_kururu_a1_s_3_ex1.png`
+
+Kururu-A1 introduces the Discovery system with set-aside cards introduced by card effects.
+
+### A2
+**Replaces:**
+- N:1: `na_10_kururu_a2_n_1.png`
+- N:2: `na_10_kururu_a2_n_2.png`
+- S:4: `na_10_kururu_a2_s_4.png`

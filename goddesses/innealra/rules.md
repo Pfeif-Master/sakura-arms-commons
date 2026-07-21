@@ -32,3 +32,21 @@ When a player's Fate is "led into Entwined Fate", all of that player's Fate card
 Akuru creates an area called "Lost", where Sakura tokens can be stored (starting at 0). This can only be interacted with by card effects that specify it.
 
 Lost isn't player-tied, so there will still only be one Lost if both players harbor Akuru.
+
+## Sister Variants
+
+Innealra has three sisters — each replaces the O deck's N2/N3/N4/N6 and S1/S2/S3 with her own set, and brings four unique Fate cards.
+
+### O1 — Inuru
+**Deck replacements:** N:2, N:3, N:4, N:6, S:1, S:2, S:3
+**Fate cards (set-aside):** F:1–F:4 + F_AZ:1–F_AZ:4
+
+### O2 — Mahiru
+**Deck replacements:** N:2, N:3, N:4, N:6, S:1, S:2, S:3
+**Fate cards (set-aside):** F:1–F:4 + F_AZ:1–F_AZ:4
+
+### O3 — Akuru
+**Deck replacements:** N:2, N:3, N:4, N:6, S:1, S:2, S:3
+**Fate cards (set-aside):** F:1–F:4 + F_AZ:1–F_AZ:4
+
+See `O1.json`, `O2.json`, `O3.json` for exact card listings. Fate cards start at their printed Past/Present/Future/Unseen positions on the Fate board.
