@@ -16,8 +16,8 @@ script have been archived in `~/archive/`. This repo currently handles only NA.
 
 The RE commons (`furuyoni_commons_re.zip`, ~1.5 GB) was downloaded and analyzed
 during initial research (2026-07-20). It is the current edition but has a smaller
-launch roster (13 goddesses vs NA's 26). RE source details are preserved in
-`nym-hints.md` S3. When RE's roster grows, revisit. For now: **NA only.**
+launch roster (13 goddesses vs NA's 26). When RE's roster grows, revisit.
+For now: **NA only.**
 
 ## Contents
 
