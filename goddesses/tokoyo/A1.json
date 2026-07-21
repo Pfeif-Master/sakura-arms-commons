@@ -8,6 +8,24 @@
   "variant": "A1",
   "cards": [
     {
+      "code": "N1",
+      "name": "Entrancing Strike",
+      "type": [
+        "ATK"
+      ],
+      "range": "5",
+      "damage": "-/1",
+      "cost": "",
+      "effects": "Forced: If you have a Devoted Tokoyo Special card, this attack gains No Reactions.\nAfter Attack: Artistic - If your Vigor is 2 or you have a Devoted non-Tokoyo Special card, put this card on the top or bottom of your deck.",
+      "keywords": [
+        "After Attack",
+        "Devoted",
+        "Forced",
+        "No Reactions"
+      ],
+      "image_file": "na_04_tokoyo_a1_n_1_rework.png"
+    },
+    {
       "code": "N2",
       "name": "Polite Return",
       "type": [
@@ -38,18 +56,36 @@
       "image_file": "na_04_tokoyo_o_n_3.png"
     },
     {
-      "code": "N5",
-      "name": "Break Point",
+      "code": "N4",
+      "name": "Ensemble",
       "type": [
-        "ACT",
-        "THR"
+        "ATK",
+        "REA"
+      ],
+      "range": "2-5",
+      "damage": "3/0",
+      "cost": "",
+      "effects": "After Attack: If you have a Devoted Saine Special card,\nOpponent's Aura (1)→ Shadow\nAfter Attack: Idea/Artistic - If you have 1 or fewer Sakura tokens on your Aura or your Vigor is 2,\nShadow (1)→ Distance\nAfter Attack: If you have a Devoted Tokoyo Special card,\nShadow (1)→ Your Aura\n(This card counts as both a Tokoyo card and a Saine card.)",
+      "keywords": [
+        "After Attack",
+        "Devoted",
+        "Reaction"
+      ],
+      "image_file": "na_04_tokoyo_a1_n_4_rework.png"
+    },
+    {
+      "code": "N5",
+      "name": "Sound of the Sun",
+      "type": [
+        "ENH"
       ],
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "Choose up to two cards in your discard or played piles. Put those cards on the bottom of your deck in any order.\nShadow (2)→ Your Aura.",
+      "effects": "Charge: 2\nOngoing: Whenever you play a Reaction card, after it resolves:\nShadow (1)→ Your Aura\nOngoing: During your opponent's turn, Sakura tokens on this card do not move.",
       "keywords": [
-        "Throughout"
+        "Charge",
+        "Ongoing"
       ],
       "image_file": "na_04_tokoyo_a1_n_5_s3.png"
     },
@@ -72,19 +108,18 @@
     },
     {
       "code": "N7",
-      "name": "Sunny Stage",
+      "name": "Sound of the Sun",
       "type": [
         "ENH"
       ],
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "Charge: 2\nTerminal\nInitialize: Your Vigor becomes 2.\nDisenchant: You attack with \"Range: 3-6, Damage: -/1\".",
+      "effects": "Charge: 2\nInitialize: Shadow (1)→ Your Aura\nOngoing: Whenever you play a Reaction card, after it resolves:\nShadow (1)→ Your Aura\nOngoing: During your opponent's turn, Sakura tokens on this card do not move.",
       "keywords": [
         "Charge",
-        "Disenchant",
         "Initialize",
-        "Terminal"
+        "Ongoing"
       ],
       "image_file": "na_04_tokoyo_a1_n_7.png"
     },
@@ -107,67 +142,19 @@
     },
     {
       "code": "S2",
-      "name": "Eternal Migrant",
-      "type": [
-        "ATK"
-      ],
-      "range": "3-4",
-      "damage": "2/2",
-      "cost": "2",
-      "effects": "After Attack: Reshuffle your deck (without taking Damage to your Life).",
-      "keywords": [
-        "After Attack"
-      ],
-      "image_file": "na_04_tokoyo_a1_s_2_s3.png"
-    },
-    {
-      "code": "S4",
-      "name": "Eternal Moon",
+      "name": "Duet: Radiant Luminosity",
       "type": [
         "ACT"
       ],
       "range": "",
       "damage": "",
-      "cost": "2",
-      "effects": "Your Vigor becomes 2. Your opponent's Vigor becomes 0. Flinch your opponent.",
-      "keywords": [],
-      "image_file": "na_04_tokoyo_o_s_4.png"
-    },
-    {
-      "code": "N1",
-      "name": "Entrancing Strike",
-      "type": [
-        "ATK"
-      ],
-      "range": "5",
-      "damage": "-/1",
-      "cost": "",
-      "effects": "Forced: If you have a Devoted Tokoyo Special card, this attack gains No Reactions.\nAfter Attack: Artistic - If your Vigor is 2 or you have a Devoted non-Tokoyo Special card, put this card on the top or bottom of your deck.",
+      "cost": "1",
+      "effects": "Used: At the beginning of your Start Phase, choose one:\n・Choose 1 card in your face-down discard pile. Put it on the bottom of your deck.\n・Choose 1 Action card in your discard pile. Put it on the bottom of your deck.\nImmediate Resurgence: You take 1 or more damage to your Life other than from reshuffling.",
       "keywords": [
-        "After Attack",
-        "Devoted",
-        "Forced",
-        "No Reactions"
+        "Immediate Resurgence",
+        "Resurgence"
       ],
-      "image_file": "na_04_tokoyo_a1_n_1.png"
-    },
-    {
-      "code": "N4",
-      "name": "Ensemble",
-      "type": [
-        "ATK",
-        "REA"
-      ],
-      "range": "2-5",
-      "damage": "3/0",
-      "cost": "",
-      "effects": "After Attack: If you have a Devoted Saine Special card,\nOpponent's Aura (1)→ Shadow\nAfter Attack: Idea/Artistic - If you have 1 or fewer Sakura tokens on your Aura or your Vigor is 2,\nShadow (1)→ Distance\nAfter Attack: If you have a Devoted Tokoyo Special card,\nShadow (1)→ Your Aura\n(This card counts as both a Tokoyo card and a Saine card.)",
-      "keywords": [
-        "After Attack",
-        "Devoted",
-        "Reaction"
-      ],
-      "image_file": "na_04_tokoyo_o_n_4.png"
+      "image_file": "na_04_tokoyo_a1_s_2_s3.png"
     },
     {
       "code": "S3",
@@ -185,7 +172,20 @@
         "Immediate Resurgence",
         "Resurgence"
       ],
-      "image_file": "na_04_tokoyo_o_s_3_s2.png"
+      "image_file": "na_04_tokoyo_a1_s_3_rework.png"
+    },
+    {
+      "code": "S4",
+      "name": "Eternal Moon",
+      "type": [
+        "ACT"
+      ],
+      "range": "",
+      "damage": "",
+      "cost": "2",
+      "effects": "Your Vigor becomes 2. Your opponent's Vigor becomes 0. Flinch your opponent.",
+      "keywords": [],
+      "image_file": "na_04_tokoyo_o_s_4.png"
     }
   ]
 }
