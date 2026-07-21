@@ -10,7 +10,22 @@ A1 Discovery uses set-aside cards introduced by its card effects; keep those out
 
 In order to resolve a Mechanism effect, you must have cards with the specified types/subtypes face-up among your played pile, Enhancements in play, and Devoted Special cards.
 (The card with the Mechanism effect itself does not count, nor do sealed cards.)
-Expansion 6 (Season 7) introduced the concept of checking which cards "completed" a Mechanism, meaning which specific cards were used to provide the appropriate types/subtypes. Specifically, two of Kururu-A2's cards check to see if their Mechanisms were completed using only non-Kururu Megami cards.
+
+### Socket legend
+
+Each visible gear-frame is an independently checked Mechanism effect. Its colored sockets specify the cards that must complete **that frame**; cog size is visual layout only.
+
+| Socket color | JSON value | Required card type/subtype |
+|---|---|---|
+| red | `ATK` | Attack |
+| blue | `ACT` | Action |
+| green | `ENH` | Enhancement |
+| pink | `REA` | Reaction |
+| purple | `THR` | Throughout |
+
+Kururu JSON records this in `mechanism.frames`: each frame has its exact `requirements` in socket order and only the effect text gated by that frame. `always_on_effects`, when present, is explicitly outside every Mechanism frame. A1 N3 (Dowsing) has dynamic requirements sourced from its selected card's main type and subtype.
+
+Expansion 6 (Season 7) introduced the concept of checking which cards "completed" a Mechanism, meaning which specific cards were used to provide the appropriate types/subtypes. Specifically, two of Kururu-A2's cards check to see if their Mechanisms were completed using only non-Kururu Megami cards: A2 N1 (Blaster) and A2 S4 (Connecdive). Their affected frames carry an explicit `completion_constraint`; A2 N2 (Railgun) does not have that restriction.
 
 ## Discovery of the Century (Kururu-A1)
 

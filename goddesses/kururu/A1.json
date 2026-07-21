@@ -151,7 +151,19 @@
       "cost": "",
       "effects": "●●●\n\nChoose 1 card in your discard pile, or 1 random card in your opponent's discard pile. Put that card into its owner's played pile. If the chosen card is an Attack card, deal 1 damage to your opponent's Life. Otherwise, your opponent puts 1 card from their hand into their discard pile.",
       "keywords": [],
-      "image_file": "na_10_kururu_a1_n_1.png"
+      "image_file": "na_10_kururu_a1_n_1.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "ENH",
+              "ATK",
+              "REA"
+            ],
+            "effect": "Choose 1 card in your discard pile, or 1 random card in your opponent's discard pile. Put that card into its owner's played pile. If the chosen card is an Attack card, deal 1 damage to your opponent's Life. Otherwise, your opponent puts 1 card from their hand into their discard pile."
+          }
+        ]
+      }
     },
     {
       "code": "N3",
@@ -164,7 +176,23 @@
       "cost": "",
       "effects": "Put the top card of your opponent's deck into their played pile, then choose a card in their played pile.\n\nX ● Y\n\nPlay the chosen card. X is that card's type. Y is that card's subtype.",
       "keywords": [],
-      "image_file": "na_10_kururu_a1_n_3.png"
+      "image_file": "na_10_kururu_a1_n_3.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              {
+                "from_selected_card": "main_type"
+              },
+              "ATK",
+              {
+                "from_selected_card": "subtype"
+              }
+            ],
+            "effect": "Play the chosen card. X is that card's type. Y is that card's subtype."
+          }
+        ]
+      }
     },
     {
       "code": "S3",
@@ -180,7 +208,20 @@
         "Devoted",
         "Throughout"
       ],
-      "image_file": "na_10_kururu_a1_s_3_s8_2.png"
+      "image_file": "na_10_kururu_a1_s_3_s8_2.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "ATK"
+            ],
+            "effect": "If your opponent's discard pile has 0 cards in it, put 1 card from the top of your opponent's deck into their discard. Your opponent chooses a card in their discard pile, then you declare a card name. Put your opponent's chosen card into their played pile. If the name matched, move 1 Sakura token from Out-of-Game to this card. If there are 2 Sakura tokens on this card, you make the Discovery of the Century."
+          }
+        ],
+        "always_on_effects": [
+          "Devoted: When you reshuffle your deck or play a Throughout card, at the end of this turn you may play this card ignoring any costs. (This effect can stack for multiple uses)"
+        ]
+      }
     },
     {
       "code": "S3Ex1",

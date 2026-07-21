@@ -172,7 +172,26 @@
         "After Attack",
         "No Reactions"
       ],
-      "image_file": "na_10_kururu_a2_n_1.png"
+      "image_file": "na_10_kururu_a2_n_1.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "ENH"
+            ],
+            "completion_constraint": "all completing cards must originate from a non-Kururu Megami",
+            "effect": "After Attack: If this was completed using only non-Kururu Megami cards, you attack with \"Range: 0-6, Damage: 1/1.\""
+          },
+          {
+            "requirements": [
+              "ACT",
+              "REA"
+            ],
+            "completion_constraint": "all completing cards must originate from a non-Kururu Megami",
+            "effect": "After Attack: If this was completed using only non-Kururu Megami cards, you attack with \"Range: 0-6, Damage: 1/1.\""
+          }
+        ]
+      }
     },
     {
       "code": "N2",
@@ -188,7 +207,24 @@
         "Forced",
         "Terminal"
       ],
-      "image_file": "na_10_kururu_a2_n_2.png"
+      "image_file": "na_10_kururu_a2_n_2.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "ATK",
+              "ATK"
+            ],
+            "effect": "Forced: This attack gains +2/+0 as long as it has initiated."
+          },
+          {
+            "requirements": [
+              "ENH"
+            ],
+            "effect": "Terminal\nForced: This attack gains +0/+1 and cannot be cancelled as long as it has initiated."
+          }
+        ]
+      }
     },
     {
       "code": "S4",
@@ -203,7 +239,23 @@
       "keywords": [
         "Devoted"
       ],
-      "image_file": "na_10_kururu_a2_s_4.png"
+      "image_file": "na_10_kururu_a2_s_4.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "ENH",
+              "ACT",
+              "REA"
+            ],
+            "completion_constraint": "all completing cards must originate from a non-Kururu Megami",
+            "effect": "Played/Devoted: If this was completed using only non-Kururu Megami cards, when this card resolves, and at the end of your turn, you may move 1 Sakura token from Shadow or your Aura to this card."
+          }
+        ],
+        "always_on_effects": [
+          "Devoted: When you would resolve a Mechanism effect, you may move 1 Sakura token from this card to Shadow. If you do, double the value of all numbers printed in that Mechanism."
+        ]
+      }
     }
   ]
 }
