@@ -34,17 +34,17 @@ attribution requirements.
 
 ### Where Do the Translations Come From?
 
-English card text is sourced from the **community wiki** (S9-2 baseline), with
+English card text is sourced from the **community wiki**, whose live card tables
+were current through NA S10-2 when this catalog was retrieved, with
 deep gratitude to the wiki translators **Shen** and **Cinnabar** for their
 foundational work:
 
 > https://sakura-arms.fandom.com/
 
-The S9-2 translations were then updated to bridge the gap to S10-2 with
-**AI assistance** — using a combination of web searches and direct card image
-viewing to verify the 19 cards that changed across the patch (plus the new
-goddess Innealra and her 3 variants, which required fresh translation).
-The full gap report lives at:
+The 19 cards changed in S10 and S10-2 (plus Innealra and her three variants)
+received targeted current-print checks with **AI assistance**. This is a
+validation pass over the live Wiki import, not a blanket machine overlay from
+an assumed S9-2 snapshot. The review register lives at:
 
 > [`rules/S10_S10_2_TRANSLATION_GAP.md`](rules/S10_S10_2_TRANSLATION_GAP.md)
 

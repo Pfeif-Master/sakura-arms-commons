@@ -1,13 +1,15 @@
-# NA Seasons 10 & 10-2 — Translation Gap Report
+# NA Seasons 10 & 10-2 — Current-Print Review Register
 
 **Generated:** 2026-07-20
-**Purpose:** Definitively list every card that changed in S10 and S10-2, with hard
-links to sources. Use this when translating from the wiki (S9-2 baseline) to know
-which cards need S10/S10-2 corrections.
+**Purpose:** List every card that changed in S10 and S10-2, with source links and
+current-print checkpoints. The live Wiki card tables retrieved for this catalog
+already contained the S10-2 text; this register identifies rows that require a
+targeted official-print check, not an automatic correction overlay.
 
 **Primary source:** [Wiki Season Update Changelog](https://sakura-arms.fandom.com/wiki/Season_Update_Changelog)
-**Image evidence:** `sakura-commons/furuyoni_commons_na/furuyoni_na/cards/` — look for
-files with `_s10` or `_s10_2` suffix to confirm the latest printed version.
+**Image evidence:** `sakura-commons/furuyoni_commons_na/furuyoni_na/cards/` — inspect
+the exact current print. Revision suffixes are useful candidates, but a season
+reversion can make the unsuffixed print current (for example, Thallya O/N2).
 
 ---
 
@@ -17,7 +19,7 @@ files with `_s10` or `_s10_2` suffix to confirm the latest printed version.
 
 ### New Goddess: Innealra (26)
 
-Three variants, entirely absent from S9-2 wiki translations.
+Three sister variants introduced in S10.
 
 | Variant | Wiki Page | Commons Images |
 |---------|-----------|----------------|
@@ -26,8 +28,8 @@ Three variants, entirely absent from S9-2 wiki translations.
 | O3 | (same page) | `na_26_innealra_o3_*` |
 
 **Note:** Innealra has Fate cards (`_f_`), Azimuth cards (`_az`), and uses
-O1/O2/O3 variant naming (not O/A1/A2). Her wiki page may not yet exist or
-may be incomplete. Treat as full fresh translation.
+O1/O2/O3 variant naming (not O/A1/A2). Check current-print identity and the
+current Wiki row for every sister-specific record.
 
 ### Changed Cards
 
@@ -60,34 +62,32 @@ may be incomplete. Treat as full fresh translation.
 | Renri | N-6 | [Renri](https://sakura-arms.fandom.com/wiki/Renri) | No longer a Reaction | Check wiki text |
 | Akina | N-2 | [Akina](https://sakura-arms.fandom.com/wiki/Akina) | Fund advantage reverted: "3+ more" → "only more" | Check wiki text |
 | Innealra | N-1 | [Innealra](https://sakura-arms.fandom.com/wiki/Innealra) | Range 1-7→1-5 | Check wiki text |
-| Mahiru (O3) | S-3 | [Innealra](https://sakura-arms.fandom.com/wiki/Innealra) | Range 1-4→1-3; dmg-to-distance clause: Aura damage only | Check wiki text |
-| Akuru (O2) | N-6 | [Innealra](https://sakura-arms.fandom.com/wiki/Innealra) | Fate shift now also on Disenchant; no longer changes Master Distance; transfers to Lost | Check wiki text |
-| Akuru (O2) | S-3 | [Innealra](https://sakura-arms.fandom.com/wiki/Innealra) | Now a Reaction; gains Aura⇔Lost arrow effect; trigger attack reworked to non-mandatory full-range Lost charger | Check wiki text |
-| Akuru (O2) | F-1 | [Innealra](https://sakura-arms.fandom.com/wiki/Innealra) | Attack changed from 3/1 requiring 3 moved → X/1 with X=moved | Check wiki text |
+| Mahiru (O2) | S-3 | [Innealra](https://sakura-arms.fandom.com/wiki/Innealra) | Range 1-4→1-3; dmg-to-distance clause: Aura damage only | Check wiki text |
+| Akuru (O3) | N-6 | [Innealra](https://sakura-arms.fandom.com/wiki/Innealra) | Fate shift now also on Disenchant; no longer changes Master Distance; transfers to Lost | Check wiki text |
+| Akuru (O3) | S-3 | [Innealra](https://sakura-arms.fandom.com/wiki/Innealra) | Now a Reaction; gains Aura⇔Lost arrow effect; trigger attack reworked to non-mandatory full-range Lost charger | Check wiki text |
+| Akuru (O3) | F-1 | [Innealra](https://sakura-arms.fandom.com/wiki/Innealra) | Attack changed from 3/1 requiring 3 moved → X/1 with X=moved | Check wiki text |
 
 ---
 
 ## How to Use This Report
 
-1. **For most goddesses:** Wiki text is likely correct (S9-2 = S10-2 for unchanged cards).
-   Translate with confidence, noting the wiki as source.
+1. **For most goddesses:** Use the live Wiki text as the English source. The
+   absence of a visible S10-2 label on a goddess page does **not** mean its card
+   table is S9-2; that label appears only on pages modified by S10-2.
 
-2. **For cards listed above:** The wiki's goddess page may still show S9-2 text.
-   Compare the wiki card table against the S10/S10-2 change description.
-   If the change matches the wiki text, it was updated. If not, use the changelog
-   description plus the latest commons image (`_s10` or `_s10_2` suffix) to produce
-   the correct English text.
+2. **For cards listed above:** Compare the imported Wiki card row against the
+   S10/S10-2 changelog and the selected current commons print. Do not apply a
+   changelog-derived replacement merely because the card is listed here.
 
-3. **For Innealra:** Fresh translation required. No S9-2 baseline exists.
-   Use the commons images + the changelog entries above as the initial reference.
-   Her wiki page may exist but is unverified for completeness.
+3. **For Innealra:** Use the current Wiki translation together with the commons
+   print and the changelog entries above. Preserve O2 = Mahiru and O3 = Akuru.
 
 ## Totals
 
 | Category | Count |
 |----------|-------|
 | Seasons covered | 2 (S10, S10-2) |
-| New goddesses (fresh translation) | 1 (Innealra, 3 variants) |
-| Changed cards (verify wiki) | 19 |
+| New goddess introduced in S10 | 1 (Innealra, 3 variants) |
+| Changed cards (current Wiki/current-print review) | 19 |
 | Goddesses with changed cards | 11 |
-| Unchanged goddesses (wiki is fine) | 14 |
+| Unchanged goddesses (no targeted review row) | 14 |
