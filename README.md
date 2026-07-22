@@ -122,9 +122,9 @@ current and any revision-suffixed copy is **stale**.
 - Korunu:
   - [ ] O
 - Kururu:
-  - [ ] O
-  - [ ] A1
-  - [ ] A2
+  - [x] O
+  - [x] A1
+  - [x] A2
 - Megumi:
   - [x] O
 - Misora:
