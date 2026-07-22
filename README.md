@@ -51,6 +51,17 @@ an assumed S9-2 snapshot. The review register lives at:
 **Card names for Akina and Shisui** use Shen's S9-2 Google Sheet per community
 request, overriding the Cinnabar wiki names.
 
+### Community terminology refinement — Akina
+
+Per a request from community member **Em**, Akina’s `投資券` (*tōshi-ken*) is
+called an **Investment-Slip** when referring to the card-object. The suffix
+`券` denotes a ticket, certificate, coupon, or slip; simply calling that object
+an “Investment” conflates it with the action/keyword.
+
+The catalog uses **Investment-Slip** as a single hyphenated keyword (and JSON
+keyword value), matching its use in the Akina rules. This keeps the keyword a
+single token while distinguishing it from the action to invest.
+
 ---
 
 ## Card Image Revisions — The "Revert" Gotcha

@@ -31,10 +31,11 @@
       "range": "4",
       "damage": "-/0",
       "cost": "",
-      "effects": "Investment\nForced: If your Funds are higher than your opponent's, this attack gains +0/+1.\nAfter Attack: If your Funds are equal to or less than your opponent's, put this card into your discard.",
+      "effects": "Investment-Slip\nForced: If your Funds are higher than your opponent's, this attack gains +0/+1.\nAfter Attack: If your Funds are equal to or less than your opponent's, put this card into your discard.",
       "keywords": [
         "After Attack",
-        "Forced"
+        "Forced",
+        "Investment-Slip"
       ],
       "image_file": "na_23_akina_o_n_2_s10_2.png"
     },
@@ -111,11 +112,12 @@
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "Charge: 2\nUnguarded, Investment\nInitialize: Opponent's Aura (1)→ Your Aura.\n\nYou may spend 1 Vigor. If you do, perform this arrow effect once more.\nDisenchant: You may attack with \"Range: 2-5, Damage: 1/0\".",
+      "effects": "Charge: 2\nUnguarded, Investment-Slip\nInitialize: Opponent's Aura (1)→ Your Aura.\n\nYou may spend 1 Vigor. If you do, perform this arrow effect once more.\nDisenchant: You may attack with \"Range: 2-5, Damage: 1/0\".",
       "keywords": [
         "Charge",
         "Disenchant",
         "Initialize",
+        "Investment-Slip",
         "Unguarded",
         "Throughout"
       ],
@@ -180,10 +182,11 @@
       "range": "",
       "damage": "",
       "cost": "MR",
-      "effects": "Range Restriction (0-7), Investment\nYou may Divest. If you do, perform up to 2 Recover basic actions and remove this card from the game.\nDevoted: At the beginning of your main phase, you may perform 1 Focus basic action instead of Divesting.",
+      "effects": "Range Restriction (0-7), Investment-Slip\nYou may Divest. If you do, perform up to 2 Recover basic actions and remove this card from the game.\nDevoted: At the beginning of your main phase, you may perform 1 Focus basic action instead of Divesting.",
       "keywords": [
         "Action",
-        "Devoted"
+        "Devoted",
+        "Investment-Slip"
       ],
       "image_file": "na_23_akina_o_s_4_s9.png"
     }
