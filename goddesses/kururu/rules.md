@@ -21,9 +21,9 @@ Each visible gear-frame is an independently checked Mechanism effect. Its colore
 | blue | `ACT` | Action |
 | green | `ENH` | Enhancement |
 | pink | `REA` | Reaction |
-| purple | `THR` | Throughout |
+| yellow | `THR` | Throughout |
 
-Kururu JSON records this in `mechanism.frames`: each frame has its exact `requirements` in socket order and only the effect text gated by that frame. `always_on_effects`, when present, is explicitly outside every Mechanism frame. A1 N3 (Dowsing) has dynamic requirements sourced from its selected card's main type and subtype.
+Kururu JSON records this in `mechanism.frames`: each frame has the exact multiset of `requirements` printed in that frame and only the effect text gated by that frame. Requirement order has no rules meaning; Mechanism completion counts each icon type independently. `ungated_effects` contains every printed effect clause outside all Mechanism frames, in printed order; ordinary structured card fields such as Range, Damage, and cost are not duplicated there. A1 N3 (Dowsing) has dynamic requirements sourced from its selected card's main type and subtype.
 
 Expansion 6 (Season 7) introduced the concept of checking which cards "completed" a Mechanism, meaning which specific cards were used to provide the appropriate types/subtypes. Specifically, two of Kururu-A2's cards check to see if their Mechanisms were completed using only non-Kururu Megami cards: A2 N1 (Blaster) and A2 S4 (Connecdive). Their affected frames carry an explicit `completion_constraint`; A2 N2 (Railgun) does not have that restriction.
 

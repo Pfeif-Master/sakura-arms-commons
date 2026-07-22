@@ -20,7 +20,19 @@
       "keywords": [
         "Throughout"
       ],
-      "image_file": "na_10_kururu_o_n_2.png"
+      "image_file": "na_10_kururu_o_n_2.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "ENH",
+              "ACT",
+              "ACT"
+            ],
+            "effect": "You may choose 1 Throughout card in your hand and play it."
+          }
+        ]
+      }
     },
     {
       "code": "N4",
@@ -36,7 +48,25 @@
       "keywords": [
         "Throughout"
       ],
-      "image_file": "na_10_kururu_o_n_4.png"
+      "image_file": "na_10_kururu_o_n_4.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "ATK",
+              "ATK"
+            ],
+            "effect": "Deal 5 damage to your opponent's Aura."
+          },
+          {
+            "requirements": [
+              "ENH",
+              "ENH"
+            ],
+            "effect": "Deal 1 damage to your opponent's Life."
+          }
+        ]
+      }
     },
     {
       "code": "N5",
@@ -55,7 +85,21 @@
         "Forced",
         "Throughout"
       ],
-      "image_file": "na_10_kururu_o_n_5_s7_2.png"
+      "image_file": "na_10_kururu_o_n_5_s7_2.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "ENH",
+              "REA"
+            ],
+            "effect": "You may choose 1 non-Throughout, non-Kururu card from among your discard pile, played pile and Devoted Special cards. Play it, ignoring costs. If you play a card this way, you may chose one of the following and increase or decrease it by 1:\n\n- Each of its Range values\n\n- Either of its Damage values\n\n- Its Charge"
+          }
+        ],
+        "ungated_effects": [
+          "Forced: You may play this card from discard pile as if it were in your hand if you are doing so by standard timing rules."
+        ]
+      }
     },
     {
       "code": "N6",
@@ -89,7 +133,22 @@
         "Initialize",
         "Ongoing"
       ],
-      "image_file": "na_10_kururu_o_n_7.png"
+      "image_file": "na_10_kururu_o_n_7.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "ATK",
+              "REA"
+            ],
+            "effect": "Initialize: Move 4 Sakura tokens from Shadow to this card."
+          }
+        ],
+        "ungated_effects": [
+          "Charge: 0",
+          "Ongoing: Your opponent's second attack each turn is automatically cancelled."
+        ]
+      }
     },
     {
       "code": "S1",
@@ -123,7 +182,22 @@
         "Devoted",
         "Throughout"
       ],
-      "image_file": "na_10_kururu_o_s_2_s2.png"
+      "image_file": "na_10_kururu_o_s_2_s2.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "THR",
+              "THR",
+              "REA"
+            ],
+            "effect": "Devoted: At the end of your turn, you may deal 1 damage to your opponent's Life. If you do, reshuffle your deck."
+          }
+        ],
+        "ungated_effects": [
+          "Devoted: Whenever you play a Throughout card, you may perform a basic action after it resolves."
+        ]
+      }
     },
     {
       "code": "S4",
@@ -138,7 +212,26 @@
       "keywords": [
         "Devoted"
       ],
-      "image_file": "na_10_kururu_o_s_4.png"
+      "image_file": "na_10_kururu_o_s_4.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "ACT",
+              "ACT",
+              "ACT",
+              "ATK",
+              "ATK",
+              "ENH",
+              "ENH"
+            ],
+            "effect": "Look at your opponent's Special cards. You may choose 1 of them. That card becomes Devoted."
+          }
+        ],
+        "ungated_effects": [
+          "You may choose 1 of your oppponent's Devoted Special cards. Play that card without paying its cost. Remove this card from the game."
+        ]
+      }
     },
     {
       "code": "N1",
@@ -191,6 +284,9 @@
             ],
             "effect": "Play the chosen card. X is that card's type. Y is that card's subtype."
           }
+        ],
+        "ungated_effects": [
+          "Put the top card of your opponent's deck into their played pile, then choose a card in their played pile."
         ]
       }
     },
@@ -218,7 +314,7 @@
             "effect": "If your opponent's discard pile has 0 cards in it, put 1 card from the top of your opponent's deck into their discard. Your opponent chooses a card in their discard pile, then you declare a card name. Put your opponent's chosen card into their played pile. If the name matched, move 1 Sakura token from Out-of-Game to this card. If there are 2 Sakura tokens on this card, you make the Discovery of the Century."
           }
         ],
-        "always_on_effects": [
+        "ungated_effects": [
           "Devoted: When you reshuffle your deck or play a Throughout card, at the end of this turn you may play this card ignoring any costs. (This effect can stack for multiple uses)"
         ]
       }

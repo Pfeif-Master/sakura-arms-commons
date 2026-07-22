@@ -38,7 +38,25 @@
       "keywords": [
         "Throughout"
       ],
-      "image_file": "na_10_kururu_o_n_4.png"
+      "image_file": "na_10_kururu_o_n_4.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "ATK",
+              "ATK"
+            ],
+            "effect": "Deal 5 damage to your opponent's Aura."
+          },
+          {
+            "requirements": [
+              "ENH",
+              "ENH"
+            ],
+            "effect": "Deal 1 damage to your opponent's Life."
+          }
+        ]
+      }
     },
     {
       "code": "N5",
@@ -57,7 +75,21 @@
         "Forced",
         "Throughout"
       ],
-      "image_file": "na_10_kururu_o_n_5_s7_2.png"
+      "image_file": "na_10_kururu_o_n_5_s7_2.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "ENH",
+              "REA"
+            ],
+            "effect": "You may choose 1 non-Throughout, non-Kururu card from among your discard pile, played pile and Devoted Special cards. Play it, ignoring costs. If you play a card this way, you may chose one of the following and increase or decrease it by 1:\n\n- Each of its Range values\n\n- Either of its Damage values\n\n- Its Charge"
+          }
+        ],
+        "ungated_effects": [
+          "Forced: You may play this card from discard pile as if it were in your hand if you are doing so by standard timing rules."
+        ]
+      }
     },
     {
       "code": "N6",
@@ -91,7 +123,22 @@
         "Initialize",
         "Ongoing"
       ],
-      "image_file": "na_10_kururu_o_n_7.png"
+      "image_file": "na_10_kururu_o_n_7.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "ATK",
+              "REA"
+            ],
+            "effect": "Initialize: Move 4 Sakura tokens from Shadow to this card."
+          }
+        ],
+        "ungated_effects": [
+          "Charge: 0",
+          "Ongoing: Your opponent's second attack each turn is automatically cancelled."
+        ]
+      }
     },
     {
       "code": "S1",
@@ -125,7 +172,22 @@
         "Devoted",
         "Throughout"
       ],
-      "image_file": "na_10_kururu_o_s_2_s2.png"
+      "image_file": "na_10_kururu_o_s_2_s2.png",
+      "mechanism": {
+        "frames": [
+          {
+            "requirements": [
+              "THR",
+              "THR",
+              "REA"
+            ],
+            "effect": "Devoted: At the end of your turn, you may deal 1 damage to your opponent's Life. If you do, reshuffle your deck."
+          }
+        ],
+        "ungated_effects": [
+          "Devoted: Whenever you play a Throughout card, you may perform a basic action after it resolves."
+        ]
+      }
     },
     {
       "code": "S3",
@@ -190,6 +252,9 @@
             "completion_constraint": "all completing cards must originate from a non-Kururu Megami",
             "effect": "After Attack: If this was completed using only non-Kururu Megami cards, you attack with \"Range: 0-6, Damage: 1/1.\""
           }
+        ],
+        "ungated_effects": [
+          "No Reactions (Normal)"
         ]
       }
     },
@@ -219,7 +284,7 @@
           },
           {
             "requirements": [
-              "ENH"
+              "THR"
             ],
             "effect": "Terminal\nForced: This attack gains +0/+1 and cannot be cancelled as long as it has initiated."
           }
@@ -252,7 +317,7 @@
             "effect": "Played/Devoted: If this was completed using only non-Kururu Megami cards, when this card resolves, and at the end of your turn, you may move 1 Sakura token from Shadow or your Aura to this card."
           }
         ],
-        "always_on_effects": [
+        "ungated_effects": [
           "Devoted: When you would resolve a Mechanism effect, you may move 1 Sakura token from this card to Shadow. If you do, double the value of all numbers printed in that Mechanism."
         ]
       }

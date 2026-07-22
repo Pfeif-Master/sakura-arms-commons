@@ -134,13 +134,13 @@
         "frames": [
           {
             "requirements": [
-              "REA",
-              "ENH"
+              "ENH",
+              "REA"
             ],
             "effect": "You may choose 1 non-Throughout, non-Kururu card from among your discard pile, played pile and Devoted Special cards. Play it, ignoring costs. If you play a card this way, you may chose one of the following and increase or decrease it by 1:\n\n- Each of its Range values\n\n- Either of its Damage values\n\n- Its Charge"
           }
         ],
-        "always_on_effects": [
+        "ungated_effects": [
           "Forced: You may play this card from discard pile as if it were in your hand if you are doing so by standard timing rules."
         ]
       }
@@ -188,7 +188,8 @@
             "effect": "Initialize: Move 4 Sakura tokens from Shadow to this card."
           }
         ],
-        "always_on_effects": [
+        "ungated_effects": [
+          "Charge: 0",
           "Ongoing: Your opponent's second attack each turn is automatically cancelled."
         ]
       }
@@ -237,7 +238,7 @@
             "effect": "Devoted: At the end of your turn, you may deal 1 damage to your opponent's Life. If you do, reshuffle your deck."
           }
         ],
-        "always_on_effects": [
+        "ungated_effects": [
           "Devoted: Whenever you play a Throughout card, you may perform a basic action after it resolves."
         ]
       }
@@ -287,7 +288,7 @@
             "effect": "Look at your opponent's Special cards. You may choose 1 of them. That card becomes Devoted."
           }
         ],
-        "always_on_effects": [
+        "ungated_effects": [
           "You may choose 1 of your oppponent's Devoted Special cards. Play that card without paying its cost. Remove this card from the game."
         ]
       }
