@@ -48,6 +48,9 @@ an assumed S9-2 snapshot. The review register lives at:
 
 > [`rules/S10_S10_2_TRANSLATION_GAP.md`](rules/S10_S10_2_TRANSLATION_GAP.md)
 
+**Card names for Akina and Shisui** use Shen's S9-2 Google Sheet per community
+request, overriding the Cinnabar wiki names.
+
 ---
 
 ## Card Image Revisions — The "Revert" Gotcha

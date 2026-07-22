@@ -123,7 +123,7 @@
     },
     {
       "code": "S1",
-      "name": "Open Fortune Buyout",
+      "name": "Hostile Takeover",
       "type": [
         "ACT"
       ],
@@ -139,7 +139,7 @@
     },
     {
       "code": "S2",
-      "name": "Overflowing Deal Table",
+      "name": "Court Surfeit",
       "type": [
         "ATK",
         "REA"
@@ -156,7 +156,7 @@
     },
     {
       "code": "S3",
-      "name": "Turnaround Hedging",
+      "name": "Protection Money",
       "type": [
         "ENH"
       ],
@@ -173,7 +173,7 @@
     },
     {
       "code": "S4",
-      "name": "Akina's Illuminating Audit",
+      "name": "Akina's Revelatory Audit",
       "type": [
         "ACT"
       ],
