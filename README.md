@@ -50,6 +50,34 @@ an assumed S9-2 snapshot. The review register lives at:
 
 ---
 
+## Card Image Revisions — The "Revert" Gotcha
+
+Some cards have **revision-suffixed** image files (e.g. `_s8_2`, `_s9_5`, `_s10`)
+alongside their unsuffixed base. The suffix usually identifies a newer print —
+but you **cannot** assume "newest suffix wins."
+
+When the [Season Update Changelog](https://sakura-arms.fandom.com/wiki/Season_Update_Changelog)
+says a card was **"reverted to original version,"** the unsuffixed base file is
+current and any revision-suffixed copy is **stale**.
+
+### Known reverts (current through S10-2)
+
+| Goddess | Card | Revert Season | Stale Suffix | Current File |
+|---------|------|--------------|-------------|--------------|
+| Thallya | O N-2 | S10 (Apr 2025) | `_s9_5` | `na_11_thallya_o_n_2.png` |
+| Yukihi | O N-2 | S9 (Dec 2023) | `_s8_2` | `na_06_yukihi_o_n_2.png` |
+| Shisui | O S-1 | S9 (Dec 2023) | `_s8_2` | `na_24_shisui_o_s_1.png` |
+
+### How to check
+
+1. Scan the changelog for "reverted to original version."
+2. If a card appears, inspect its `image_file` in the JSON — it must point to
+   the unsuffixed base, not a revision file.
+3. Partial reverts (e.g. "reverted back to only more" on Akina O N-2) do
+   **not** follow this rule — the newest suffix still wins for those.
+
+---
+
 ## Goddess Audit — AI Reviewed Second Targeted Pass
 
 - Akina:
