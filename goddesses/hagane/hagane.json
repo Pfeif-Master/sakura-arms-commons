@@ -1,0 +1,20 @@
+{
+  "title": "Hagane — Custom Rules & Setup",
+  "wiki_source": "https://sakura-arms.fandom.com/wiki/Hagane",
+  "setup": "A1 uses an Anvil/set-aside Tempered Attack system; initialize its named set-aside materials before deck construction. No standalone Anvil board PNG was found.",
+  "rules": [
+    {
+      "name": "Centrifuge",
+      "content": "\nThe keyword Centrifuge is shorthand for the following text:\n\"Forced: You cannot play this card unless the current Distance is at least 2 greater than it was at the beginning of this turn, and you have not made an attack this phase.\"\n"
+    },
+    {
+      "name": "Anvil",
+      "content": "\n(Hagane A-1)\nHagane-A1 has an Anvil zone. She can put an Attack card there using her Special “Grand Refinement Material”.\n"
+    },
+    {
+      "name": "Alternate Variants",
+      "content": "\n### A1\n**Replaces:**\n- N:1: `na_08_hagane_a1_n_1.png`\n- N:2: `na_08_hagane_a1_n_2.png`\n- S:1: `na_08_hagane_a1_s_1.png`\n**Adds (set-aside):**\n- S_EX1:1: `na_08_hagane_a1_s_1_ex1.png` — Tempered Attack (starts on the Anvil)\n\nHagane-A1 adds an Anvil zone. Tempered Attack starts set aside and can be forged during play."
+    }
+  ],
+  "variants": []
+}

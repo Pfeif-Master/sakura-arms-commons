@@ -1,0 +1,20 @@
+{
+  "title": "Raira — Custom Rules & Setup",
+  "wiki_source": "https://sakura-arms.fandom.com/wiki/Raira",
+  "setup": "Start Wind and Thunder gauges at 0 (max 20). Components: `board_token/furai_board.png`, `board_token/fujin_*.png`, `board_token/raijin_*.png`; A1 Storm and O Windbeast cards are set aside.",
+  "rules": [
+    {
+      "name": "Gauge",
+      "content": "\nYou have a Wind God gauge and a Thunder God gauge. At the start of the game, these gauges are both set to 0. The maximum value of each gauge is 20.\nWhenever you play a non-Raira Megami card, it becomes electrified.\nYou may ground cards you electrify, increasing one of your gauges by 1 for each grounded card. You may ground electrified cards at the following times:\nImmediately after it becomes electrified by playing it.\nBefore or after resolving a normal action during your main phase.\nImmediately before you reshuffle your deck.\n(Turn your grounded cards 90 degrees sideways to show that they've been grounded.)\n"
+    },
+    {
+      "name": "Harness the Storm",
+      "content": "\nYou have a Storm card. When you Harness the Storm, choose an ability from the Storm card. Decrease its corresponding Gauge by the appropriate amount to get its effect.\n"
+    },
+    {
+      "name": "Alternate Variants",
+      "content": "\n### A1\n**Replaces:**\n- N:2: `na_12_raira_a1_n_2_s6.png`\n- N:6: `na_12_raira_a1_n_6.png`\n- S:3: `na_12_raira_a1_s_3.png`\n\nRaira-A1 shifts from Windbeast invocation to Storm-based gauge manipulation."
+    }
+  ],
+  "variants": []
+}

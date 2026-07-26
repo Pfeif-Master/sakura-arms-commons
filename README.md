@@ -8,13 +8,25 @@ machine-readable JSON catalogs.
 
 ## What's Here
 
-Each goddess gets her own directory under [`goddesses/`](goddesses/) containing
-one JSON file **per variant** — `O.json` (Original), `A1.json` (Alternate 1),
+Each goddess gets her own directory under [`goddesses/`](goddesses/) containing:
+
+### Card Data (Primary Product)
+
+One JSON file **per variant** — `O.json` (Original), `A1.json` (Alternate 1),
 `A2.json` (Alternate 2), plus any special variants (`AA1`, `O1`/`O2`/`O3`).
 
 These JSON files are the **primary product** of this repo: transcribed
 English card data — names, stats, ranges, damage, costs, and mechanical text —
 published as a free gift to the community.
+
+### Goddess Rules (Supplement)
+
+Each goddess directory also contains a named rules catalog — for example,
+`goddesses/yurina/yurina.json`. It provides machine-readable documentation for
+that goddess's unique mechanics, setup, and alternate-variant notes (such as
+Yurina's Resolve or Chikage's Poison).
+
+---
 
 ### Where Do the Cards Come From?
 
@@ -31,6 +43,8 @@ A setup script is provided to handle this for you:
 This fetches and extracts the NA (New Act) and Petit packs. See
 [`USAGE.md`](USAGE.md) for the full license terms, usage rules, and
 attribution requirements.
+
+---
 
 ### Where Do the Translations Come From?
 
@@ -50,6 +64,8 @@ an assumed S9-2 snapshot. The review register lives at:
 
 **Card names for Akina and Shisui** use Shen's S9-2 Google Sheet per community
 request, overriding the Cinnabar wiki names.
+
+---
 
 ### Community terminology refinement — Akina
 

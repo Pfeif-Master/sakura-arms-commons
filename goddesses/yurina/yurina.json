@@ -1,0 +1,16 @@
+{
+  "title": "Yurina — Custom Rules & Setup",
+  "wiki_source": "https://sakura-arms.fandom.com/wiki/Yurina",
+  "setup": "No extra setup component found; Resolve is a Life ≤3 condition.",
+  "rules": [
+    {
+      "name": "Resolve",
+      "content": "\nWhile your Life is 3 or less, your cards with Resolve are strengthened.\n"
+    },
+    {
+      "name": "Alternate Variants",
+      "content": "\n### A1\n**Replaces:**\n- N:1: `na_01_yurina_a1_n_1.png`\n- N:6: `na_01_yurina_a1_n_6.png`\n- S:2: `na_01_yurina_a1_s_2_s5.png`\n\n### A2\n**Replaces:**\n- N:3: `na_01_yurina_a2_n_3.png`\n- N:7: `na_01_yurina_a2_n_7.png`\n- S:1: `na_01_yurina_a2_s_1.png`"
+    }
+  ],
+  "variants": []
+}

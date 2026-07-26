@@ -1,0 +1,20 @@
+{
+  "title": "Hatsumi — Custom Rules & Setup",
+  "wiki_source": "https://sakura-arms.fandom.com/wiki/Hatsumi",
+  "setup": "A1 needs two set-aside Dive cards: `cards/na_17_hatsumi_a1_di1.png` and `cards/na_17_hatsumi_a1_di2.png`.",
+  "rules": [
+    {
+      "name": "Tailwind and Headwind",
+      "content": "\nThere is a tailwind if you were not attacked on the previous turn, and there is a headwind if you were, even if the attack was cancelled.\n"
+    },
+    {
+      "name": "Submerge",
+      "content": "\nWhen you Submerge, secretly choose either the \"Forward Submersion\" or \"Backward Submersion\" card and place it face-down. You are then considered to be Submerged. If you would Submerge while already Submerged, instead nothing happens.\nIf your opponent plays a card1 while you are Submerged, before that card resolves, reveal your Submersion card and resolve its effects. If you are Submerged at the beginning of your turn, reveal your Submersion card and resolve its effects. In either case, you are then no longer Submerged, but cannot Submerge while a Submersion card is in play.\n1 This happens even if the card is not an Attack card.\n"
+    },
+    {
+      "name": "Alternate Variants",
+      "content": "\n### A1\n**Replaces:**\n- N:4: `na_17_hatsumi_a1_n_4.png`\n- S:1: `na_17_hatsumi_a1_s_1.png`\n- S:4: `na_17_hatsumi_a1_s_4.png`\n**Adds (set-aside):**\n- DI:1: `na_17_hatsumi_a1_di1.png` — Forward Submersion\n- DI:2: `na_17_hatsumi_a1_di2.png` — Backward Submersion\n\nHatsumi-A1 introduces the Submerge mechanic. The two Dive cards are set aside face-down and chosen secretly when Submerging."
+    }
+  ],
+  "variants": []
+}

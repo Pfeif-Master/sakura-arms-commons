@@ -1,0 +1,12 @@
+{
+  "title": "Kamuwi — Custom Rules & Setup",
+  "wiki_source": "https://sakura-arms.fandom.com/wiki/Kamuwi",
+  "setup": "Start Taboo at 0. Component: `board_token/taboo_board.png`.",
+  "rules": [
+    {
+      "name": "Taboo and Oaths",
+      "content": "\nYou have a Taboo gauge, as marked on your Taboo board. The gauge begins at 0, and if it ever reaches 16 or higher, you lose the game.\nAt the beginning of your turn, increase your Taboo gauge based on your current Life: 10 or more: +0, 6-9: +1, 5 or less: +2\nSome of your cards have Oath frames in their textboxes. When you play a card with an Oath frame, you may increase your Taboo gauge by the specified amount. If you do, that card gains the effects in that frame.\n\n### Oath data\n\nKamuwi O cards with printed Oath frames expose `oath.frames` in their JSON. Each frame records its optional `taboo_increase` and only the effect gained for paying it; multiple frames on one card are independently chosen. The canonical `effects` text remains the full human-readable card text."
+    }
+  ],
+  "variants": []
+}

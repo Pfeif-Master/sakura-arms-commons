@@ -1,0 +1,16 @@
+{
+  "title": "Himika — Custom Rules & Setup",
+  "wiki_source": "https://sakura-arms.fandom.com/wiki/Himika",
+  "setup": "No extra setup component found; Inferno counts cards played this turn.",
+  "rules": [
+    {
+      "name": "Inferno",
+      "content": "\nYour cards with Inferno are strengthened if they're the third or later card you've played that turn.\n"
+    },
+    {
+      "name": "Alternate Variants",
+      "content": "\n### A1\n**Replaces:**\n- N:2: `na_03_himika_a1_n_2.png`\n- N:5: `na_03_himika_a1_n_5.png`\n- S:2: `na_03_himika_a1_s_2_s6_2.png`\n\n### A2\n**Replaces:**\n- N:7: `na_03_himika_a2_n_7.png`"
+    }
+  ],
+  "variants": []
+}

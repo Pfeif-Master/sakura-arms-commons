@@ -1,0 +1,16 @@
+{
+  "title": "Yukihi — Custom Rules & Setup",
+  "wiki_source": "https://sakura-arms.fandom.com/wiki/Yukihi",
+  "setup": "Start with the Umbrella in its Closed state. State assets: `cards/umbrella_a.png`, `cards/umbrella_b.png`.",
+  "rules": [
+    {
+      "name": "Umbrella",
+      "content": "\nYou have a double-faced card to represent if your umbrella is open or closed. At the start of the game, your umbrella is closed.\nYour cards have different effects depending on the state of your umbrella. Furthermore, your attacks have different ranges and damage values.\nAt the end of each of your turns, you may open or close your umbrella.\n"
+    },
+    {
+      "name": "Alternate Variants",
+      "content": "\n### A1\n**Replaces:**\n- N:2: `na_06_yukihi_a1_n_2.png`\n- N:4: `na_06_yukihi_a1_n_4.png`\n- S:2: `na_06_yukihi_a1_s_2.png`"
+    }
+  ],
+  "variants": []
+}

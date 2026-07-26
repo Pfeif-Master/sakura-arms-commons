@@ -1,0 +1,16 @@
+{
+  "title": "Chikage — Custom Rules & Setup",
+  "wiki_source": "https://sakura-arms.fandom.com/wiki/Chikage",
+  "setup": "Put five Poisons face-down in the Poison Pouch: Numbing Agent, Hallucinogen, Muscle Relaxant, and two Fading Light Toxins. Assets: `cards/na_09_chikage_o_p_*.png`.",
+  "rules": [
+    {
+      "name": "Poison",
+      "content": "\nYou start the game with a \"Numbing Agent\", a \"Hallucinogen\", a \"Muscle Relaxant\", and two \"Fading Light Toxins\" set aside face-down in your \"pouch\".\nThe keyword Poison is shorthand for the following text:\n\"Forced: This card cannot be discarded.\"\nFurthermore, whenever a player with any number of Poison cards in their deck, discard pile, or played pile reshuffles their deck, they shuffle only their non-Poison cards to form their new deck, then place each Poison card on top of their deck in a random order.\n1: Strictly speaking, Poison isn't a keyword, but a classification of card differentiated by cardback that also includes \"Normal\" and \"Special\". This means that the Poison-ness of a card isn't copied if a Normal card becomes a copy of it, such as Dupligear.\n2: Poison cards are not considered to be Chikage's cards for the purposes of effects that check for non-[Megami]'s cards. Most significantly this means that Raira does not electrify them. This is a new rule introduced in Season 4.\n"
+    },
+    {
+      "name": "Alternate Variants",
+      "content": "\n### A1\n**Replaces:**\n- N:5: `na_09_chikage_a1_n_5.png`\n- N:6: `na_09_chikage_a1_n_6.png`\n- S:4: `na_09_chikage_a1_s_4_s6_2.png`\n\nChikage-A1 introduces Miasma replacement cards and the Vestigial Bondrot finisher. No additional set-aside components beyond the shared Poison pouch."
+    }
+  ],
+  "variants": []
+}

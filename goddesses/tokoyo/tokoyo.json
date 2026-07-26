@@ -1,0 +1,16 @@
+{
+  "title": "Tokoyo — Custom Rules & Setup",
+  "wiki_source": "https://sakura-arms.fandom.com/wiki/Tokoyo",
+  "setup": "No extra setup component found; Artistic is a Vigor=2 condition.",
+  "rules": [
+    {
+      "name": "Artistic",
+      "content": "\nWhile your Vigor is 2, your cards with Artistic are strengthened.\n"
+    },
+    {
+      "name": "Alternate Variants",
+      "content": "\n### A1\n**Replaces:**\n- N:1: `na_04_tokoyo_a1_n_1_rework.png`\n- N:4: `na_04_tokoyo_a1_n_4_rework.png`\n- N:5: `na_04_tokoyo_a1_n_5_s3.png`\n- N:7: `na_04_tokoyo_a1_n_7.png`\n- S:2: `na_04_tokoyo_a1_s_2_s3.png`\n- S:3: `na_04_tokoyo_a1_s_3_rework.png`\n\nTokoyo-A1 is the dual-goddess variant (paired with Saine-A1). Cards reference Devoted Tokoyo/Saine Specials for cross-goddess synergy. Replaces 6 cards — the largest single-alt replacement count.\n\n### A2\n**Replaces:**\n- N:2: `na_04_tokoyo_a2_n_2.png`\n- S:2: `na_04_tokoyo_a2_s_2.png`\n- S:3: `na_04_tokoyo_a2_s_3.png`"
+    }
+  ],
+  "variants": []
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Shinra — Custom Rules & Setup",
+  "wiki_source": "https://sakura-arms.fandom.com/wiki/Shinra",
+  "setup": "Start the hidden Plan as Divine. Components: `board_token/plan_board.png`, `board_token/plan_back.png`, `board_token/plan_blue.png`, `board_token/plan_red.png`.",
+  "rules": [
+    {
+      "name": "Plan",
+      "content": "\nYou have two tokens that indicate if your next card with Plan will be Divine or Devious. Only one of these tokens is active at a given time, and is placed face-down so only you know which it is. At the start of the game, the Divine token is active.\nWhenever you enact your current Plan, reveal the currently active token and resolve the rest of the effect based on the revealed token. Then choose one of your two tokens and place it face-down as the new active token.\n"
+    },
+    {
+      "name": "Alternate Variants",
+      "content": "\n### A1\n**Replaces:**\n- N:2: `na_07_shinra_a1_n_2.png`\n- N:7: `na_07_shinra_a1_n_7_s9.png`\n- S:3: `na_07_shinra_a1_s_3.png`"
+    }
+  ],
+  "variants": []
+}
