@@ -16,5 +16,11 @@
       "content": "\nA currently unreleased Megami. Some of Mizuki's cards are treated as if they belonged to Kodama instead of Mizuki."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Establish a Barracks of Units and lead a coordinated battle line. Conscription turns set-aside Spearmen, Shieldbearer, and Cavalry into tactical resources while Unwavering rewards holding ground under pressure."
+    }
+  ]
 }

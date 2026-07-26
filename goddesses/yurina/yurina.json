@@ -12,5 +12,21 @@
       "content": "\n### A1\n**Replaces:**\n- N:1: `na_01_yurina_a1_n_1.png`\n- N:6: `na_01_yurina_a1_n_6.png`\n- S:2: `na_01_yurina_a1_s_2_s5.png`\n\n### A2\n**Replaces:**\n- N:3: `na_01_yurina_a2_n_3.png`\n- N:7: `na_01_yurina_a2_n_7.png`\n- S:1: `na_01_yurina_a2_s_1.png`"
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "Trades Slash and Overawe for a closer, disruptive Resolve package. Wild Swing becomes a brutal low-Life threat, while Outrage and Unrefined Uranami Storm emphasize Flinch and attack suppression."
+    },
+    {
+      "variant": "A2",
+      "kind": "alternate",
+      "strategy": "Keeps Yurina's direct midrange attacks but shifts toward opponent-Aura-triggered utility and flexible Flare conversion: Harmony can Recover/Focus or attack, while Kamukaura Legacy spends Flare for damage, basic actions, and Special readying."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "A direct midrange swordfighter: pressure at common combat ranges and decide when to accept low Life so Resolve upgrades can turn defense into a dangerous comeback."
+    }
+  ]
 }

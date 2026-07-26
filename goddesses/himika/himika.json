@@ -12,5 +12,16 @@
       "content": "\n### A1\n**Replaces:**\n- N:2: `na_03_himika_a1_n_2.png`\n- N:5: `na_03_himika_a1_n_5.png`\n- S:2: `na_03_himika_a1_s_2_s6_2.png`\n\n### A2\n**Replaces:**\n- N:7: `na_03_himika_a2_n_7.png`"
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "Leans harder into an all-in Inferno turn: Path of Flame rewards sequencing, Killing Intent rewards an empty hand, and Blazing Sun offers a lethal-range gamble at the cost of losing the game afterward."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "A long-range tempo attacker: maintain shooting distance, sequence several cards in a turn, and use Inferno as the reward for making the third-or-later play count."
+    }
+  ]
 }

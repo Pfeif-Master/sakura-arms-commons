@@ -12,5 +12,16 @@
       "content": "\n### A1\n**Replaces:**\n- N:2: `na_07_shinra_a1_n_2.png`\n- N:7: `na_07_shinra_a1_n_7_s9.png`\n- S:3: `na_07_shinra_a1_s_3.png`"
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "Adds faster Plan turnover and a decisive Scripture payoff. Apostle can prepare/enact Plans during its lifecycle, while Interpret the Scripture turns a loaded played pile into a multi-Plan control turn."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "A plan-and-information control deck: prepare a hidden Plan, manipulate the opponent's cards and resources, then enact the plan at the moment its Divine or Demonic payoff best disrupts their turn."
+    }
+  ]
 }

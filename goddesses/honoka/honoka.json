@@ -12,5 +12,16 @@
       "content": "\n### A1\n**Replaces:**\n- N:1: `na_14_honoka_a1_n_1.png`\n- N_EX1:1: `na_14_honoka_a1_n_1_ex1.png`\n- S:1: `na_14_honoka_a1_s_1_s7.png`\n- S_EX1:1: `na_14_honoka_a1_s_1_ex1.png`\n- S_EX2:1: `na_14_honoka_a1_s_1_ex2.png`\n**Adds (set-aside):**\n- S_EX3:1: `na_14_honoka_a1_s_1_ex3_s6_2.png`\n- S_EX4:1: `na_14_honoka_a1_s_1_ex4.png`\n- S_EX5:1: `na_14_honoka_a1_s_1_ex5.png`\n\nHonoka-A1 replaces the entire O Bloom evolution chain with a new 5-card S1Ex chain. All Ex cards are set aside and swapped in via Bloom."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "Replaces the S1 Bloom line with a five-step chain that escalates from utility into disruption and a finishing attack. Choose it for a more committed, scripted evolution plan rather than O's original S1 branch."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Use Bloom as an adaptive evolution chain: select cards that become stronger or change roles as Sakura conditions are met, and plan your deck around when each set-aside form enters circulation."
+    }
+  ]
 }

@@ -8,5 +8,11 @@
       "content": "\nYou can Freeze your opponent, placing an Ice counter on an empty space in their Aura. While it's there, that space cannot hold a Sakura token, and your opponent's Focus basic action removes an Ice counter instead of gaining Flare.\nIce counters are not Sakura tokens, and thus cannot be used to take damage to Aura. Ice counters are not limited to 5, for the purposes"
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Apply Ice counters to lock down the opponent's zones, then exploit the frozen board with midrange attacks and effects that become stronger when their options are constrained."
+    }
+  ]
 }

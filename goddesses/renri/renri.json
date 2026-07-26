@@ -20,5 +20,16 @@
       "content": "\n### A1\n**Replaces:**\n- N:2: `na_22_renri_a1_n_2.png`\n- N:6: `na_22_renri_a1_n_6_s9_5.png`\n- S:1: `na_22_renri_a1_s_1.png`\n**Adds (set-aside — Relics):**\n- N_EX1:6: `na_22_renri_a1_n_6_ex1.png` — Weapon of Fabrication\n- N_EX2:6: `na_22_renri_a1_n_6_ex2.png` — Essence of Blade\n- N_EX3:6: `na_22_renri_a1_n_6_ex3.png` — Sakura Bell of Origin\n\nRenri-A1 starts with three Relics set aside face-down and uses Falsehood to bluff card identities."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "Adds face-down Relics and a deeper Falsehood package. Fog of Deception and Resolution let you bluff a broader range of identities, then reveal the right Relic/Return payoff when the opponent commits."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Win through false information: use Falsehood to make the opponent respect plausible cards and traps, then leverage their wrong reads into favorable attacks, reactions, and Return timing."
+    }
+  ]
 }

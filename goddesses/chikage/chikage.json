@@ -12,5 +12,16 @@
       "content": "\n### A1\n**Replaces:**\n- N:5: `na_09_chikage_a1_n_5.png`\n- N:6: `na_09_chikage_a1_n_6.png`\n- S:4: `na_09_chikage_a1_s_4_s6_2.png`\n\nChikage-A1 introduces Miasma replacement cards and the Vestigial Bondrot finisher. No additional set-aside components beyond the shared Poison pouch."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "Keeps the Poison pressure plan but trades Miasma/Silent Approach/Grim Path for a hand-size punishment package: Disguised Blade, Surge of Vitality, and Vestigial Bondrot reward catching a stocked hand."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Play a patient disruption game: seed Poison into the opponent's cycle, exploit their forced reshuffles and restricted discards, then press with traps and hard-to-answer attacks."
+    }
+  ]
 }

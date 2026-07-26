@@ -12,5 +12,11 @@
       "content": "\nAttack cards with \"Tracking\" check your Aim when played instead of checking current Distance. As a result, a Reaction changing Distance can't cause a Tracking attack to miss. If you have no Aim, you cannot use a Tracking attack at all.\n\nFor example, when your Aim is 5, you can play N-4 \"Twin Arrows\" even at 2 distance, and it won't fail even if a Yukihi opponent reacts with N-6 \"Pullback/Advance\" to reduce distance further. However, Utsuro's S-2 \"Disinformation\" would cause it to fail, since then 5 Aim would be outside of the modified range."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "A precision ranged deck: set and adjust Aim, then fire attacks exactly at that distance for improved effects. Tracking lets you preserve a chosen target card and sustain the sniping plan across turns."
+    }
+  ]
 }

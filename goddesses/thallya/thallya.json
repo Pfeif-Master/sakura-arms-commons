@@ -24,5 +24,16 @@
       "content": "\n### A1\n**Replaces:**\n- N:5: `na_11_thallya_a1_n_5.png`\n- S:1: `na_11_thallya_a1_s_1.png`\n- S:2: `na_11_thallya_a1_s_2.png`\n- TF:1: `na_11_thallya_a1_tf_1.png` — Form: KINNARI (replaces YAKSHA)\n- TF:3: `na_11_thallya_a1_tf_3_s6.png` — Form: ASURA (replaces GARUDA)\n**Adds (set-aside):**\n- TF:4: `na_11_thallya_a1_tf_4.png` — Form: DEVA\n\nThallya-A1 swaps two Transform forms and adds a fourth Form: DEVA. All TF cards are set aside and swapped via Transform effects."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "Expands the transform toolbox: KINNARI and ASURA replace two original Forms and DEVA adds recovery/control. Quick Change and BlackBox NEO favor repeated transformation and Machine restoration over a fixed-form plan."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Manage Artificial Sakura on the Machine, burn and recover it deliberately, and TransForm between Forms to match the current geometry. Strong turns are engineered around Maneuver, Combust, and the chosen Form's follow-up."
+    }
+  ]
 }

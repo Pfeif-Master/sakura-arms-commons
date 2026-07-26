@@ -12,5 +12,11 @@
       "content": "\nIf the amount of Laceration tokens owned by one player on a Life zone meets or exceeds that Life, those Laceration tokens are immediately converted to damage."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Replace ordinary damage with Laceration tokens, then manage the delayed bleed-out threshold. Pressure both Aura and Life while timing recovery and final threats around when accumulated laceration becomes decisive."
+    }
+  ]
 }

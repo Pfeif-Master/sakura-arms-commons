@@ -20,5 +20,11 @@
       "content": "\nDivest is a passive ability that allows you to spend Flow to steal resources. You may Divest once when your main phase begins, or any time a card effect allows you to.\nTo Divest, you must move a Sakura token from your Flow to Shadow. Then, move a Sakura token to your Aura from the zone indicated by the Market Gauge (If your Aura is full, the token moves to Shadow instead):\nShadow\nOpponent's Aura\nOpponent's Flare\nOpponent's Life\nFinally, if you moved a Sakura token due to this effect, decrease the Market Gauge by 2."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Build an economic engine around Market Rate and Flow: invest and divest Sakura efficiently, then convert favorable rates and Funds into flexible attacks, defense, and payoffs."
+    }
+  ]
 }

@@ -16,5 +16,16 @@
       "content": "\n### A1\n**Replaces:**\n- N:1: `na_08_hagane_a1_n_1.png`\n- N:2: `na_08_hagane_a1_n_2.png`\n- S:1: `na_08_hagane_a1_s_1.png`\n**Adds (set-aside):**\n- S_EX1:1: `na_08_hagane_a1_s_1_ex1.png` — Tempered Attack (starts on the Anvil)\n\nHagane-A1 adds an Anvil zone. Tempered Attack starts set aside and can be forged during play."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "Adds the Anvil as a forge engine: prepare a useful card, feed it Sakura through Grand Refinement Material, then deploy Tempered Attack as a copied, upgraded tool rather than relying only on raw Centrifuge attacks."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Control the distance aggressively and cash in large Centrifuge payoffs; plan turns around moving two or more spaces from the turn's starting distance, then punish the resulting geometry."
+    }
+  ]
 }

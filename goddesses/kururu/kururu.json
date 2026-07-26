@@ -16,5 +16,21 @@
       "content": "\n### A1\n**Replaces:**\n- N:1: `na_10_kururu_a1_n_1.png`\n- N:3: `na_10_kururu_a1_n_3.png`\n- S:3: `na_10_kururu_a1_s_3_s8_2.png`\n- S_EX1:3: `na_10_kururu_a1_s_3_ex1.png`\n\nKururu-A1 introduces the Discovery system with set-aside cards introduced by card effects.\n\n### A2\n**Replaces:**\n- N:1: `na_10_kururu_a2_n_1.png`\n- N:2: `na_10_kururu_a2_n_2.png`\n- S:4: `na_10_kururu_a2_s_4.png`"
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "Moves toward Discovery and discard-pile manipulation. Last Research rewards successful name matches by adding unchosen Specials and Grand Gulliver, whose Devoted effect makes Specials cost 0 Flare; Analyze and Dowsing repurpose played/discarded cards."
+    },
+    {
+      "variant": "A2",
+      "kind": "alternate",
+      "strategy": "Trades several utility pieces for Mechanism attacks: Blaster, Railgun, and Connecdive reward completing requirements with non-Kururu cards, making this the more direct partner-synergy and damage-oriented Kururu."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Build around Mechanism requirements: arrange the needed card types and subtypes across zones, then turn that setup into repeated utility, replay effects, and unusually flexible partner-card lines."
+    }
+  ]
 }

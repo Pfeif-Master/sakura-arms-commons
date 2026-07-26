@@ -12,5 +12,21 @@
       "content": "\n### A1\n**Replaces:**\n- N:1: `na_02_saine_a1_n_1_rework.png`\n- N:3: `na_02_saine_a1_n_3.png`\n- N:6: `na_02_saine_a1_n_6_rework.png`\n- S:2: `na_02_saine_a1_s_2_s6_2.png`\n\nSaine-A1 is the dual-goddess variant (paired with Tokoyo-A1). Cards reference Devoted Saine/Tokoyo Specials for cross-goddess synergy.\n\n### A2\n**Replaces:**\n- N:2: `na_02_saine_a2_n_2_s8_2.png`\n- N:7: `na_02_saine_a2_n_7_s7_2.png`\n- S:3: `na_02_saine_a2_s_3_s6_2.png`\n\nSaine-A2 shifts toward Aura-pressure tactics with Treachery and Withering Fragment."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "The Saine half of the Saine/Tokoyo duet. It replaces several independent tools with cards that reward Devoted Specials and paired Idea/Artistic conditions, so choose it with Bard Tokoyo or another deck that can support those triggers."
+    },
+    {
+      "variant": "A2",
+      "kind": "alternate",
+      "strategy": "Pushes harder on Aura collapse: Treachery converts a low-Aura opponent into life damage, while Reverberant Wall and Withering Fragment reward managing your own Aura at the edge of Idea."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "A spacing and counterattack specialist: fight around the 4–5 range, keep Aura low enough for Idea when safe, and use strong reactions to make the opponent's attack windows costly."
+    }
+  ]
 }

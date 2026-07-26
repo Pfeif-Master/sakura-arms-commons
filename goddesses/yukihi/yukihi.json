@@ -12,5 +12,16 @@
       "content": "\n### A1\n**Replaces:**\n- N:2: `na_06_yukihi_a1_n_2.png`\n- N:4: `na_06_yukihi_a1_n_4.png`\n- S:2: `na_06_yukihi_a1_s_2.png`"
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "Keeps the Umbrella stance game but adds partner-card support. Weft/Warp improves a non-Yukihi attack and Graceful Weave rewards playing a partner Normal, making this the more cooperative, enhancement-backed Yukihi."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Switch the Umbrella between Closed and Open states to change each card's range and effect. Win through rhythm: present the right face for the current distance, then flip again before the opponent can exploit it."
+    }
+  ]
 }

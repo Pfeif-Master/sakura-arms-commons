@@ -16,5 +16,16 @@
       "content": "\n### A1\n**Replaces:**\n- N:2: `na_13_utsuro_a1_n_2.png`\n- S:1: `na_13_utsuro_a1_s_1_s8_2.png`\n**Adds (set-aside — The End Is Nigh):**\n- S_EX1:1: `na_13_utsuro_a1_s_1_ex1.png`\n- S_EX2:1: `na_13_utsuro_a1_s_1_ex2.png`\n- S_EX3:1: `na_13_utsuro_a1_s_1_ex3.png`\n- S_EX4:1: `na_13_utsuro_a1_s_1_ex4.png`\n\nUtsuro-A1 introduces \"The End Is Nigh\" — a board-wipe that removes all your cards and brings in the 4 Ex set-aside cards as a new endgame deck."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "Turns the Shadow plan into a hard endgame transition. Reverberation Device can trigger The End Is Nigh at high Shadow, replacing your ordinary deck with Desire and four Ex cards for a dedicated closing sequence."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Build toward Ashen by filling Shadow, then use the threshold to amplify long-range attacks and bleak control effects. The core question is when to accelerate the shared Shadow without handing the opponent a better exchange."
+    }
+  ]
 }

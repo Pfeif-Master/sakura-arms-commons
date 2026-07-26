@@ -16,5 +16,16 @@
       "content": "\n### A1\n**Replaces:**\n- N:2: `na_12_raira_a1_n_2_s6.png`\n- N:6: `na_12_raira_a1_n_6.png`\n- S:3: `na_12_raira_a1_s_3.png`\n\nRaira-A1 shifts from Windbeast invocation to Storm-based gauge manipulation."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "Replaces the Windbeast-invocation focus with Storm control. Gale Winds, Great Storm, and Liturgy build or convert gauges directly, so select it for planned gauge manipulation and repeated storm turns."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Play an aggressive gauge engine: electrify and ground cards to build Wind and Thunder, then spend those gauges on Windbeast lines and claw attacks while keeping the board's resource rhythm under control."
+    }
+  ]
 }

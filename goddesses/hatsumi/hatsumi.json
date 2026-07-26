@@ -16,5 +16,16 @@
       "content": "\n### A1\n**Replaces:**\n- N:4: `na_17_hatsumi_a1_n_4.png`\n- S:1: `na_17_hatsumi_a1_s_1.png`\n- S:4: `na_17_hatsumi_a1_s_4.png`\n**Adds (set-aside):**\n- DI:1: `na_17_hatsumi_a1_di1.png` — Forward Submersion\n- DI:2: `na_17_hatsumi_a1_di2.png` — Backward Submersion\n\nHatsumi-A1 introduces the Submerge mechanic. The two Dive cards are set aside face-down and chosen secretly when Submerging."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "Adds secret Submerge decisions. Divebomb and Benthic Strait hide a forward or backward range shift until triggered, turning the wind game into an ambush and delayed-attack package."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Manipulate wind and range to make the opponent choose between attacking into bad weather or yielding tempo; convert Tailwind/Headwind states into long-range positional pressure and defensive counterplay."
+    }
+  ]
 }

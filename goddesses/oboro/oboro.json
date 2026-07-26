@@ -16,5 +16,21 @@
       "content": "\n### A1\n**Replaces:**\n- N:2: `na_05_oboro_a1_n_2.png`\n- N:3: `na_05_oboro_a1_n_3_s5.png`\n- S:4: `na_05_oboro_a1_s_4.png`\n**Adds (set-aside):**\n- S_EX1:4: `na_05_oboro_a1_s_4_ex1_s5.png` — The Final Petal\n\n### A2\n**Replaces:**\n- N:1: `na_05_oboro_a2_n_1.png`\n- S:1: `na_05_oboro_a2_s_1.png`\n- S:3: `na_05_oboro_a2_s_3.png`\n**Adds (set-aside — Electronic Warfare zone):**\n- MP:1: `na_05_oboro_a2_mp_1.png`\n- MP:2: `na_05_oboro_a2_mp_2.png`\n- MP:3: `na_05_oboro_a2_mp_3.png`\n- CP:1: `na_05_oboro_a2_cp_1.png`\n- CP:2: `na_05_oboro_a2_cp_2.png`\n- CP:3: `na_05_oboro_a2_cp_3.png`\n- CP:4: `na_05_oboro_a2_cp_4.png`\n\nOboro-A2 introduces the DigiTrap / Electronic Warfare system. Main Parts (MP) and Custom Parts (CP) start unassembled; at most 5 may be assembled at once."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "A1",
+      "kind": "alternate",
+      "strategy": "Shifts toward discard-pile density and survival. Shuriken recurs when both discard piles are deep, Sneak Attack scales against their discard, and Twig of the Sacred Sakura sets up The Final Petal as a one-time escape."
+    },
+    {
+      "variant": "A2",
+      "kind": "alternate",
+      "strategy": "Rebuilds the deck around DigiTrap assembly. Combine Main and Custom Parts in Electronic Warfare, select the five-part configuration for the matchup, and cash that assembled engine into Holo-Kunai and Giga-Suke pressure."
+    },
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "A discard-pile recursion and trap-control deck: use Trap before reshuffling, then recycle or improve cards with Ninpo-Walk, Shadow Cloning, Tobi-Kage, and Uro-Uo to punish predictable movement and attacks."
+    }
+  ]
 }

@@ -12,5 +12,11 @@
       "content": "\nAppears on some Enhancements. When you play a card with Growth X, choose a number less than or equal to X. After placing Sakura Tokens for that card's Charge as usual, additionally place the chosen number of sprouted Seed Tokens from your Field board onto that card. This can be done in addition to paying for the base Charge using Seed Tokens. If a card would have Growth more than once, add the values of them together."
     }
   ],
-  "variants": []
+  "variants": [
+    {
+      "variant": "O",
+      "kind": "base",
+      "strategy": "Grow and place Seed tokens through Enhancements, using the Field as a resource engine. Favor partners with useful Enhancements and turn sprouted Seeds into durable board value, defense, and eventual finishers."
+    }
+  ]
 }

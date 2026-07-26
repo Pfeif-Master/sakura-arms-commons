@@ -23,8 +23,10 @@ published as a free gift to the community.
 
 Each goddess directory also contains a named rules catalog — for example,
 `goddesses/yurina/yurina.json`. It provides machine-readable documentation for
-that goddess's unique mechanics, setup, and alternate-variant notes (such as
-Yurina's Resolve or Chikage's Poison).
+that goddess's unique mechanics and setup (such as Yurina's Resolve or
+Chikage's Poison). Its `variants` array indexes every playable pool with a
+selection-facing `strategy` note: use it to explain the default game plan and
+how each alternate changes it before deck construction.
 
 ---
 
