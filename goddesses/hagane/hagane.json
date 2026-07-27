@@ -1,7 +1,9 @@
 {
   "title": "Hagane — Custom Rules & Setup",
   "wiki_source": "https://sakura-arms.fandom.com/wiki/Hagane",
-  "setup": "A1 uses an Anvil/set-aside Tempered Attack system; initialize its named set-aside materials before deck construction. No standalone Anvil board PNG was found.",
+  "setup": [
+    {"content": "Keep Tempered Attack set aside. Grand Refinement Material places another Attack on the Anvil and forges Tempered Attack from it.", "variants": ["A1"]}
+  ],
   "rules": [
     {
       "name": "Centrifuge",
@@ -9,7 +11,8 @@
     },
     {
       "name": "Anvil",
-      "content": "\n(Hagane A-1)\nHagane-A1 has an Anvil zone. She can put an Attack card there using her Special “Grand Refinement Material”.\n"
+      "content": "\n(Hagane A-1)\nHagane-A1 has an Anvil zone. She can put an Attack card there using her Special “Grand Refinement Material”.\n",
+      "variants": ["A1"]
     },
     {
       "name": "Alternate Variants",

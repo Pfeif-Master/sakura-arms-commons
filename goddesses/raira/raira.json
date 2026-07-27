@@ -1,7 +1,11 @@
 {
   "title": "Raira — Custom Rules & Setup",
   "wiki_source": "https://sakura-arms.fandom.com/wiki/Raira",
-  "setup": "Start Wind and Thunder gauges at 0 (max 20). Components: `board_token/furai_board.png`, `board_token/fujin_*.png`, `board_token/raijin_*.png`; A1 Storm and O Windbeast cards are set aside.",
+  "setup": [
+    {"content": "Start Wind and Thunder gauges at 0 (max 20)."},
+    {"content": "Keep Windbeast Manifestation, Windbeast Reincarnation, and Windbeast Perdition set aside for Windbeast Invocation.", "variants": ["O"]},
+    {"content": "Keep the Storm reference card ready.", "variants": ["A1"]}
+  ],
   "rules": [
     {
       "name": "Gauge",
@@ -9,7 +13,13 @@
     },
     {
       "name": "Harness the Storm",
-      "content": "\nYou have a Storm card. When you Harness the Storm, choose an ability from the Storm card. Decrease its corresponding Gauge by the appropriate amount to get its effect.\n"
+      "content": "\nYou have a Storm card. When you Harness the Storm, choose an ability from the Storm card. Decrease its corresponding Gauge by the appropriate amount to get its effect.\n",
+      "variants": ["A1"]
+    },
+    {
+      "name": "Liturgy's Devoted Effect",
+      "content": "While Liturgy of the Storm is Devoted, your played cards do not become electrified. At the beginning of your main phase after choosing normal actions, it also lets you Harness the Storm up to twice without choosing the same ability twice.",
+      "variants": ["A1"]
     },
     {
       "name": "Alternate Variants",

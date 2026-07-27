@@ -8,6 +8,11 @@
       "content": "\nWhile you have 1 or fewer Sakura tokens on your Aura, your cards with Idea are strengthened.\n"
     },
     {
+      "name": "Expanded Idea Conditions",
+      "content": "Saine-A1 cards can broaden specific Idea clauses beyond Aura ≤1. Ensemble's Idea/Artistic clause also works at Vigor 2, while Accompaniment's marked clause also works when you have a Devoted non-Saine Special. These alternate conditions apply only where the card explicitly prints them.",
+      "variants": ["A1"]
+    },
+    {
       "name": "Alternate Variants",
       "content": "\n### A1\n**Replaces:**\n- N:1: `na_02_saine_a1_n_1_rework.png`\n- N:3: `na_02_saine_a1_n_3.png`\n- N:6: `na_02_saine_a1_n_6_rework.png`\n- S:2: `na_02_saine_a1_s_2_s6_2.png`\n\nSaine-A1 is the dual-goddess variant (paired with Tokoyo-A1). Cards reference Devoted Saine/Tokoyo Specials for cross-goddess synergy.\n\n### A2\n**Replaces:**\n- N:2: `na_02_saine_a2_n_2_s8_2.png`\n- N:7: `na_02_saine_a2_n_7_s7_2.png`\n- S:3: `na_02_saine_a2_s_3_s6_2.png`\n\nSaine-A2 shifts toward Aura-pressure tactics with Treachery and Withering Fragment."
     }

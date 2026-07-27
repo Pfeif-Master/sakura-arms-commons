@@ -1,7 +1,9 @@
 {
   "title": "Oboro — Custom Rules & Setup",
   "wiki_source": "https://sakura-arms.fandom.com/wiki/Oboro",
-  "setup": "A2: start all DigiTrap Main/Custom Parts unassembled; Electronic Warfare can hold at most five assembled Parts. Assets: `cards/na_05_oboro_a2_mp_*`, `cards/na_05_oboro_a2_cp_*`.",
+  "setup": [
+    {"content": "Start all DigiTrap Main and Custom Parts unassembled; Electronic Warfare can hold at most five assembled Parts.", "variants": ["A2"]}
+  ],
   "rules": [
     {
       "name": "Trap",
@@ -9,7 +11,8 @@
     },
     {
       "name": "DigiTrap",
-      "content": "\nWhen you harbor Oboro-A2, you have an Electronic Warfare zone with sub-areas for assembled and unassembled parts. You can check your Parts cards at any time, but they are always face-down unless being revealed for DigiTrap activation. You start the game with all of your Parts cards unassembled.\nAssembling and disassembling Parts moves cards between these sub-areas. You can only keep 5 Parts assembled at a time, so if assembling puts you over this limit you must immediately disassemble until you have 5 or less.\nWhenever you have assembled DigiTrap Parts and would reshuffle your deck, you can launch a DigiTrap instead of reshuffling.\n\nWhen you do, choose 1 Main Parts card and any number of Custom Parts cards from your assembled Parts, and reveal them. You perform an attack matching the chosen Main Parts card, and each Custom Parts card adds an effect based on the number of chosen Custom Parts. All of your Parts become disassembled, including those that weren't chosen.\n\n(Since reshuffling is entirely replaced, there is no Life payment, and there is no window to play Traps.)\n"
+      "content": "\nWhen you harbor Oboro-A2, you have an Electronic Warfare zone with sub-areas for assembled and unassembled parts. You can check your Parts cards at any time, but they are always face-down unless being revealed for DigiTrap activation. You start the game with all of your Parts cards unassembled.\nAssembling and disassembling Parts moves cards between these sub-areas. You can only keep 5 Parts assembled at a time, so if assembling puts you over this limit you must immediately disassemble until you have 5 or less.\nWhenever you have assembled DigiTrap Parts and would reshuffle your deck, you can launch a DigiTrap instead of reshuffling.\n\nWhen you do, choose 1 Main Parts card and any number of Custom Parts cards from your assembled Parts, and reveal them. You perform an attack matching the chosen Main Parts card, and each Custom Parts card adds an effect based on the number of chosen Custom Parts. All of your Parts become disassembled, including those that weren't chosen.\n\n(Since reshuffling is entirely replaced, there is no Life payment, and there is no window to play Traps.)\n",
+      "variants": ["A2"]
     },
     {
       "name": "Alternate Variants",
