@@ -21,3 +21,8 @@ community-notes.md
 *.swp
 
 furuyoni_na_comprehensive_rule*
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/

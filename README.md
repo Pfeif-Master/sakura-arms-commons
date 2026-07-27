@@ -48,6 +48,55 @@ attribution requirements.
 
 ---
 
+## Tooling
+
+This repo is self-contained: `setup.sh` fetches the art, and the two scripts
+below read it. Both default to this repo's own paths, so they take no arguments
+in the normal case. **Neither ever copies, renames or writes card art** — they
+only read filenames, because the images are non-redistributable.
+
+```bash
+./setup.sh                                  # download + extract the pack
+python3 scripts/unpack_bakafire.py          # index it
+python3 scripts/audit_catalog_coverage.py   # compare index vs catalogs
+```
+
+### `scripts/unpack_bakafire.py`
+
+Indexes the extracted pack into a manifest: deck cards, **board-side reference
+cards**, challenge cards, goddess boards, tarots, chibi and shared board tokens.
+
+It exists because its predecessor indexed deck cards only and silently skipped
+the bonus components — which is why Raira A1's Storm card (`na_12_raira_a1_st_s6.png`),
+Megumi's Field board and the Wind/Thunder gauge markers all shipped in the pack
+and never reached these catalogs. `tests/` pins that behaviour: board-side cards
+must be classified as `reference`, never dropped, with **0 unclassified**.
+
+Two filename details cause silent drops if mishandled, so they are covered:
+print labels are not only season suffixes (`rework`, `az`, `w` all occur), and
+some component tags carry their code inline (`di1`) rather than separated
+(`tf_1`).
+
+### `scripts/audit_catalog_coverage.py`
+
+Reports art present in the pack but absent from `goddesses/*.json`, separating
+genuine coverage gaps from alternate prints of already-catalogued cards. Use
+`--strict` to exit non-zero for CI. Run at NA S10-2: **67 reference/token and 39
+deck cards** uncatalogued across 16 goddesses.
+
+Both tools deliberately keep **every** print of a card and refuse to nominate a
+current one — see "The Revert Gotcha" below. Choosing the live print is a
+curation decision made against the wiki changelog, not something a sort can
+answer.
+
+### Tests
+
+```bash
+python3 -m pytest tests/ -q
+```
+
+---
+
 ### Where Do the Translations Come From?
 
 English card text is sourced from the **community wiki**, whose live card tables
