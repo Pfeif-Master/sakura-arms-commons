@@ -73,19 +73,19 @@
     },
     {
       "code": "N5",
-      "name": "Sound of the Sun",
+      "name": "Break Point",
       "type": [
-        "ENH"
+        "ACT",
+        "THR"
       ],
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "Charge: 2\nOngoing: Whenever you play a Reaction card, after it resolves:\nShadow (1)→ Your Aura\nOngoing: During your opponent's turn, Sakura tokens on this card do not move.",
+      "effects": "Choose up to two cards in your discard or played piles. Put those cards on the bottom of your deck in any order.\nShadow (2)→ Your Aura.",
       "keywords": [
-        "Charge",
-        "Ongoing"
+        "Throughout"
       ],
-      "image_file": "na_04_tokoyo_a1_n_5_s3.png"
+      "image_file": "na_04_tokoyo_o_n_5.png"
     },
     {
       "code": "N6",
@@ -106,20 +106,21 @@
     },
     {
       "code": "N7",
-      "name": "Sound of the Sun",
+      "name": "Sunny Stage",
       "type": [
         "ENH"
       ],
       "range": "",
       "damage": "",
       "cost": "",
-      "effects": "Charge: 2\nInitialize: Shadow (1)→ Your Aura\nOngoing: Whenever you play a Reaction card, after it resolves:\nShadow (1)→ Your Aura\nOngoing: During your opponent's turn, Sakura tokens on this card do not move.",
+      "effects": "Charge: 2\nTerminal\nInitialize: Your Vigor becomes 2.\nDisenchant: You attack with \"Range: 3-6, Damage: -/1\".",
       "keywords": [
         "Charge",
+        "Disenchant",
         "Initialize",
-        "Ongoing"
+        "Terminal"
       ],
-      "image_file": "na_04_tokoyo_a1_n_7.png"
+      "image_file": "na_04_tokoyo_o_n_7_s6_2.png"
     },
     {
       "code": "S1",
@@ -140,19 +141,18 @@
     },
     {
       "code": "S2",
-      "name": "Duet: Radiant Luminosity",
+      "name": "Eternal Migrant",
       "type": [
-        "ACT"
+        "ATK"
       ],
-      "range": "",
-      "damage": "",
-      "cost": "1",
-      "effects": "Used: At the beginning of your Start Phase, choose one:\n・Choose 1 card in your face-down discard pile. Put it on the bottom of your deck.\n・Choose 1 Action card in your discard pile. Put it on the bottom of your deck.\nImmediate Resurgence: You take 1 or more damage to your Life other than from reshuffling.",
+      "range": "3-4",
+      "damage": "2/2",
+      "cost": "2",
+      "effects": "After Attack: Reshuffle your deck (without taking Damage to your Life).",
       "keywords": [
-        "Immediate Resurgence",
-        "Resurgence"
+        "After Attack"
       ],
-      "image_file": "na_04_tokoyo_a1_s_2_s3.png"
+      "image_file": "na_04_tokoyo_o_s_2.png"
     },
     {
       "code": "S3",
