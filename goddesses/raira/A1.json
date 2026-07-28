@@ -213,8 +213,7 @@
       "cost": "2",
       "effects": "Increase your Wind and Thunder Gauges by 1 each. Flinch your opponent.\nDevoted: Your played cards do not become electrified.\nDevoted: At the beginning of your main phase, if you chose to perform normal (non-Throughout) actions, you may Harness the Storm up to two times. You may not choose the same ability twice this way.",
       "keywords": [
-        "Devoted",
-        "Throughout"
+        "Devoted"
       ],
       "image_file": "na_12_raira_a1_s_3.png"
     }

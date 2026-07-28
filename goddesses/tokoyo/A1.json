@@ -19,7 +19,6 @@
       "effects": "Forced: If you have a Devoted Tokoyo Special card, this attack gains No Reactions.\nAfter Attack: Artistic - If your Vigor is 2 or you have a Devoted non-Tokoyo Special card, put this card on the top or bottom of your deck.",
       "keywords": [
         "After Attack",
-        "Devoted",
         "Forced",
         "No Reactions"
       ],
@@ -68,7 +67,6 @@
       "effects": "After Attack: If you have a Devoted Saine Special card,\nOpponent's Aura (1)→ Shadow\nAfter Attack: Idea/Artistic - If you have 1 or fewer Sakura tokens on your Aura or your Vigor is 2,\nShadow (1)→ Distance\nAfter Attack: If you have a Devoted Tokoyo Special card,\nShadow (1)→ Your Aura\n(This card counts as both a Tokoyo card and a Saine card.)",
       "keywords": [
         "After Attack",
-        "Devoted",
         "Reaction"
       ],
       "image_file": "na_04_tokoyo_a1_n_4_rework.png"
