@@ -1,6 +1,6 @@
 """scripts/unpack_bakafire.py — the filename grammar.
 
-The lost unpacker's fault was skipping bonus/reference components, so these
+The lost unpacker's fault was skipping Set-Aside (Bonus) cards, so these
 tests exist mainly to pin THAT down: a board-side card must be classified as
 `reference`, never dropped and never mistaken for a deck card. A synthetic pack
 keeps this independent of any local BakaFire download.
@@ -21,7 +21,7 @@ FILES = [
     "furuyoni_na/cards/na_12_raira_o_s_3_ex1.png",
     "furuyoni_na/cards/na_02_saine_a1_n_1_rework.png",
     "furuyoni_na/cards/na_20_kanawe_o_p_1_w.png",
-    # bonus / board-side components — the whole point
+    # Set-Aside (Bonus) cards — the whole point
     "furuyoni_na/cards/na_12_raira_a1_st.png",
     "furuyoni_na/cards/na_12_raira_a1_st_s6.png",
     "furuyoni_na/cards/na_17_hatsumi_a1_di1.png",
@@ -52,16 +52,16 @@ def test_bonus_cards_are_indexed_not_dropped(tmp_path):
     assert man["unclassified"] == []
 
     raira_a1 = man["goddesses"]["raira"]["variants"]["A1"]
-    assert "st" in raira_a1["reference"], "Raira A1's Storm card must be indexed"
+    assert "st" in raira_a1["set_aside"], "Raira A1's Storm card must be indexed"
     # both prints kept, and the tool does not pick a winner
-    revs = sorted(e["revision"] or "" for e in raira_a1["reference"]["st"])
+    revs = sorted(e["revision"] or "" for e in raira_a1["set_aside"]["st"])
     assert revs == ["", "s6"]
 
     # Component keys are tag+code, whether the code is inline (`di1`) or
     # separated (`tf_1` -> "tf1"). Raira's Storm has no code, so it stays "st".
-    assert "di1" in man["goddesses"]["hatsumi"]["variants"]["A1"]["reference"]
-    assert "tf1" in man["goddesses"]["thallya"]["variants"]["O"]["reference"]
-    assert "f1" in man["goddesses"]["innealra"]["variants"]["O1"]["reference"]
+    assert "di1" in man["goddesses"]["hatsumi"]["variants"]["A1"]["set_aside"]
+    assert "tf1" in man["goddesses"]["thallya"]["variants"]["O"]["set_aside"]
+    assert "f1" in man["goddesses"]["innealra"]["variants"]["O1"]["set_aside"]
 
 
 def test_deck_cards_keep_every_print_and_are_not_reference(tmp_path):
@@ -70,7 +70,7 @@ def test_deck_cards_keep_every_print_and_are_not_reference(tmp_path):
 
     revs = sorted(e["revision"] or "" for e in raira["O"]["deck"]["N1"])
     assert revs == ["", "s2"]           # base + revision both retained
-    assert raira["O"]["reference"] == {}  # deck cards never land in reference
+    assert raira["O"]["set_aside"] == {}  # deck cards never land in reference
     assert "S3_EX1" in raira["O"]["deck"]
 
     # non-season print labels are revisions, not separate cards
@@ -93,6 +93,6 @@ def test_non_card_sections_are_separated(tmp_path):
 
 def test_counts_report_bonus_separately(tmp_path):
     counts = index_pack(_pack(tmp_path))["counts"]
-    assert counts["reference_cards"] == 4  # st, di1, tf, f
+    assert counts["set_aside_cards"] == 4  # st, di1, tf, f
     assert counts["unclassified"] == 0
     assert counts["challenge"] == 1

@@ -12,8 +12,10 @@ rules/*.pdf
 
 # Generated / scraped files — do not commit
 na_re_comparison.json
-rules/wiki_glossary_en.md
-rules/NA_TO_RE_CHANGES.md
+
+# NOTE: rules/wiki_glossary_en.md and rules/NA_TO_RE_CHANGES.md were listed
+# here as "generated", but both are authored reference material the engine and
+# UI are meant to follow. They are tracked deliberately.
 
 # Nym's working notes — session scratch, not for commit
 nym-hints.md

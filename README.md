@@ -63,14 +63,13 @@ python3 scripts/audit_catalog_coverage.py   # compare index vs catalogs
 
 ### `scripts/unpack_bakafire.py`
 
-Indexes the extracted pack into a manifest: deck cards, **board-side reference
-cards**, challenge cards, goddess boards, tarots, chibi and shared board tokens.
+Indexes the extracted pack into a manifest: deck cards, **Set-Aside (“Bonus”) cards**, challenge cards, goddess boards, tarots, chibi and shared board tokens.
 
 It exists because its predecessor indexed deck cards only and silently skipped
 the bonus components — which is why Raira A1's Storm card (`na_12_raira_a1_st_s6.png`),
 Megumi's Field board and the Wind/Thunder gauge markers all shipped in the pack
-and never reached these catalogs. `tests/` pins that behaviour: board-side cards
-must be classified as `reference`, never dropped, with **0 unclassified**.
+and never reached these catalogs. `tests/` pins that behaviour: Set-Aside cards
+must be classified as `set_aside`, never dropped, with **0 unclassified**.
 
 Two filename details cause silent drops if mishandled, so they are covered:
 print labels are not only season suffixes (`rework`, `az`, `w` all occur), and
@@ -81,7 +80,7 @@ some component tags carry their code inline (`di1`) rather than separated
 
 Reports art present in the pack but absent from `goddesses/*.json`, separating
 genuine coverage gaps from alternate prints of already-catalogued cards. Use
-`--strict` to exit non-zero for CI. Run at NA S10-2: **67 reference/token and 39
+`--strict` to exit non-zero for CI. Run at NA S10-2: **67 Set-Aside and 39
 deck cards** uncatalogued across 16 goddesses.
 
 Both tools deliberately keep **every** print of a card and refuse to nominate a

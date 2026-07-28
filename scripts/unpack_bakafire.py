@@ -2,8 +2,9 @@
 """Index an extracted official BakaFire pack into a machine-readable manifest.
 
 Replaces the lost unpacker, whose known fault was that it only picked up deck
-cards and silently skipped the BONUS components — the board-side reference
-cards, the challenge cards, the goddess boards and the shared board tokens.
+cards and silently skipped the SET-ASIDE cards — the glossary's term for the
+board-side extras, also called "Bonus Cards" — along with the challenge cards,
+the goddess boards and the shared board tokens.
 That omission is why Raira A1's Storm card never reached the catalog or the UI,
 and why Megumi's Field and the Wind/Thunder gauge markers have no art in the
 client despite shipping in the pack (BUGLOG #21/#24/#27, duel 2026-07-27).
@@ -34,7 +35,7 @@ Manifest shape:
           "variants": {
             "A1": {
               "deck":      {"N2": [{"file": ..., "revision": "s6"}, ...], ...},
-              "reference": {"st": [...]}          <-- the bonus cards
+              "set_aside": {"st": [...]}          <-- "Bonus Cards" in the glossary
             }
           },
           "boards": [...], "challenge": [...], "tarots": [...], "chibi": [...]
@@ -75,7 +76,7 @@ DECK_RE = re.compile(
     r"^(?P<variant>[a-z][a-z0-9]*)_(?P<kind>[nsp])_(?P<code>\d+(?:_ex\d+)?)"
     rf"(?:_(?P<rev>{REV}))?$"
 )
-# Bonus/reference components: <variant>_<tag>[_<code>][_<rev>] where tag is not
+# Set-Aside ("Bonus") cards: <variant>_<tag>[_<code>][_<rev>] where tag is not
 # a deck kind — st (storm), tf (transform), cp/mp (oboro), di (dive), t, f, ...
 # The tag may carry its code inline (`di1`, `di2`) as well as separated.
 REF_RE = re.compile(
@@ -113,7 +114,7 @@ def index_pack(pack_root: Path) -> dict:
         return g
 
     def variant(g: dict, v: str) -> dict:
-        return g["variants"].setdefault(v, {"deck": {}, "reference": {}})
+        return g["variants"].setdefault(v, {"deck": {}, "set_aside": {}})
 
     for path in sorted(pack_root.rglob("*.png")):
         rel = path.relative_to(pack_root)
@@ -163,7 +164,7 @@ def index_pack(pack_root: Path) -> dict:
         if rm:
             v = variant(g, norm_variant(rm.group("variant")))
             tag = rm.group("tag") + (rm.group("code") or "")
-            v["reference"].setdefault(tag, []).append(
+            v["set_aside"].setdefault(tag, []).append(
                 entry(path, pack_root, rm.group("rev")))
             continue
 
@@ -173,7 +174,7 @@ def index_pack(pack_root: Path) -> dict:
         "goddesses": len(goddesses),
         "deck_cards": sum(len(v["deck"]) for g in goddesses.values()
                           for v in g["variants"].values()),
-        "reference_cards": sum(len(v["reference"]) for g in goddesses.values()
+        "set_aside_cards": sum(len(v["set_aside"]) for g in goddesses.values()
                                for v in g["variants"].values()),
         "challenge": sum(len(g["challenge"]) for g in goddesses.values()),
         "boards": sum(len(g["boards"]) for g in goddesses.values()),
@@ -189,21 +190,21 @@ def print_summary(man: dict, only: str | None) -> None:
     c = man["counts"]
     print(f"pack: {man['pack_root']}")
     print(f"  {c['goddesses']} goddesses | {c['deck_cards']} deck cards | "
-          f"{c['reference_cards']} reference/bonus cards")
+          f"{c['set_aside_cards']} set-aside (bonus) cards")
     print(f"  {c['challenge']} challenge | {c['boards']} boards | "
           f"{c['shared']} shared | {c['unclassified']} unclassified\n")
     for gname, g in sorted(man["goddesses"].items()):
         if only and gname != only:
             continue
-        refs = {v: d["reference"] for v, d in g["variants"].items() if d["reference"]}
+        refs = {v: d["set_aside"] for v, d in g["variants"].items() if d["set_aside"]}
         if not (only or refs):
             continue
         print(f"  {gname} (#{g['number']})")
         for v, data in sorted(g["variants"].items()):
             bits = [f"{len(data['deck'])} deck"]
-            if data["reference"]:
-                bits.append("BONUS: " + ", ".join(
-                    f"{tag}×{len(files)}" for tag, files in sorted(data["reference"].items())))
+            if data["set_aside"]:
+                bits.append("SET-ASIDE: " + ", ".join(
+                    f"{tag}×{len(files)}" for tag, files in sorted(data["set_aside"].items())))
             print(f"    {v}: {'; '.join(bits)}")
         if g["challenge"]:
             print(f"    challenge: {len(g['challenge'])}")
@@ -238,7 +239,7 @@ def main() -> int:
         args.out.write_text(json.dumps(manifest, indent=2, ensure_ascii=False),
                             encoding="utf-8")
         print(f"wrote {args.out} "
-              f"({manifest['counts']['reference_cards']} bonus cards indexed)")
+              f"({manifest['counts']['set_aside_cards']} set-aside cards indexed)")
     if args.summary or not args.out:
         print_summary(manifest, args.goddess)
     if manifest["unclassified"]:
